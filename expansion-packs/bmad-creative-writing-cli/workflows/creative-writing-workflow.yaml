@@ -1,0 +1,20 @@
+workflow:
+  name: Flujo de Trabajo de Escritura Creativa
+  description: Un flujo de trabajo básico para la creación de historias.
+  steps:
+    - name: Generar Idea Inicial
+      agent: bmad-orchestrator
+      task: generar_idea_inicial_brief
+      output_to: initial_idea
+
+    - name: Crear Mundo y Personajes
+      agent: bmad-orchestrator
+      task: desarrollar_elementos_mundo
+      input_from: initial_idea
+      output_to: world_and_characters
+
+    - name: Definir Trama General
+      agent: bmad-orchestrator
+      task: esbozar_trama_general
+      input_from: world_and_characters
+      output_to: general_plot

@@ -1,0 +1,26 @@
+workflow:
+  name: Flujo de Trabajo de Revisión y Edición Iterativa
+  description: Un flujo de trabajo para revisar y editar iterativamente el contenido.
+  steps:
+    - name: Revisar Gramática y Ortografía
+      agent: bmad-orchestrator
+      task: revisar_gramatica_ortografia
+      output_to: grammar_checked
+
+    - name: Mejorar Estilo y Fluidez
+      agent: bmad-orchestrator
+      task: mejorar_estilo_fluidez
+      input_from: grammar_checked
+      output_to: style_improved
+
+    - name: Generar Informe de Lector Beta
+      agent: bmad-orchestrator
+      task: generar_informe_lector_beta
+      input_from: style_improved
+      output_to: beta_report
+
+    - name: Ajustar Visión Narrativa
+      agent: bmad-orchestrator
+      task: ajustar_vision_narrativa
+      input_from: beta_report
+      output_to: narrative_adjusted

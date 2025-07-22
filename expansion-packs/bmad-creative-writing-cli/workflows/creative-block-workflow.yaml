@@ -1,0 +1,20 @@
+workflow:
+  name: Flujo de Trabajo de Resolución de Bloqueos Creativos
+  description: Un flujo de trabajo para ayudar a superar bloqueos creativos.
+  steps:
+    - name: Investigación Profunda
+      agent: bmad-orchestrator
+      task: investigacion_profunda
+      output_to: deep_research
+
+    - name: Ajustar Visión Narrativa
+      agent: bmad-orchestrator
+      task: ajustar_vision_narrativa
+      input_from: deep_research
+      output_to: narrative_adjusted
+
+    - name: Esbozar Trama General
+      agent: bmad-orchestrator
+      task: esbozar_trama_general
+      input_from: narrative_adjusted
+      output_to: general_plot_sketch

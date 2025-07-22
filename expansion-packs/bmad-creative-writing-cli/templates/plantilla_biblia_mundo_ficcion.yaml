@@ -1,0 +1,27 @@
+template:
+  name: Biblia del Mundo de Ficción
+  description: Una plantilla para construir un mundo de ficción detallado y coherente.
+  content: |
+    # Biblia del Mundo de Ficción
+
+    ## 1. Cosmología y Física
+    *   **Leyes Naturales:**
+    *   **Sistema de Magia/Ciencia:**
+
+    ## 2. Geografía
+    *   **Mapa del Mundo:**
+    *   **Clima y Ecosistemas:**
+    *   **Lugares Clave:**
+
+    ## 3. Historia y Cronología
+    *   **Eventos Históricos Principales:**
+    *   **Mitos y Leyendas:**
+
+    ## 4. Culturas y Sociedades
+    *   **Facciones y Grupos:**
+    *   **Costumbres y Tradiciones:**
+    *   **Estructura Social y Política:**
+
+    ## 5. Especies y Criaturas
+    *   **Razas Inteligentes:**
+    *   **Flora y Fauna:**

@@ -1,0 +1,50 @@
+workflow:
+  name: Flujo de Trabajo de Desarrollo de Historia Completo
+  description: Un flujo de trabajo que orquesta a todos los agentes desde la idea inicial hasta un borrador listo para revisión beta.
+  steps:
+    - name: Generar Idea Inicial
+      agent: bmad-orchestrator
+      task: generar_idea_inicial_brief
+      output_to: initial_idea
+
+    - name: Desarrollar Elementos del Mundo
+      agent: bmad-orchestrator
+      task: desarrollar_elementos_mundo
+      input_from: initial_idea
+      output_to: world_elements
+
+    - name: Crear Perfil de Personaje
+      agent: bmad-orchestrator
+      task: crear_perfil_personaje
+      input_from: world_elements
+      output_to: character_profile
+
+    - name: Estructurar Trama Detallada
+      agent: bmad-orchestrator
+      task: estructurar_trama_detallada
+      input_from: character_profile
+      output_to: detailed_plot
+
+    - name: Validar Coherencia de la Trama
+      agent: bmad-orchestrator
+      task: validar_coherencia_trama
+      input_from: detailed_plot
+      output_to: validated_plot
+
+    - name: Redactar Escena/Capítulo
+      agent: bmad-orchestrator
+      task: redactar_escena_capitulo
+      input_from: validated_plot
+      output_to: scene_draft
+
+    - name: Revisar Gramática y Ortografía
+      agent: bmad-orchestrator
+      task: revisar_gramatica_ortografia
+      input_from: scene_draft
+      output_to: grammar_checked
+
+    - name: Generar Informe de Lector Beta
+      agent: bmad-orchestrator
+      task: generar_informe_lector_beta
+      input_from: grammar_checked
+      output_to: beta_report

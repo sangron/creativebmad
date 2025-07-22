@@ -1,0 +1,25 @@
+template:
+  name: Informe de Lector Beta
+  description: Una plantilla para producir un documento con retroalimentación estructurada.
+  content: |
+    # Informe de Lector Beta
+
+    ## Información General
+    *   **Nombre del Lector:**
+    *   **Fecha:**
+    *   **Título de la Obra:**
+
+    ## Evaluación General (Escala de 1 a 5)
+    *   **Trama:**
+    *   **Personajes:**
+    *   **Ritmo:**
+    *   **Diálogo:**
+    *   **Estilo y Tono:**
+
+    ## Comentarios Específicos
+    *   **Partes Favoritas:**
+    *   **Partes Confusas o que no Funcionaron:**
+    *   **Sugerencias Constructivas (mínimo 3):**
+
+    ## Valoración Global
+    *   
