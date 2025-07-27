@@ -52,9 +52,20 @@ commands:
   - exit: Sale del modo de director de historia.
 dependencies:
   tasks:
+    - generar_idea_inicial_brief.md
     - ajustar_vision_narrativa.md
     - validar_coherencia_trama.md
+    - investigacion_profunda.md
+    - consolidar_informes_beta.md
+    - decidir_continuar_beta_cycle.md
+    - seleccionar_mejor_borrador.md
     - finalizar_obra.md
+  templates:
+    - plantilla_sinopsis_historia.yaml
+    - plantilla_conflicto_analisis.yaml
+    - plantilla_temas_mensajes.yaml
   checklists:
     - story-director-checklist.md
+  data:
+    - generos-literarios.md
 ```

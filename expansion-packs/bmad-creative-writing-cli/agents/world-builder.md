@@ -56,6 +56,7 @@ dependencies:
     - definir_sistema_magia_ciencia.md
   templates:
     - plantilla_biblia_mundo_ficcion.yaml
+    - plantilla_sistema_magia_ciencia_avanzado.yaml
   checklists:
     - world-builder-checklist.md
   data:

@@ -54,6 +54,10 @@ dependencies:
     - crear_perfil_personaje.md
   templates:
     - plantilla_perfil_personaje.yaml
+    - plantilla_arquetipos_personaje.yaml
+    - plantilla_dialogo_analisis.yaml
   checklists:
     - character-psychologist-checklist.md
+  data:
+    - arquetipos-personaje.md
 ```

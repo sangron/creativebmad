@@ -61,11 +61,11 @@ commands:
 dependencies:
   tasks:
     - redactar_escena.md
-    - crear_perfil_personaje.md
+    - revisar_observaciones.md
     - preparar_borrador_beta.md
   templates:
     - plantilla_borrador_escena.yaml
-    - plantilla_perfil_personaje.yaml
+    - plantilla_escena_clave.yaml
   checklists:
     - writer-checklist.md
 ```

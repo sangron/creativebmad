@@ -52,8 +52,13 @@ commands:
   - exit: Sale del modo de editor.
 dependencies:
   tasks:
-    - revisar_borrador.md # Tarea a crear
-    - generar_transcript.md # Tarea a crear
+    - revisar_gramatica_ortografia.md
+    - mejorar_estilo_fluidez.md
+    - generar_transcript.md
+    - limpiar_contenido_tachado.md
+    - revisar_borrador.md
+  templates:
+    - plantilla_guia_estilo_narrativo.yaml
   checklists:
     - editor-checklist.md
 ```

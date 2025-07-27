@@ -52,9 +52,16 @@ commands:
   - exit: Sale del modo de lector beta.
 dependencies:
   tasks:
-    - evaluar_transcript.md # Tarea a crear
+    - evaluar_transcript.md
+    - generar_informe_lector_beta.md
   templates:
     - plantilla_informe_lector_beta.yaml
   checklists:
     - beta-reader-checklist.md
+  data:
+    - reader-profiles/academic.md
+    - reader-profiles/casual.md
+    - reader-profiles/critic.md
+    - reader-profiles/genre-expert.md
+    - reader-profiles/ten-fan.md
 ```

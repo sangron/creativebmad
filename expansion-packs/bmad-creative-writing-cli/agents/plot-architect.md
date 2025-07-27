@@ -58,4 +58,6 @@ dependencies:
     - plantilla_viaje_heroe.yaml
   checklists:
     - plot-architect-checklist.md
+  data:
+    - teorias-narrativas.md
 ```
