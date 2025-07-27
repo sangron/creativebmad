@@ -3,18 +3,22 @@ workflow:
   description: Un flujo de trabajo básico para la creación de historias.
   steps:
     - name: Generar Idea Inicial
-      agent: bmad-orchestrator
+      agent: story-director
       task: generar_idea_inicial_brief
       output_to: initial_idea
+      knowledge_files:
+        - data/generos-literarios.md
 
     - name: Crear Mundo y Personajes
-      agent: bmad-orchestrator
+      agent: world-builder
       task: desarrollar_elementos_mundo
       input_from: initial_idea
       output_to: world_and_characters
 
     - name: Definir Trama General
-      agent: bmad-orchestrator
+      agent: plot-architect
       task: esbozar_trama_general
       input_from: world_and_characters
       output_to: general_plot
+      knowledge_files:
+        - data/teorias-narrativas.md

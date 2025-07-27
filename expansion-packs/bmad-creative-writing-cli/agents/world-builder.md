@@ -58,4 +58,9 @@ dependencies:
     - plantilla_biblia_mundo_ficcion.yaml
   checklists:
     - world-builder-checklist.md
+  data:
+    - world-building/architecture.md
+    - world-building/geography.md
+    - world-building/history.md
+    - world-building/astronomy.md
 ```

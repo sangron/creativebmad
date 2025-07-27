@@ -54,6 +54,7 @@ dependencies:
   tasks:
     - ajustar_vision_narrativa.md
     - validar_coherencia_trama.md
+    - finalizar_obra.md
   checklists:
     - story-director-checklist.md
 ```
