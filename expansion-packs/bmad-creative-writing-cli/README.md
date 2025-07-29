@@ -1,6 +1,29 @@
-# BMAD Creative Writing CLI
+# BMAD Creative Writing
 
 Este paquete de expansión proporciona un conjunto de agentes y herramientas para la escritura creativa, diseñados para funcionar dentro de un entorno de línea de comandos.
+
+## Como se inicia con una Idea
+
+Iniciar con el workflow inicial de generación de historia:
+
+> @bmad-master run_workflow workflows/initial-story-generation-workflow.yaml vision_path="C:/ruta/a/tu
+> /docs/my_story_vision_with_suggestions.md"
+
+En caso de que se tengan ya el detailed_plot.md y el validation_report.md se puede invocar directamente el ciclo de mejora de esta forma:
+
+```shell
+   1 @bmad-master run_workflow workflows/plot-improvement-cycle-workflow.yaml initial_detailed_plot_path="C:/ruta
+     /a/tu/docs/plot/detailed_plot.md" initial_validation_report_path="C:/ruta/a/tu/docs/plot/validation_report.md
+     " initial_has_more_suggestions="true"
+```
+
+Hay una versión del workflow _world-building-from-brief-workflow.yaml_ que se salta el brief y comienza desde la creación
+del mundo.
+
+```
+@bmad-master run_workflow workflows/world-building-from-brief-workflow.yaml initial_brief_path=
+     "C:/ruta/a/tu/Reino_Brief_Initial.md"
+```
 
 ## Cómo Funciona: El Workflow Iterativo
 

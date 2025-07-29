@@ -9,6 +9,7 @@ Este documento describe las tareas pendientes para alinear el expansion pack con
   - [x] Actualizar `creative-writing-full-workflow.yaml` para que use el nuevo `writing-cycle-workflow.yaml` como un sub-proceso para la redacción de cada escena o capítulo.
 
 - [x] **Revisar y Alinear Agente `writer.md`:**
+  - [ ] **Nombre:** Cambiar el nombre del agente a `diego`.
   - [x] **Customization:** Investigar y documentar el propósito del campo `customization`. Provisionalmente, definirlo como un espacio para que el usuario final agregue reglas de estilo personales (ej. "Escribir siempre en primera persona", "Evitar el uso de la palabra 'muy'").
   - [x] **Comandos:**
     - [x] **`redactar`**: Modificar la tarea para que actúe como un orquestador de la tarea `create-doc` del core de BMad. Debe ser responsable de pasar el template correcto (ej. `plantilla_borrador_escena.yaml`) y el contexto necesario (ej. `docs/world-bible.md`, `docs/plot-outline.md`).
@@ -38,8 +39,8 @@ Este documento describe las tareas pendientes para alinear el expansion pack con
 
 - [x] **Revisar Tareas Existentes:**
   - [x] `redactar_escena.md`: Asegurarse de que siga la nueva lógica de `create-doc`.
-  - [x] `revisar_gramatica_ortografia.md`: Integrar esta lógica dentro de la nueva tarea `revisar-borrador` del `editor`.
-  - [x] `generar_informe_lector_beta.md`: Alinear con la nueva tarea `evaluar-transcript` del `beta-reader`.
+  - [x] `revisar_gramatica_ortografia.md`: Integrar esta lógica dentro de la nueva tarea `revisar-borrador` del `editor`. (Ya se hizo)
+  - [x] `generar_informe_lector_beta.md`: Alinear con la nueva tarea `evaluar-transcript` del `beta-reader`. (Ya se hizo)
 
 - [x] **Revisar Plantillas Existentes:**
   - [x] `plantilla_borrador_escena.yaml`: Añadir un bloque `idea` al principio para que el escritor lo use como semilla.
@@ -143,3 +144,84 @@ Este documento describe las tareas pendientes para alinear el expansion pack con
   - [x] Crear archivos de ejemplo para diferentes autores, ej. `data/writing-styles/asimov.md`, `data/writing-styles/tolkien.md`.
 - [x] **Actualizar Workflows:**
   - [x] En los workflows que utilizan al `writer`, permitir al usuario seleccionar un estilo de escritura y añadir el archivo de conocimiento correspondiente en la sección `knowledge_files` del paso de redacción.
+
+## Fase 8: Automatización de la Generación de Artefactos Iniciales
+
+- [x] **Crear Nuevo Workflow `initial-story-generation-workflow.yaml`:**
+  - [x] Este workflow encapsula los pasos desde la idea inicial hasta la validación de la trama, ejecutándose de forma automatizada.
+  - [x] **Modificar `initial-story-generation-workflow.yaml` para usar `vision_path`:**
+    - [x] Cambiar los `inputs` para que solo reciba `vision_path`.
+    - [x] Añadir un paso inicial para leer el contenido de `vision_path`.
+    - [x] Ajustar las tareas `generar_idea_inicial_brief`, `desarrollar_elementos_mundo` y `crear_perfil_personaje` para que parseen el contenido de este archivo y extraigan la información de las secciones relevantes.
+- [x] **Crear `plantilla_vision_usuario.md`:**
+  - [x] Template que el usuario llenará con la visión de su historia, incluyendo secciones para brief, locación y personajes.
+- [x] **Modificar Tarea `generar_idea_inicial_brief.md`:**
+  - [x] Hacerla no interactiva, recibiendo `vision_content` y extrayendo la información del brief, **re-interpretándola y re-escribiéndola creativamente, incluyendo las secciones de Locación y Personajes**.
+  - [x] **Añadir `elicit: false` en la cabecera YAML de la tarea.**
+- [x] **Modificar Tarea `desarrollar_elementos_mundo.md`:**
+  - [x] Hacerla no interactiva, recibiendo `initial_brief_output` y extrayendo la sección `Escenario Principal (Locación)`.
+- [x] **Modificar Tarea `crear_perfil_personaje.md`:**
+  - [x] Hacerla no interactiva, recibiendo `initial_brief_output` y extrayendo la sección `Personajes Clave (Ideas Desarrolladas)`.
+- [x] **Modificar Tarea `estructurar_trama_detallada.md`:**
+  - [x] Hacerla no interactiva, recibiendo el contexto y generando una estructura de trama detallada.
+- [x] **Modificar Tarea `validar_coherencia_trama.md`:**
+  - [x] Hacerla no interactiva, recibiendo la trama detallada y generando un informe de validación.
+- [x] **Crear Tarea `read_file_content.md`:**
+  - [x] Tarea genérica para leer el contenido de un archivo dado su path, utilizada en `initial-story-generation-workflow.yaml` y `world-building-from-brief-workflow.yaml`.
+
+## Fase 9: Ciclo de Mejora de Trama Automatizado
+
+- [x] **Modificar Tarea `validar_coherencia_trama.md`:**
+  - [x] Además de generar el informe de validación, determinar si aún quedan "sugerencias de mejora" significativas.
+  - [x] Emitir una salida booleana (`has_more_suggestions: true/false`).
+  - [x] Si no hay más sugerencias, escribir un mensaje final indicando que la trama está optimizada.
+- [x] **Crear `mejorar_plot_workflow.yaml` (Sub-Workflow de Mejora):**
+  - [x] Orquestar la mejora de los artefactos.
+  - [x] Recibir como inputs el `detailed_plot.md` actual, el `validation_report.md` y una lista de los agentes (`world-builder`, `character-psychologist`, `plot-architect`) que deben intervenir.
+  - [x] Condicionalmente, llamar a tareas de mejora específicas para cada agente.
+  - [x] Al final, llamar a `validar_coherencia_trama.md` de nuevo para generar un nuevo informe y la bandera de continuación.
+- [x] **Modificar Tareas de Mejora de Agentes:**
+  - [x] **`desarrollar_elementos_mundo.md`:** Capaz de leer el `validation_report.md` y el `detailed_plot.md` para refinar `world_elements.md` basándose en las sugerencias.
+  - [x] **`crear_perfil_personaje.md`:** Capaz de leer los informes para refinar los perfiles de personajes.
+  - [x] **`estructurar_trama_detallada.md`:** Capaz de leer los informes y, en lugar de sobrescribir, generar una _nueva versión_ del `detailed_plot.md` (ej. `detailed_plot_1.md`, `detailed_plot_2.md`).
+- [x] **Crear `plot-improvement-cycle-workflow.yaml` (Workflow Cíclico Principal):**
+  - [x] Gestionar el ciclo de 3 iteraciones.
+  - [x] Recibir el `detailed_plot.md` y el `validation_report.md` iniciales.
+  - [x] Contener un bucle (`loop`) que llamará a `mejorar_plot_workflow.yaml`.
+  - [x] El bucle se detendrá si `has_more_suggestions` es `false` o si se alcanzan las 3 iteraciones.
+- [x] **Modificar `initial-story-generation-workflow.yaml`:**
+  - [x] Al final de este workflow, después de `validar_coherencia_trama.md`, añadir una llamada condicional a `plot-improvement-cycle-workflow.yaml` si `has_more_suggestions` es `true`.
+
+## Fase 10: Integración de Git para Versionado de Artefactos
+
+- [x] **Crear `tasks/backup_artifact.md`:**
+  - [x] Tarea para realizar `git add` y `git commit` de un artefacto.
+- [x] **Crear `tasks/check_and_init_git.md`:**
+  - [x] Tarea para verificar e inicializar un repositorio Git si no existe.
+  - [x] **Añadir lógica para crear una rama con el nombre del archivo de visión.**
+  - [x] **Añadir lógica para `.gitignore`**
+- [x] **Modificar `initial-story-generation-workflow.yaml`:**
+  - [x] Añadir input `enable_git_backup`.
+  - [x] Añadir paso condicional para `check_and_init_git.md`.
+  - [x] Pasar `enable_git_backup`, `workflow_name` e `iteration` a las tareas de los agentes.
+- [x] **Modificar Tareas de Agentes para `backup_artifact`:**
+  - [x] `generar_idea_inicial_brief.md`: Llamar a `backup_artifact` después de guardar el brief.
+  - [x] `desarrollar_elementos_mundo.md`: Llamar a `backup_artifact` después de guardar los elementos del mundo.
+  - [x] `crear_perfil_personaje.md`: Llamar a `backup_artifact` después de guardar cada perfil de personaje.
+  - [x] `estructurar_trama_detallada.md`: Revertir lógica de sufijos `_N.md` (siempre escribe en `detailed_plot.md`), y llamar a `backup_artifact`.
+  - [x] `validar_coherencia_trama.md`: Llamar a `backup_artifact` después de guardar el informe de validación.
+- [x] **Modificar `mejorar_plot_workflow.yaml`:**
+  - [x] Recibir `enable_git_backup` y `iteration`.
+  - [x] Pasar estos a las tareas de los agentes.
+- [x] **Modificar `plot-improvement-cycle-workflow.yaml`:**
+  - [x] Recibir `enable_git_backup`.
+  - [x] Pasar `enable_git_backup` y `loop.iteration` a `mejorar_plot_workflow.yaml`.
+
+## Fase 11: Integración de Git Merge para Continuaciones
+
+- [x] **Modificar `initial-story-generation-workflow.yaml`:**
+  - [x] Añadir un paso condicional para llamar a una nueva tarea `handle_continuation_merge.md` si el brief indica que es una continuación.
+- [x] **Crear `tasks/handle_continuation_merge.md`:**
+  - [x] Tarea para parsear el brief, extraer `previous_chapter_path` y ejecutar `git merge`.
+  - [x] Considerar la convención de nombres de ramas para el capítulo de origen.
+  - [x] Informar al usuario sobre posibles conflictos de merge.

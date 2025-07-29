@@ -63,5 +63,5 @@ dependencies:
     - reader-profiles/casual.md
     - reader-profiles/critic.md
     - reader-profiles/genre-expert.md
-    - reader-profiles/ten-fan.md
+    - reader-profiles/teen-fan.md
 ```

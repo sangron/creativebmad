@@ -1,0 +1,107 @@
+workflow:
+  name: Generación Inicial de Historia Automatizada
+  description: Genera los artefactos iniciales de la historia (brief, mundo, personajes, trama) de forma automatizada a partir de un archivo de visión.
+  inputs:
+    - name: vision_path
+      description: Ruta al archivo que contiene la visión completa de la historia (ej. usando plantilla_vision_usuario.md).
+      type: string
+      required: true
+    - name: enable_git_backup
+      description: Si es true, inicializa Git y versiona los artefactos.
+      type: boolean
+      default: false
+
+  steps:
+    - name: Inicializar Git y Crear Rama (Condicional)
+      agent: bmad-master
+      task: check_and_init_git
+      if: "inputs.enable_git_backup"
+      inputs:
+        vision_file_path: "{{inputs.vision_path}}"
+
+    - name: Leer Contenido de la Visión
+      agent: bmad-master # O un agente genérico que pueda leer archivos
+      task: read_file_content
+      inputs:
+        - file_path: "{{inputs.vision_path}}"
+      output_to: vision_content
+
+    - name: Generar Idea Inicial Detallada
+      agent: story-director
+      task: generar_idea_inicial_brief
+      input_from: vision_content
+      output_to: initial_brief_output
+      knowledge_files:
+        - data/generos-literarios.md
+      inputs:
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "initial-story-generation-workflow"
+        iteration: 0
+
+    - name: Manejar Merge de Continuación (Condicional)
+      agent: bmad-master
+      task: handle_continuation_merge
+      if: "inputs.enable_git_backup"
+      inputs:
+        initial_brief_output: "{{steps.Generar_Idea_Inicial_Detallada.outputs.initial_brief_output.path}}"
+        workflow_name: "initial-story-generation-workflow"
+        iteration: 0
+
+    - name: Desarrollar Elementos del Mundo
+      agent: world-builder
+      task: desarrollar_elementos_mundo
+      input_from: initial_brief_output # Pasa el brief inicial ya interpretado
+      output_to: world_elements_output
+      knowledge_files:
+        - data/world-building/architecture.md
+        - data/world-building/geography.md
+        - data/world-building/history.md
+        - data/world-building/astronomy.md
+      inputs:
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "initial-story-generation-workflow"
+        iteration: 0
+
+    - name: Crear Perfil de Personaje
+      agent: character-psychologist
+      task: crear_perfil_personaje
+      input_from: initial_brief_output # Pasa el brief inicial ya interpretado
+      output_to: character_profile_output
+      knowledge_files:
+        - data/arquetipos-personaje.md
+      inputs:
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "initial-story-generation-workflow"
+        iteration: 0
+
+    - name: Estructurar Trama Detallada
+      agent: plot-architect
+      task: estructurar_trama_detallada
+      input_from: character_profile_output # Esta tarea aún depende de la salida de personajes
+      output_to: detailed_plot_output
+      knowledge_files:
+        - data/teorias-narrativas.md
+      inputs:
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "initial-story-generation-workflow"
+        iteration: 0
+
+    - name: Validar Coherencia de la Trama
+      agent: story-director
+      task: validar_coherencia_trama
+      input_from: detailed_plot_output
+      output_to: validated_plot_output
+      inputs:
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "initial-story-generation-workflow"
+        iteration: 0
+
+    - name: Ciclo de Mejora de Trama (Condicional)
+      workflow: plot-improvement-cycle-workflow.yaml
+      if: "{{steps.Validar_Coherencia_de_la_Trama.outputs.validated_plot_output.has_more_suggestions}}"
+      inputs:
+        initial_detailed_plot_path: "{{steps.Estructurar_Trama_Detallada.outputs.detailed_plot_output.path}}"
+        initial_validation_report_path: "{{steps.Validar_Coherencia_de_la_Trama.outputs.validated_plot_output.path}}"
+        initial_has_more_suggestions: "{{steps.Validar_Coherencia_de_la_Trama.outputs.validated_plot_output.has_more_suggestions}}"
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+      output_to: final_plot_improvement_output
