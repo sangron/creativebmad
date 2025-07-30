@@ -23,7 +23,7 @@ workflow:
     - name: Ciclo de Mejora
       type: loop
       max_iterations: 3
-      continue_if: "{{loop.previous_output.has_more_suggestions | default: inputs.initial_has_more_suggestions}}"
+      continue_if: "{{loop.iteration < max_iterations & (loop.previous_output.has_more_suggestions | default: inputs.initial_has_more_suggestions)}}"
       steps:
         - name: Ejecutar Mejora de Plot
           workflow: mejorar_plot_workflow.yaml

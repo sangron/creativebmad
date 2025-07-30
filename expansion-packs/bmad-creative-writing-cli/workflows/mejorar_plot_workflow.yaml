@@ -21,7 +21,6 @@ workflow:
     - name: iteration
       description: El número de iteración actual del ciclo de mejora.
       type: integer
-      default: 0
 
   steps:
     - name: Leer Trama Detallada Actual
@@ -80,7 +79,6 @@ workflow:
       output_to: improved_detailed_plot_output
       knowledge_files:
         - data/teorias-narrativas.md
-      if: "plot-architect in inputs.agents_to_improve"
       inputs:
         enable_git_backup: "{{inputs.enable_git_backup}}"
         workflow_name: "mejorar-plot-workflow"

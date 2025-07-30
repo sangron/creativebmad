@@ -19,8 +19,8 @@ Versionar un artefacto generado o modificado por un agente, registrando el cambi
 
 3.  **Realizar Commit:**
     - Construye el mensaje de commit:
-      - Si `iteration` está presente: `"[{{agent_name}}] [{{workflow_name}}] Iteración {{iteration}}: Actualiza {{artifact_path | basename}}"`
-      - Si `iteration` no está presente: `"[{{agent_name}}] [{{workflow_name}}]: Genera {{artifact_path | basename}}"`
+      - Si `iteration` está presente: `"{{agent_name}} {{workflow_name}} Iteración {{iteration}}: Actualiza {{artifact_path | basename}}"`
+      - Si `iteration` no está presente: `"{{agent_name}} {{workflow_name}}: Genera {{artifact_path | basename}}"`
     - Ejecuta el comando de shell: `git commit -m "[Mensaje de commit construido]"`
 
 ## Consideraciones:

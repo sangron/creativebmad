@@ -17,8 +17,10 @@ Extraer toda la información relevante de un archivo de visión (`vision_content
 
 1.  **Recibir Inputs:**
     - La tarea recibirá `vision_content`, que es el contenido completo del archivo `plantilla_vision_usuario.md` rellenado por el usuario.
+    - `vision_file_path`: La ruta al archivo de visión inicial (ej. `vision_inicial.md`).
     - `enable_git_backup`: Booleano que indica si se debe realizar el backup con Git.
     - `workflow_name`: Nombre del workflow actual para el mensaje de commit.
+    - `iteration`: El número de iteración actual del workflow (opcional, para ciclos de mejora).
 
 2.  **Extraer y Procesar la Información:**
     - Analiza el `vision_content` y extrae el texto bajo **TODOS** los siguientes encabezados de Markdown. Considera que el contenido de una sección termina antes del siguiente encabezado de nivel superior o del final del documento.
@@ -90,18 +92,22 @@ Extraer toda la información relevante de un archivo de visión (`vision_content
 
     [Contenido re-escrito de 'Personajes (Ideas Iniciales)']
     ```
+4.  **Extraer Nombre para el brief:**
+    *   Del `vision_file_path`, remplaza el primer prefijo con `brief`, los prefijos normalmente estan separados por `-` o `_` (en ocasiones camelCase `prefijoSufijo.extension` ).
+    *   Por ejemplo, si `vision_file_path` es `vision_inicial.md`, el nombre del brief debe ser `brief_inicial`.
 
-4.  **Guardar el Brief:**
-    - Guarda el contenido generado en el archivo `docs/briefs/initial_brief.md`.
+5.  **Guardar el Brief:**
     - Asegúrate de crear el directorio `docs/briefs/` si no existe.
+    - El contenido generado guardalo en un archivo con el nombre extraído en el paso anterior, en el directorio `docs/briefs`.
 
-5.  **Realizar Backup (Condicional):**
+6.  **Realizar Commit (Condicional):**
     - Si `enable_git_backup` es `true`:
-      - Llama a la tarea `backup_artifact` con:
-        - `artifact_path`: `docs/briefs/initial_brief.md`
-        - `agent_name`: `story-director`
-        - `workflow_name`: `{{workflow_name}}`
-        - `iteration`: `0` (o un valor apropiado para la generación inicial)
+      - **Descripción:** Respalda el archivo creado en el paso 4. Guardar el Brief.
+      - **Tarea** Llama a la tarea (task) `backup_artifact` con los siguientes parámetros:
+         - `artifact_path`: `docs/briefs/initial_brief.md`                                            │
+         - `agent_name`: `story-director`                                                             │
+         - `workflow_name`: `{{workflow_name}}`                                                       │
+         - `iteration`: `0` (o un valor apropiado para la generación inicial) 
 
-6.  **Salida de la Tarea:**
+7.  **Salida de la Tarea:**
     - La tarea debe indicar la ruta del archivo generado (`docs/briefs/initial_brief.md`) como su salida principal para que el siguiente paso del workflow pueda utilizarlo.

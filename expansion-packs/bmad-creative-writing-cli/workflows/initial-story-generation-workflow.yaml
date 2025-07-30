@@ -35,6 +35,7 @@ workflow:
         - data/generos-literarios.md
       inputs:
         enable_git_backup: "{{inputs.enable_git_backup}}"
+        vision_file_path: "{{inputs.vision_path}}"
         workflow_name: "initial-story-generation-workflow"
         iteration: 0
 
