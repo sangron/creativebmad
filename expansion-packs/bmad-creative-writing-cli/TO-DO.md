@@ -226,3 +226,32 @@ Este documento describe las tareas pendientes para alinear el expansion pack con
     - [X] Tarea para parsear el brief, extraer `previous_chapter_path` y ejecutar `git merge`.
     - [X] Considerar la convención de nombres de ramas para el capítulo de origen.
     - [X] Informar al usuario sobre posibles conflictos de merge.
+
+## Fase 12: Ciclo Completo de Escritura, Beta y Edición
+
+- [X] **Crear `full-writing-and-revision-workflow.yaml`:**
+    - [X] Orquesta la generación del borrador, el ciclo de evaluación beta y el ciclo de edición.
+- [X] **Modificar Tareas de `writer` para `backup_artifact`:**
+    - [X] `redactar_escena.md`: Modificada para aceptar `feedback_content`, `metadata_content`, generar `docs/obra/draft.md`, y llamar a `backup_artifact`.
+    - [X] `revisar_observaciones.md`: Modificada para usar `backup_artifact` y generar `docs/obra/draft.md`.
+- [X] **Modificar Tareas de `editor` para `backup_artifact`:**
+    - [X] `revisar_gramatica_ortografia.md`: Modificada para usar `backup_artifact` y generar `docs/obra/grammatical_reviewed_draft.md`.
+    - [X] `generar_transcript.md`: Modificada para usar `backup_artifact` y generar `docs/transcripts/final_transcript.md`.
+- [X] **Modificar Tareas de `beta-reader` para `backup_artifact`:**
+    - [X] `evaluar_transcript.md`: Modificada para usar `backup_artifact` y generar `docs/beta-reports/beta_report_{{reader_profile_name}}.md`.
+- [X] **Modificar Tareas de `story-director` para `backup_artifact` (en el contexto del ciclo beta):**
+    - [X] `consolidar_informes_beta.md`: Modificada para usar `backup_artifact` y devolver la puntuación media y la ruta del informe consolidado (`docs/beta-reports/consolidated_report.md`).
+    - [X] `decidir_continuar_beta_cycle.md`: Modificada para ser no interactiva y devolver un booleano `continue_loop`.
+    - [X] `seleccionar_mejor_borrador.md`: Modificada para usar `backup_artifact` y generar `docs/obra/final_beta_draft.md`.
+- [X] **Modificar `finalizar_obra.md`:**
+    - [X] Modificada para usar `backup_artifact`.
+- [X] **Modificar `backup_artifact.md`:**
+    - [X] Modificada para aceptar un mensaje de commit personalizado.
+- [X] **Actualizar `initial-story-generation-workflow.yaml`:**
+    - [X] Al final de este workflow, después de la validación de la trama, añadir una llamada al `full-writing-and-revision-workflow.yaml`.
+    - [X] Modificada para incluir el parámetro `output_type` y la lógica condicional para ejecutar solo la generación del brief, solo el ciclo de escritura, o ambos.
+    - [X] Añadida la tarea `extract_metadata_section_from_brief` para extraer la sección de metadatos del brief y pasarla al `full-writing-and-revision-workflow.yaml`.
+- [X] **Crear `tasks/extract_metadata_section_from_brief.md`:**
+    - [X] Tarea para extraer la sección de metadatos del brief.
+- [X] **Eliminar `tasks/extract_metadata_from_brief.md`:**
+    - [X] Tarea obsoleta tras la creación de `extract_metadata_section_from_brief.md`.

@@ -1,0 +1,26 @@
+template:
+  name: Borrador de Obra
+  description: Una plantilla para la redacción de una obra literaría.
+  content: |
+    # Titulo
+
+    ```idea
+    (Aquí el escritor puede desarrollar la obra literaría a partir del detalle de la trama (detailed plot) con la que ya 
+    cuenta. El escritor tiene total liberad para expandir la historia, no se tiene que limitar a los escenarios
+    y personajes que se encuentran en el detalle de la trama.) Considera el contenido del (detailed plot) solo como una 
+    semilla inspiradora.
+    **IMPORTANTE:** lo que si debe considerar son los metadatos que le fueron entregados
+    ```
+
+    ## **Capítulos**
+    ### **Titulo del capitulo**
+    
+    ```idea
+      ej. ## Capitulo I: Titulo del capitulo
+      desarrolla tantos capítulos como necesites.
+    ```
+    #### Párrafos
+    
+    ```idea
+       elabora todos los párrafos necesarios para elaborar la historia del capitulo.
+    ```
