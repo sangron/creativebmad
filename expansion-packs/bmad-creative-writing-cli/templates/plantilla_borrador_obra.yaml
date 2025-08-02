@@ -1,26 +1,32 @@
 template:
   name: Borrador de Obra
   description: Una plantilla para la redacción de una obra literaría.
-  content: |
-    # Titulo
-
-    ```idea
-    (Aquí el escritor puede desarrollar la obra literaría a partir del detalle de la trama (detailed plot) con la que ya 
-    cuenta. El escritor tiene total liberad para expandir la historia, no se tiene que limitar a los escenarios
-    y personajes que se encuentran en el detalle de la trama.) Considera el contenido del (detailed plot) solo como una 
-    semilla inspiradora.
-    **IMPORTANTE:** lo que si debe considerar son los metadatos que le fueron entregados
-    ```
-
-    ## **Capítulos**
-    ### **Titulo del capitulo**
-    
-    ```idea
-      ej. ## Capitulo I: Titulo del capitulo
-      desarrolla tantos capítulos como necesites.
-    ```
-    #### Párrafos
-    
-    ```idea
-       elabora todos los párrafos necesarios para elaborar la historia del capitulo.
-    ```
+workflow:
+  mode: interactive
+  steps:
+    - agent: writer
+      task: create-doc
+      template: plantilla_borrador_obra.yaml
+sections:
+  - id: title
+    title: Título
+    instruction: |
+      Genera un título para la obra literaria.
+  - id: chapters
+    title: Capítulos
+    instruction: |
+      Desarrolla los capítulos de la obra literaria.
+      Considera el contenido del 'detailed plot' ({{detailed_plot_output}}) solo como una semilla inspiradora.
+      Tienes total libertad para expandir la historia, no te limites a los escenarios y personajes que se encuentran en el 'detailed plot'.
+      **IMPORTANTE:** Debes considerar los metadatos que te fueron entregados ({{metadata_content}}), prestando especial atención a las instrucciones sobre la revelación gradual de información y el formato de los diálogos.
+      Si hay feedback ({{feedback_content}}), incorpóralo en la redacción.
+      Genera tantos capítulos como sean necesarios para desarrollar la historia.
+      Cada capítulo debe tener un título.
+  - id: paragraphs
+    title: Párrafos
+    instruction: |
+      Elabora todos los párrafos necesarios para desarrollar la historia de cada capítulo.
+      Asegúrate de que la narrativa sea inmersiva, evocadora y coherente con la trama y la visión general.
+      Utiliza el 'detailed plot' ({{detailed_plot_output}}) y los metadatos ({{metadata_content}}) como guía.
+      **IMPERATIVO:** Implementa las instrucciones de los metadatos sobre la revelación gradual de información y el formato específico de los diálogos.
+      Si hay feedback ({{feedback_content}}), incorpóralo en la redacción.

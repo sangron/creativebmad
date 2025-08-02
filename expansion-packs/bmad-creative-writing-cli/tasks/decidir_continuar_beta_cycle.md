@@ -23,14 +23,14 @@ Determinar si el borrador ha alcanzado una calidad suficiente para avanzar a la 
     - `iteration`: El número de iteración actual del workflow (no se usa directamente en esta tarea, pero se propaga).
 
 2.  **Evaluar Puntuación:**
-    - Si la `puntuacion_media` es igual o superior a 4 (según tu criterio de 4 o 5 para avanzar), el borrador se considera aceptable para pasar a la siguiente fase.
+    - Si la `puntuacion_media` es igual o superior a 9, el borrador se considera aceptable para pasar a la siguiente fase.
 
 3.  **Evaluar Iteraciones:**
     - Si el `numero_iteracion` es igual a 5 (el límite máximo de iteraciones), el ciclo debe detenerse independientemente de la puntuación.
 
 4.  **Decisión:**
     - Inicializa `continue_loop` a `false`.
-    - Si la `puntuacion_media` es menor que 4 Y el `numero_iteracion` es menor que 5: `continue_loop` debe ser `true` (el ciclo continúa).
+    - Si la `puntuacion_media` es menor que 9 Y el `numero_iteracion` es menor que 5: `continue_loop` debe ser `true` (el ciclo continúa).
 
 5.  **Salida de la Tarea:**
     - La tarea debe devolver un booleano `continue_loop` que el workflow utilizará para controlar el bucle.

@@ -4,12 +4,13 @@
 task:
   name: Preparar Borrador para Beta
   description: Prepara una versión del borrador para ser evaluada por los lectores beta.
-  elicit: true
-  elicit-prompt: |
-    Por favor, proporciona la ruta al archivo de borrador que deseas preparar para los lectores beta.
+  elicit: false
+  inputs:
+    - source_draft: La ruta al archivo de borrador que deseas preparar para los lectores beta.
+    - iteration: El número de iteración actual del workflow.
 
-    **Instrucciones de Preparación:**
-    1.  **Revisar:** Asegúrate de que el borrador esté en un estado que consideres listo para una primera evaluación externa.
-    2.  **Copiar:** Crea una copia del borrador en la ruta de salida especificada por el workflow (ej. `docs/drafts/beta_round_X.md`).
+  instructions:
+    1.  **Revisar y Modificar (si aplica):** Si `iteration` es mayor que 1, lee el informe consolidado de feedback beta de la iteración anterior (ubicado en `docs/beta-reports/consolidated_report_{{iteration - 1}}.md`). El `writer` debe revisar el `source_draft` y aplicar las mejoras sugeridas en ese informe para crear una nueva versión del borrador. Si `iteration` es 1, simplemente usa el `source_draft` tal cual.
+    2.  **Copiar:** Crea una copia del borrador (modificado o no) en la ruta `docs/obra/draft.md`.
     3.  **Confirmar:** Una vez copiado, confirma que el borrador está listo para ser distribuido a los lectores beta.
 ```

@@ -7,7 +7,7 @@ workflow:
   # Parámetros de entrada del workflow (ej. el borrador inicial)
   inputs:
     - initial_draft_path:
-        description: "Ruta al archivo del borrador inicial (ej. 'docs/drafts/scene-1.md')"
+        description: "Ruta al archivo del borrador inicial (docs/obra/draft.md)"
         required: true
     - enable_git_backup:
         description: "Si es true, habilita el versionado con Git para los artefactos generados."
@@ -19,8 +19,8 @@ workflow:
         required: true
     - iteration:
         description: "Número de iteración actual del workflow principal."
-        type: integer
-        default: 0
+        type: string
+        default: "0"
 
   # Lógica del workflow
   steps:
@@ -35,51 +35,51 @@ workflow:
       steps:
         - name: "Revisión del Editor"
           agent: editor
-          task: revisar-borrador # Tarea a crear según TO-DO
+          task: revisar-borrador
           inputs:
-            - draft_file: "{{loop.previous_output | default: inputs.initial_draft_path}}" # Toma la salida anterior o el inicial
+            - draft_file: "docs/obra/draft.md"
             - enable_git_backup: "{{inputs.enable_git_backup}}"
             - workflow_name: "{{inputs.workflow_name}}"
             - iteration: "{{inputs.iteration}}.{{loop.index}}"
           outputs:
-            - reviewed_draft_path: "ruta/al/borrador_impar.md" # La tarea debe generar esto
+            - reviewed_draft_path: "docs/obra/draft_final_edit.md"
 
         - name: "Revisión del Escritor"
           agent: writer
-          task: revisar-observaciones # Tarea a crear según TO-DO
+          task: revisar-observaciones
           inputs:
-            - draft_file: "{{steps.Revisión_del_Editor.outputs.reviewed_draft_path}}"
+            - draft_file: "docs/obra/draft_final_edit.md"
             - enable_git_backup: "{{inputs.enable_git_backup}}"
             - workflow_name: "{{inputs.workflow_name}}"
             - iteration: "{{inputs.iteration}}.{{loop.index}}"
           outputs:
-            - corrected_draft_path: "ruta/al/borrador_par.md"
+            - corrected_draft_path: "docs/obra/draft.md"
 
     # ==================================================================
     # Generación de la Versión Limpia (Transcript)
     # ==================================================================
     - name: "Generar Transcript Limpio"
       agent: editor
-      task: generar-transcript # Tarea a crear según TO-DO
+      task: generar-transcript
       inputs:
         # Se asume que la última salida del bucle es el borrador final aprobado por el editor
-        - final_draft: "{{steps.Ciclo_de_Revisión_con_Editor.last_output.corrected_draft_path}}"
+        - final_draft: "docs/obra/draft.md"
         - enable_git_backup: "{{inputs.enable_git_backup}}"
         - workflow_name: "{{inputs.workflow_name}}"
         - iteration: "{{inputs.iteration}}.final"
       outputs:
-        - transcript_path: "docs/transcripts/scene-1_transcript.md"
+        - transcript_path: "docs/obra/final.md"
 
     # ==================================================================
     # Revisión del Lector Beta
     # ==================================================================
     - name: "Evaluación del Lector Beta"
       agent: beta-reader
-      task: evaluar-transcript # Tarea a crear según TO-DO
+      task: evaluar_obra_final
       inputs:
-        - transcript_file: "{{steps.Generar_Transcript_Limpio.outputs.transcript_path}}"
+        - transcript_file: "docs/obra/final.md"
         - enable_git_backup: "{{inputs.enable_git_backup}}"
         - workflow_name: "{{inputs.workflow_name}}"
         - iteration: "{{inputs.iteration}}.beta"
       outputs:
-        - beta_report_path: "docs/beta-reports/scene-1_report.md"
+        - beta_report_path: "docs/beta-reports/final_beta_report.md"

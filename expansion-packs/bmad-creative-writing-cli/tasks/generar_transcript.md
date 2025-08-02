@@ -31,16 +31,16 @@ Producir un `transcript.md` final sin marcas de edición, listo para la evaluaci
     - **Eliminar Definiciones de Notas:** Elimina todas las definiciones de notas al pie (ej. `[^1]: ...`) del final del documento.
 
 4.  **Guardar Nuevo Archivo:**
-    - Guarda el contenido limpio resultante en un nuevo archivo llamado `docs/transcripts/final_transcript.md`.
-    - Asegúrate de crear el directorio `docs/transcripts/` si no existe.
+    - Guarda el contenido limpio resultante en un nuevo archivo llamado `docs/obra/final.md`.
+    - Asegúrate de crear el directorio `docs/obra/` si no existe.
 
 5.  **Realizar Backup (Condicional):**
     - Si `enable_git_backup` es `true`:
       - Llama a la tarea `backup_artifact` con:
-        - `artifact_path`: `docs/transcripts/final_transcript.md`
+        - `artifact_path`: `docs/obra/final.md`
         - `agent_name`: `editor`
         - `workflow_name`: `{{workflow_name}}`
         - `iteration`: `{{iteration}}`
 
 6.  **Salida de la Tarea:**
-    - La tarea debe indicar la ruta del archivo generado (`docs/transcripts/final_transcript.md`) como su salida principal.
+    - La tarea debe indicar la ruta del archivo generado (`docs/obra/final.md`) como su salida principal.

@@ -63,6 +63,7 @@ dependencies:
     - redactar_escena.md
     - revisar_observaciones.md
     - preparar_borrador_beta.md
+    - backup_artifact.md
   templates:
     - plantilla_borrador_escena.yaml
     - plantilla_escena_clave.yaml

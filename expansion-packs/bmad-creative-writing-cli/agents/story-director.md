@@ -60,6 +60,8 @@ dependencies:
     - decidir_continuar_beta_cycle.md
     - seleccionar_mejor_borrador.md
     - finalizar_obra.md
+    - extract_metadata_section_from_brief.md
+    - backup_artifact.md
   templates:
     - plantilla_sinopsis_historia.yaml
     - plantilla_conflicto_analisis.yaml

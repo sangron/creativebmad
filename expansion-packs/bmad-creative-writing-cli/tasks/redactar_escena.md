@@ -40,8 +40,12 @@ Generar un borrador inicial o refinado de una escena o capítulo, utilizando la 
       - Prioriza la incorporación de este feedback en la redacción del borrador.
 
 4.  **Utilizar la Plantilla:**
-    - Orquesta la tarea `create-doc` del core de BMad.
-    - Pasa la plantilla `plantilla_borrador_obra.yaml` como base.
+    - Orquesta la tarea `create-doc` del core de BMad, pasando la plantilla `plantilla_borrador_obra.yaml` y el siguiente contexto:
+      - `template`: `plantilla_borrador_obra.yaml`
+      - `context`:
+        - `detailed_plot_output`: `{{detailed_plot_output}}`
+        - `metadata_content`: `{{metadata_content}}`
+        - `feedback_content`: `{{feedback_content}}`
 
 5.  **Redactar el Borrador:**
     - Escribe la escena o capítulo, prestando atención a:

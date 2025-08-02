@@ -147,7 +147,7 @@ workflow:
       output_to: final_brief_output
 
     - name: Extraer Sección de Metadatos del Brief
-      agent: bmad-orchestrator
+      agent: story-director
       task: extract_metadata_section_from_brief
       if: "inputs.output_type == 'obra' or inputs.output_type == 'both'"
       inputs:
@@ -162,4 +162,5 @@ workflow:
         metadata_content: "{{steps.Extraer_Sección_de_Metadatos_del_Brief.outputs.extracted_metadata_section}}"
         enable_git_backup: "{{inputs.enable_git_backup}}"
         workflow_name: "{{inputs.workflow_name}}"
+        from: "all"
       output_to: final_work_output

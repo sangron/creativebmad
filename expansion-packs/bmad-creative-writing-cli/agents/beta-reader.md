@@ -54,6 +54,8 @@ dependencies:
   tasks:
     - evaluar_transcript.md
     - generar_informe_lector_beta.md
+    - backup_artifact.md
+    - evaluar_obra_final.md
   templates:
     - plantilla_informe_lector_beta.yaml
   checklists:
