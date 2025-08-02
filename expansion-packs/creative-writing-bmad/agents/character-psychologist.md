@@ -52,6 +52,7 @@ commands:
 dependencies:
   tasks:
     - crear_perfil_personaje.md
+    - sincronizar_perfiles_desde_obra.md
   templates:
     - plantilla_perfil_personaje.yaml
     - plantilla_arquetipos_personaje.yaml

@@ -43,3 +43,4 @@ test-project-install/*
 sample-project/*
 .idea/
 gem*.txt
+.gitkeep

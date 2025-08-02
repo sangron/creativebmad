@@ -54,6 +54,7 @@ dependencies:
   tasks:
     - desarrollar_elementos_mundo.md
     - definir_sistema_magia_ciencia.md
+    - sincronizar_mundo_desde_obra.md
   templates:
     - plantilla_biblia_mundo_ficcion.yaml
     - plantilla_sistema_magia_ciencia_avanzado.yaml

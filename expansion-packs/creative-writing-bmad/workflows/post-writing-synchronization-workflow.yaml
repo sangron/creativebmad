@@ -1,0 +1,47 @@
+workflow:
+  name: Sincronización de Mundo y Personajes Post-Escritura
+  description: >
+    Este workflow lee la obra final para que el World-Builder y el Character-Psychologist 
+    actualicen y creen la documentación de soporte (perfiles de personajes, biblia del mundo),
+    cargando primero los artefactos existentes para mantener la continuidad.
+  inputs:
+    - name: obra_final_path
+      description: Ruta al documento final de la obra.
+      type: string
+      default: "docs/obra/final.md"
+    - name: characters_path
+      description: Ruta al directorio de perfiles de personajes.
+      type: string
+      default: "docs/characters/"
+    - name: world_path
+      description: Ruta al directorio de la biblia del mundo.
+      type: string
+      default: "docs/world/"
+    - name: enable_git_backup
+      description: Si es true, versiona los artefactos modificados con Git.
+      type: boolean
+      default: true
+  steps:
+    - name: Sincronizar Perfiles de Personajes
+      agent: character-psychologist
+      task: sincronizar_perfiles_desde_obra
+      inputs:
+        - source: obra_final_path
+          target: obra_path
+        - source: characters_path
+          target: existing_profiles_path
+        - source: enable_git_backup
+          target: enable_git_backup
+      output_to: character_sync_report
+
+    - name: Sincronizar Elementos del Mundo
+      agent: world-builder
+      task: sincronizar_mundo_desde_obra
+      inputs:
+        - source: obra_final_path
+          target: obra_path
+        - source: world_path
+          target: existing_world_path
+        - source: enable_git_backup
+          target: enable_git_backup
+      output_to: world_sync_report
