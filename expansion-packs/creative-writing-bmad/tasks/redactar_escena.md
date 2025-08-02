@@ -32,7 +32,7 @@ Generar un borrador inicial o refinado de una escena o capítulo, utilizando la 
       - `genero_literario`
       - `clasificacion_parental`
       - `tags`
-    - Consulta los `knowledge_files` cargados (ej. `data/world-bible.md`, `data/plot-outline.md`, `data/writing-styles/{{writing_style}}`) para asegurar la coherencia con el mundo, la trama y el estilo de escritura deseado.
+    - Consulta los `knowledge_files` cargados (ej. `data/writing-styles/{{writing_style}}`) para asegurar la coherencia con el mundo, la trama y el estilo de escritura deseado.
 
 3.  **Procesar Feedback (si aplica):**
     - Si `feedback_content` está presente:

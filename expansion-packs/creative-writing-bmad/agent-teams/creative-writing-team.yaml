@@ -3,6 +3,7 @@ bundle:
   icon: ✒️
   description: Equipo especializado en narrativa episódica, mundos, personajes y revisión.
   agents:
+    - nobel-literario
     - writer
     - editor
     - story-director

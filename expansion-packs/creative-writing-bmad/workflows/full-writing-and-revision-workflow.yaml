@@ -26,8 +26,8 @@ workflow:
   steps:
     - name: Generar Borrador Inicial
       if: "inputs.from == 'writer' or inputs.from == 'all'"
-      agent: writer
-      task: redactar_escena
+      agent: nobel-literario
+      task: masterpiece_writing
       inputs:
         detailed_plot_output: "{{inputs.detailed_plot_output}}"
         metadata_content: "{{inputs.metadata_content}}"
