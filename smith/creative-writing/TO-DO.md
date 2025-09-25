@@ -1,6 +1,6 @@
 # TO-DO: Revisión y Mejora del Expansion Pack "Creative Writing"
 
-Este documento describe las tareas pendientes para alinear el expansion pack con las guidelines de BMad y mejorar su usabilidad y potencia, basándose en el workflow de colaboración iterativa.
+Este documento describe las tareas pendientes para alinear el expansion pack con las guidelines y mejorar su usabilidad y potencia, basándose en el workflow de colaboración iterativa.
 
 ## Fase 1: Definición del Workflow y Agentes Base
 
@@ -12,7 +12,7 @@ Este documento describe las tareas pendientes para alinear el expansion pack con
     - [ ] **Nombre:** Cambiar el nombre del agente a `diego`.
     - [X] **Customization:** Investigar y documentar el propósito del campo `customization`. Provisionalmente, definirlo como un espacio para que el usuario final agregue reglas de estilo personales (ej. "Escribir siempre en primera persona", "Evitar el uso de la palabra 'muy'").
     - [X] **Comandos:**
-        - [X] **`redactar`**: Modificar la tarea para que actúe como un orquestador de la tarea `create-doc` del core de BMad. Debe ser responsable de pasar el template correcto (ej. `plantilla_borrador_escena.yaml`) y el contexto necesario (ej. `docs/world-bible.md`, `docs/plot-outline.md`).
+        - [X] **`redactar`**: Modificar la tarea para que actúe como un orquestador de la tarea `create-doc`. Debe ser responsable de pasar el template correcto (ej. `plantilla_borrador_escena.yaml`) y el contexto necesario (ej. `docs/world-bible.md`, `docs/plot-outline.md`).
         - [X] **`revisar-mundo`**: Renombrar a `consultar-biblia-mundo`. La tarea debe instruir al agente para que lea el archivo `docs/world-bible.md` y responda preguntas específicas sobre él, o verifique que una escena sea coherente con dicho documento.
 
 - [X] **Crear/Alinear Agente `editor.md`:**
@@ -59,7 +59,7 @@ Este documento describe las tareas pendientes para alinear el expansion pack con
 
 - [X] **Asignar Agentes Específicos en Workflows:**
     - [X] Revisar todos los archivos en `workflows/`.
-    - [X] Reemplazar `agent: bmad-orchestrator` con el agente más apropiado para cada tarea (ej. `writer`, `editor`, `plot-architect`, etc.).
+    - [X] Agentes más apropiado para cada tarea (ej. `writer`, `editor`, `plot-architect`, etc.).
     - [X] **Ejemplo (`creative-writing-full-workflow.yaml`):**
         - `generar_idea_inicial_brief` -> `agent: story-director`
         - `desarrollar_elementos_mundo` -> `agent: world-builder`
@@ -99,7 +99,7 @@ Este documento describe las tareas pendientes para alinear el expansion pack con
             - El `writer` produce `draft_v1.md`.
             - Un panel de 5 `beta-readers` (con diferentes perfiles definidos en sus archivos de agente) lee `draft_v1.md`.
             - Cada `beta-reader` genera un informe (`beta_report_N_v1.md`).
-            - Un agente `story-director` o `bmad-master` recopila los 5 informes, calcula la puntuación media y genera un informe consolidado (`consolidated_report_v1.md`).
+            - Un agente `story-director` recopila los 5 informes, calcula la puntuación media y genera un informe consolidado (`consolidated_report_v1.md`).
             - El `writer` revisa el informe consolidado y produce `draft_v2.md`.
             - El ciclo se repite 5 veces.
         3.  **Selección del Mejor Borrador:**
@@ -122,7 +122,7 @@ Este documento describe las tareas pendientes para alinear el expansion pack con
     - [X] Crear una nueva tarea `consolidar-informes-beta` para el `story-director`.
     - [X] Crear una nueva tarea `decidir_continuar_beta_cycle` para el `story-director`.
     - [X] Crear una nueva tarea `seleccionar_mejor_borrador` para el `story-director`.
-    - [X] Crear una nueva tarea `finalizar_obra` para el `bmad-master`.
+    - [X] Crear una nueva tarea `finalizar_obra`.
 
 ## Fase 6: Base de Conocimiento para World-Builder
 

@@ -47,7 +47,9 @@
 ## Constitution Check
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- **Principio I: Instrucción mediante Archivos de Texto** - ¿La funcionalidad propuesta se basa en la manipulación o generación de archivos Markdown/YAML?
+- **Principio II: Flujos de Trabajo Guiados** - ¿El plan de implementación sigue un flujo de trabajo definido y predecible?
+- **Principio III: Conciencia del Contexto** - ¿La solución requiere que el agente cargue y utilice conocimiento específico del dominio de forma dinámica?
 
 ## Project Structure
 
@@ -145,7 +147,7 @@ ios/ or android/
    - Quickstart test = story validation steps
 
 5. **Update agent file incrementally** (O(1) operation):
-   - Run `.specify/scripts/powershell/update-agent-context.ps1 -AgentType gemini`
+   - Run `.specify/scripts/powershell/update-agent-context.ps1 -AgentType qwen`
      **IMPORTANT**: Execute it exactly as specified above. Do not add or remove any arguments.
    - If exists: Add only NEW tech from current plan
    - Preserve manual additions between markers
