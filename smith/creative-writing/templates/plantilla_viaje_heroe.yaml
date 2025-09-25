@@ -1,0 +1,26 @@
+template:
+  name: El Viaje del Héroe
+  description: Una plantilla que detalla las etapas del monomito.
+  content: |
+    # El Viaje del Héroe
+
+    ## Parte 1: La Partida
+
+    *   **El Mundo Ordinario:**
+    *   **La Llamada a la Aventura:**
+    *   **El Rechazo de la Llamada:**
+    *   **El Encuentro con el Mentor:**
+    *   **El Cruce del Primer Umbral:**
+
+    ## Parte 2: La Iniciación
+
+    *   **Las Pruebas, los Aliados y los Enemigos:**
+    *   **La Aproximación a la Caverna Más Profunda:**
+    *   **La Odisea (La Prueba Suprema):**
+    *   **La Recompensa:**
+
+    ## Parte 3: El Regreso
+
+    *   **El Camino de Vuelta:**
+    *   **La Resurrección:**
+    *   **El Regreso con el Elixir:**

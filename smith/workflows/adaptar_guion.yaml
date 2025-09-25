@@ -1,0 +1,21 @@
+workflow:
+  name: adaptar_guion
+  agent: smith
+  description: >
+    Toma una obra literaria finalizada y la convierte en un primer borrador de guion.
+    El workflow se activa mediante el comando '/inicia adaptar_guion'.
+  outputs:
+    artifact: "docs/guion/draft.md"
+
+  steps:
+    - name: generate_script
+      task: genera
+      description: >
+                Actuando como el guionista descrito en el perfil @knowledge_base/motion-picture-agents/screenwriter.md 
+        analiza el siguiente material @docs/obra/final.md
+        Identifica el conflicto central, la estructura de tres actos y los arcos de los personajes.
+        Luego, escribe un primer borrador de un guion cinematográfico en formato estándar.
+        Asegúrate de transformar la prosa en acciones visuales y diálogos concisos.
+        **IMPORTANTE**: Cada cambio de locación principal (indicado por `EXT.` o `INT.`) debe estar precedido por un encabezado de escena numerado en formato markdown, como `### ESCENA 1`, `### ESCENA 2`, etc.
+      outputs:
+        final_status: "Escribe el borrador en 'docs/guion/draft.md'."

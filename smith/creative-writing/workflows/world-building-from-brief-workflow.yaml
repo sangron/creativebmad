@@ -1,0 +1,59 @@
+workflow:
+  name: Flujo de Trabajo de Construcción de Mundo desde Brief Existente
+  description: Un flujo de trabajo que permite iniciar la construcción del mundo con un brief inicial ya generado.
+  inputs:
+    - name: initial_brief_path
+      description: La ruta al archivo que contiene el brief inicial ya generado.
+      type: string
+      required: true
+    - name: writing_style
+      description: El estilo de escritura a utilizar.
+      type: string
+      default: jk_rowling.md
+  steps:
+    - name: Leer Contenido del Brief
+      agent: bmad-master # O un agente genérico que pueda leer archivos
+      task: read_file_content
+      inputs:
+        - file_path: "{{inputs.initial_brief_path}}"
+      output_to: brief_content
+
+    - name: Desarrollar Elementos del Mundo
+      agent: world-builder
+      task: desarrollar_elementos_mundo
+      input_from: brief_content
+      output_to: world_elements
+      knowledge_files:
+        - data/world-building/architecture.md
+        - data/world-building/geography.md
+        - data/world-building/history.md
+        - data/world-building/astronomy.md
+
+    - name: Crear Perfil de Personaje
+      agent: character-psychologist
+      task: crear_perfil_personaje
+      input_from: world_elements
+      output_to: character_profile
+      knowledge_files:
+        - data/arquetipos-personaje.md
+
+    - name: Estructurar Trama Detallada
+      agent: plot-architect
+      task: estructurar_trama_detallada
+      input_from: character_profile
+      output_to: detailed_plot
+      knowledge_files:
+        - data/teorias-narrativas.md
+
+    - name: Validar Coherencia de la Trama
+      agent: story-director
+      task: validar_coherencia_trama
+      input_from: detailed_plot
+      output_to: validated_plot
+
+    - name: Redactar y Revisar Escena/Capítulo
+      workflow: writing-cycle-workflow.yaml
+      input_from: validated_plot
+      output_to: final_draft
+      knowledge_files:
+        - data/writing-styles/{{writing_style}}

@@ -1,0 +1,26 @@
+template:
+  name: Plantilla de Análisis de Diálogo
+  description: Una plantilla para analizar y mejorar diálogos (subtexto, ritmo, voz del personaje).
+  content: |
+    # Análisis de Diálogo
+
+    **Escena/Fragmento de Diálogo:**
+    *   
+
+    **Personajes Involucrados:**
+    *   
+
+    **Objetivo del Diálogo (Qué debe lograr):**
+    *   
+
+    **Subtexto (Lo que no se dice explícitamente):**
+    *   
+
+    **Ritmo y Flujo (Naturalidad, pausas):**
+    *   
+
+    **Voz del Personaje (Distintiva, coherente con su personalidad):**
+    *   
+
+    **Mejoras Sugeridas:**
+    *   

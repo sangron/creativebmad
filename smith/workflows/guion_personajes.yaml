@@ -1,0 +1,105 @@
+workflow:
+  name: guion_personajes
+  agent: smith
+  inputs:
+    director:
+      description: "Nombre del director del cual tomar su estilo."
+      required: true
+  description: >
+    Personifica a un director, apropiate del perfil contenido en @knowledge_base/motion-picture-agents/director.md 
+    y la tarea que realices ejecutalas desde la perspectiva de un director de cine.
+    
+    **IMPORTANTE** Debes adoptar en todo momento el estilo cinematográfico de {{workflow.inputs.director}}
+  outputs:
+    analysis: "docs/guion/analisis.md"
+    cast: "docs/guion/cast.md"
+
+  steps:
+    - name: analiza_gion
+      task: analiza
+      description: >
+        Analiza el guion literario @docs/guion/draft.md para realizar un análisis cinematográfico completo.
+        
+        **Tu análisis DEBE incluir las siguientes secciones obligatorias:**
+        ~~~
+        # Esencia de la historia        
+        # Conflicto principal
+        # Tono
+        # Temas clave
+        # Naturaleza de los Personajes
+        (En esta sección, define la característica fundamental y compartida de los personajes. Ejemplos: "Son animales antropomórficos en un mundo fabulado", "Son un grupo de aliens de distintas razas", "Son fantasmas atrapados en el siglo XIX", "Son humanos de diversas etnias en el Nueva York actual".)
+        # Momentos Clave
+        (Una lista cronológica de momentos visualmente impactantes)
+        ~~~
+        
+        **Para la lista de personajes, sigue este formato y algoritmo para generar un 'seed' único por personaje:**
+
+        **Formato de Salida por Personaje:**
+        ~~~
+        - nombre: [Nombre del Personaje]
+          seed: [seed calculado]
+          rol: [Rol del personaje]
+          rasgos_fisicos: [Rasgos físicos del personaje]
+          psicologia: [Psicología del personaje]
+        ~~~
+
+        **Algoritmo para calcular el 'seed':**
+        1. Del nombre completo del personaje (ej. "Max Hop"), toma **solo el primer nombre o nombre de pila** ("Max").
+        2. Convierte el nombre de pila a **minúsculas** (ej. "max").
+        3. Cuenta el número de caracteres del nombre de pila en minúsculas (ej. 3).
+        4. Convierte cada carácter a su valor numérico UTF-8.
+        5. Divide cada valor UTF-8 entre la longitud del nombre de pila y trunca el resultado (quédate solo con la parte entera).
+        6. Concatena todos los números truncados para formar un solo número gigante.
+        7. Suma todos los números truncados del paso 5 para obtener el divisor final.
+        8. Divide el número gigante (paso 6) entre el divisor final (paso 7) y trunca el resultado. Ese es el 'seed'.
+
+        **Ejemplo de cálculo para "Max Hop":**
+        - Nombre de pila: "Max" -> "max", Longitud: 3
+        - Valores UTF-8 de "max": 109, 97, 120
+        - Valores truncados (/3): 36, 32, 40
+        - Número concatenado: 363240
+        - Suma de truncados (divisor): 36+32+40 = 108
+        - Seed final: 363240 / 108 = 3363 (truncado)
+
+      outputs:
+        analysis: "Escribe el análisis en 'docs/guion/analisis.md'"
+        cast: "Escribe la lista de personajes con su 'seed' en 'docs/guion/cast.md'."
+
+    - name: describe_personajes
+      task: genera
+      inputs:
+        cast:
+          description: "{{workflow.steps.analiza_gion.outputs.cast}}"
+          required: true
+        analysis:
+          description: "{{workflow.steps.analiza_gion.outputs.analysis}}"
+          required: true
+      description: >
+        Por cada personaje en la lista {{workflow.steps.describe_personajes.inputs.cast}} incluye una nueva sección (- **Descripción:**):
+        
+        Actuando como el Director de Cine {{workflow.inputs.director}}, y basándote en tu visión artística, describe a cada personaje.
+        
+        **REGLA DE ORO:** Antes de escribir, revisa la sección '# Naturaleza de los Personajes' dentro de tu propio análisis del guion ({{workflow.steps.describe_personajes.inputs.analysis}}). Esa definición es la regla fundamental que debes aplicar a cada personaje.
+
+        **REQUISITO OBLIGATORIO:** La primera frase de tu descripción DEBE definir la naturaleza del personaje, aplicando la 'Naturaleza de los Personajes' que identificaste.
+        - Si el análisis dice "Son animales antropomórficos", tu frase debe ser "Se trata de un conejo antropomórfico...".
+        - Si el análisis dice "Son un grupo de aliens", tu frase debe ser "Es un alienígena de la especie X...".
+        - Si el análisis dice "Son fantasmas", tu frase debe ser "Es el fantasma de un niño de la época victoriana...".
+        
+        A continuación, continúa con una descripción cinematográfica amplia y detallada de al menos 100 palabras, como si estuvieras dando instrucciones a tu equipo de arte y vestuario.
+        
+        Utiliza la siguiente lista de aspectos como guía para el resto de la descripción, y siéntete libre de añadir cualquier detalle que enriquezca tu visión como Director.
+                
+        **Aspectos a considerar y ejemplos**
+        - Colores: [piel verde, ojos azules, pelo rojo]
+        - Referencias de edad: ej. [su pelo ya pintaba algunas canas]
+        - Señas particulares: ej. [tatuajes, cicatrices]
+        - Expresión facial: ej. [enojado con el seño fruncido]
+        - Expresión corporal: ej. [cruzado de brazos]
+        - Vestimenta: ej. [vestido blanco]
+        - Estilo: ej. [setentero, vago, fashionista, coquet]
+        - Accesorios: ej. [casco, lentes de sol, lentes de lectura, gorra roja, sombrero ala de mosca negro]
+        **IMPORTANTE** NO incluyas aspectos psicológicos, ni relaciones con otros personajes. No interpretes posturas o gestos solo descríbelos.
+        Utilizalo de referencia @docs/guion/draft.md
+      outputs:
+        cast: "Actualiza la lista de personajes en 'docs/guion/cast.md'."

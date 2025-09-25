@@ -1,0 +1,26 @@
+template:
+  name: Plantilla de Análisis de Conflicto
+  description: Una plantilla para desglosar y analizar los diferentes tipos de conflictos en la historia (interno, externo, interpersonal).
+  content: |
+    # Análisis de Conflicto
+
+    **Nombre del Conflicto:**
+    *   
+
+    **Tipo de Conflicto (Interno, Externo, Interpersonal, Hombre vs. Naturaleza, etc.):**
+    *   
+
+    **Personajes/Fuerzas Involucradas:**
+    *   
+
+    **Origen del Conflicto:**
+    *   
+
+    **Desarrollo del Conflicto a lo largo de la Trama:**
+    *   
+
+    **Impacto en los Personajes y la Trama:**
+    *   
+
+    **Resolución Propuesta (o Consecuencias):**
+    *   

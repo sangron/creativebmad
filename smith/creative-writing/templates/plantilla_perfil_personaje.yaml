@@ -1,0 +1,32 @@
+template:
+  name: Perfil de Personaje
+  description: Una plantilla para crear perfiles de personajes detallados.
+  content: |
+    # Perfil de Personaje
+
+    **Nombre:**
+    *   
+
+    **Edad:**
+    *   
+
+    **Arquetipo:**
+    *   
+
+    **Rol en la Historia:**
+    *   
+
+    **Motivaciones:**
+    *   
+
+    **Miedos:**
+    *   
+
+    **Historia Personal (Trasfondo):**
+    *   
+
+    **Relaciones con otros Personajes:**
+    *   
+
+    **Arco de Transformación (Evolución Esperada):**
+    *   

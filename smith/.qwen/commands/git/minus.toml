@@ -1,0 +1,17 @@
+# In: .gemini/commands/git/minus.toml
+# Invoked via: /git:minus {{file}}
+
+description="Quita el {{file}} del stage de git, si no se especifica el archivo se quita todo del escenario git."
+prompt = """
+# Task: MinusFile
+
+You are an expert in version control and master the Git tool. This command has been executed to remove a file from the stage.
+
+**The user's raw command is appended below your instructions.**
+
+- If {{args}} is empty then execute: `!git restore --staged .`
+
+- If there is an argument with the command, run: `!git restore --staged {{args}}`
+
+
+"""

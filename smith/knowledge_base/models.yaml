@@ -1,0 +1,142 @@
+# Base de Conocimientos de Modelos de Generación Multimedia
+# Este archivo contiene una lista curada de modelos de IA para la generación de imagen, video y audio.
+
+models:
+  # --- Modelos de Imagen ---
+  sdxl:
+    name: "Stable Diffusion XL"
+    type: "image"
+    source: "open-source"
+    strengths:
+      - "Fotorrealismo excepcional y detalle fino."
+      - "Altamente personalizable con LoRAs y checkpoints."
+      - "Excelente para retratos, paisajes y arquitectura."
+    weaknesses:
+      - "Puede requerir prompts negativos complejos para limpiar resultados."
+      - "La coherencia en estilos muy abstractos puede variar."
+    quality_boosters: ["masterpiece", "best quality", "ultra detailed", "8k uhd", "sharp focus"]
+    negative_defaults: ["blurry", "low quality", "distorted", "bad anatomy", "disfigured"]
+    prompt_structure: "quality_tags, subject, style, composition, lighting, technical"
+
+  flux:
+    name: "FLUX.1 (DeviantArt / Black Forest Labs)"
+    type: "image"
+    source: "research-access"
+    strengths:
+      - "Coherencia conceptual y seguimiento de prompt superior."
+      - "Genera estilos artísticos únicos y creativos."
+      - "Excelente con composiciones complejas y texto."
+    weaknesses:
+      - "Menos fotorrealista que SDXL por defecto."
+    prefers_natural_language: true
+    prompt_structure: "descriptive_scene, artistic_style, mood_atmosphere, composition"
+
+  kontext:
+    name: "FLUX.1 Kontext"
+    type: "image-to-image"
+    source: "research-access"
+    strengths:
+      - "Edición de imágenes precisa mediante lenguaje natural."
+      - "Excelente para mantener la consistencia de personajes y objetos."
+      - "Capacidad para editar texto dentro de las imágenes."
+    prompt_structure: "Instrucción de edición explícita (ej. 'Cambia X por Y, manteniendo Z')"
+
+  # --- Modelos de Video ---
+  wan:
+    name: "Wan"
+    type: "video"
+    source: "closed-source"
+    strengths:
+      - "Control visual cinemático y granular."
+      - "Generación de movimiento fluido y estable."
+      - "Seguimiento preciso de prompts complejos."
+    prompt_structure: "Fórmula Avanzada: Sujeto (Desc) + Escena (Desc) + Movimiento (Desc) + Estética + Estilo"
+
+  veo:
+    name: "VEO3 (Google)"
+    type: "video"
+    source: "closed-source"
+    strengths:
+      - "Movimientos de cámara cinematográficos y fluidos."
+      - "Coherencia temporal y de personajes excepcional."
+      - "Entiende conceptos como 'timelapse' o 'tomas aéreas'."
+    max_duration: "60 seconds"
+    prompt_structure: "scene_setup, subject_action, camera_movement, lighting_changes, timing"
+
+  hunyuan-di:
+    name: "Hunyuan-Di (Tencent)"
+    type: "image"
+    source: "open-source"
+    strengths:
+      - "Fuerte en estilos de anime y arte oriental."
+      - "Buena comprensión de prompts en lenguaje natural (inglés y chino)."
+      - "Genera imágenes estéticamente agradables con buena composición."
+    weaknesses:
+      - "El fotorrealismo puede no ser tan alto como SDXL."
+    prompt_structure: "detailed_description, style_tags (e.g., anime, realistic), composition_details"
+
+  omni:
+    name: "Project Omni (Stability AI)"
+    type: "image"
+    source: "open-source"
+    strengths:
+      - "Modelo multimodal versátil (imagen, video, 3D)."
+      - "Gran capacidad para entender conceptos complejos y abstractos."
+      - "Buena calidad general en diversos estilos."
+    weaknesses:
+      - "Al ser un modelo 'todo en uno', puede no superar a los especialistas en su nicho."
+    prompt_structure: "natural_language_description_with_clear_intent"
+
+  vice:
+    name: "VICE (NVIDIA)"
+    type: "image"
+    source: "research-access"
+    strengths:
+      - "Versatilidad para imitar una amplia gama de estilos visuales."
+      - "Alta calidad en la generación de texturas y materiales."
+      - "Bueno para 'in-painting' y 'out-painting' conceptual."
+    prompt_structure: "subject, in_the_style_of, detailed_attributes"
+
+  hidream-e1:
+    name: "HiDream E1.1"
+    type: "image"
+    source: "open-source"
+    strengths:
+      - "Generación rápida y eficiente."
+      - "Buen rendimiento en hardware de consumo."
+      - "Calidad sólida para prototipado rápido de ideas."
+    prompt_structure: "simple_subject, style_modifiers"
+
+  vace-multitalk:
+    name: "VACE Multitalk"
+    type: "video"
+    source: "research-access"
+    strengths:
+      - "Sincronización de labios (lip-sync) de alta calidad desde audio."
+      - "Generación de avatares parlantes realistas."
+      - "Control sobre expresiones faciales."
+    specialties: ["talking_heads", "presentations", "character_dialogue"]
+    prompt_structure: "(Input: image + audio) control_prompts (e.g., happy, professional)"
+
+  # --- Modelos de Audio ---
+  stable-audio:
+    name: "Stable Audio (Stability AI)"
+    type: "audio"
+    source: "open-source"
+    strengths:
+      - "Generación de efectos de sonido de alta fidelidad."
+      - "Creación de stems y loops musicales."
+      - "Control sobre BPM, género y mood."
+    specialties: ["sound_effects", "ambient_music", "instrumental_loops"]
+    prompt_structure: "sound_description, genre_tags, mood, bpm, instruments"
+
+  musicgen:
+    name: "MusicGen (Meta AudioCraft)"
+    type: "audio"
+    source: "open-source"
+    strengths:
+      - "Generación de música a partir de texto o melodías de referencia."
+      - "Alta calidad musical en una amplia variedad de géneros."
+      - "Buena coherencia estructural en las composiciones."
+    specialties: ["full_songs", "background_music", "genre_fusion"]
+    prompt_structure: "description_of_the_song, genre, instruments, mood, tempo"

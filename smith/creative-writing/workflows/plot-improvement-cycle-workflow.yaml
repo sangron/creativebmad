@@ -1,0 +1,44 @@
+workflow:
+  name: Ciclo de Mejora de Trama
+  description: Orquesta un ciclo iterativo de mejora de la trama y artefactos asociados, basado en la retroalimentación de validación.
+  inputs:
+    - name: initial_detailed_plot_path
+      description: Ruta al archivo de la trama detallada inicial (ej. docs/plot/detailed_plot.md).
+      type: string
+      required: true
+    - name: initial_validation_report_path
+      description: Ruta al informe de validación inicial (ej. docs/plot/validation_report.md).
+      type: string
+      required: true
+    - name: initial_has_more_suggestions
+      description: Indica si el informe de validación inicial tiene sugerencias de mejora.
+      type: boolean
+      required: true
+    - name: enable_git_backup
+      description: Si es true, inicializa Git y versiona los artefactos.
+      type: boolean
+      default: false
+
+  steps:
+    - name: Ciclo de Mejora
+      type: loop
+      max_iterations: 3
+      continue_if: "{{loop.iteration < max_iterations & (loop.previous_output.has_more_suggestions | default: inputs.initial_has_more_suggestions)}}"
+      steps:
+        - name: Ejecutar Mejora de Plot
+          workflow: mejorar_plot_workflow.yaml
+          inputs:
+            current_detailed_plot_path: "{{loop.previous_output.final_detailed_plot_path | default: inputs.initial_detailed_plot_path}}"
+            validation_report_path: "{{loop.previous_output.final_validation_report_path | default: inputs.initial_validation_report_path}}"
+            agents_to_improve: "world-builder,character-psychologist,plot-architect" # Por ahora, todos los agentes. Esto podría ser dinámico en el futuro.
+            enable_git_backup: "{{inputs.enable_git_backup}}"
+            iteration: "{{loop.iteration}}"
+          output_to: improvement_iteration_output
+
+  outputs:
+    - name: final_detailed_plot_path
+      value: "{{steps.Ciclo_de_Mejora.last_output.improvement_iteration_output.final_detailed_plot_path}}"
+    - name: final_validation_report_path
+      value: "{{steps.Ciclo_de_Mejora.last_output.improvement_iteration_output.final_validation_report_path}}"
+    - name: final_has_more_suggestions
+      value: "{{steps.Ciclo_de_Mejora.last_output.improvement_iteration_output.has_more_suggestions}}"

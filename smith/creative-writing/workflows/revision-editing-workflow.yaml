@@ -1,0 +1,30 @@
+workflow:
+  name: Flujo de Trabajo de Revisión y Edición Iterativa
+  description: Un flujo de trabajo para revisar y editar iterativamente el contenido.
+  steps:
+    - name: Revisar Gramática y Ortografía
+      agent: editor
+      task: revisar_gramatica_ortografia
+      output_to: grammar_checked
+
+    - name: Mejorar Estilo y Fluidez
+      agent: editor
+      task: mejorar_estilo_fluidez
+      input_from: grammar_checked
+      output_to: style_improved
+      knowledge_files:
+        - data/tecnicas-escritura.md
+
+    - name: Generar Informe de Lector Beta
+      agent: beta-reader
+      task: generar_informe_lector_beta
+      input_from: style_improved
+      output_to: beta_report
+
+    - name: Ajustar Visión Narrativa
+      agent: story-director
+      task: ajustar_vision_narrativa
+      input_from: beta_report
+      output_to: narrative_adjusted
+      knowledge_files:
+        - data/generos-literarios.md

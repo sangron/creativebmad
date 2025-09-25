@@ -1,0 +1,116 @@
+# Workflow: Generación de Imágenes de Escenarios
+# Versión 1.0 - Con Iteración
+
+workflow:
+  name: referencias_escenario
+  agent: smith
+  inputs:
+    momento_clave:
+      description: "El nombre del momento clave del guion para el cual se generarán imágenes. Si no se especifica, se generarán imágenes para todos los momentos clave."
+      required: false
+  description: >
+    Este workflow iterativo permite generar imágenes de escenarios a partir de un archivo de guion.
+    Si se especifica un momento clave, se generará una imagen para ese momento clave.
+    Si no se especifica un momento clave, se generarán imágenes para todos los momentos claves del archivo
+  outputs:
+    escenarios_updated: "escenarios.md actualizado con enlaces a imágenes generadas"
+
+steps:
+  - name: read_settings
+    task: analiza
+    description: >
+      Lee el archivo @docs/guion/escenarios.md 
+      Si se especifica {{referencias_escenario.inputs.momento_clave}} extrae el titulo y la descripción.
+      Si NO se especifica {{referencias_escenario.inputs.momento_clave}}, extrae el titulo y la descripción de TODOS los escenarios.
+    outputs:
+      escenarios: "Lista de diccionarios con 'titulo' y 'descripcion' del escenario o escenarios extraídos del archivo escenarios.md."
+
+  - name: cliclo_optimizar_generar
+    task: genera
+    depends_on: ["read_settings"]
+    type: loop
+    max_iterations: "{{steps.read_settings.outputs.escenarios | length}}"
+    steps:
+      - name: optimizar_prompt
+        inputs:
+          prompt: "{{steps.read_settings.outputs.escenarios[i].descripcion}}"
+        workflow: workflows/optimizar_prompt.yaml
+        description: >
+          Toma la descripcion y pasalo como parametro `prompt`.
+        outputs:
+          prompt_optimizado: "prompts e información relevante para generar la imagen del personaje actual."
+          conocimiento_utilizado: "Ruta al archivo de conocimiento del modelo utilizado para la optimización."
+
+      - name: ciclo_generar_validar
+        task: genera
+        depends_on: ["optimizar_prompt"]
+        type: loop
+        max_iterations: 5
+        continue_if: "{{steps.paso_intermedio.outputs.valida}} == 'false'"
+        steps:
+          - name: generar_imagen
+            task: genera
+            tool: mcp
+            description: >
+              **IMPORTANTE**: Asegurate de que el prompt esta en inglés, si no lo está, tradúcelo utilizando las capacidades de traducción del modelo.
+              - Genera una imagen basada en {{steps.optimizar_prompt.outputs.prompt_optimizado}}.
+              - **NOTA**: Esta herramienta utiliza mcp http streameable. Deberás esperar a que el proceso de generación de la imagen finalice. El progreso se mostrará en la consola con mensajes como `1/30`, `2/30`, ..., `30/30`. Al finalizar, la herramienta devolverá un JSON con la URL de la imagen generada.
+            outputs:
+              imagen_url: "`image_url` de la respuesta de la herramienta mcp."
+
+          - name: guardar_imagen
+            task: run_shell_command
+            depends_on: ["generar_imagen"]
+            description: >
+              Ejecuta el comando !curl -o "docs/guion/escenarios/{{ (steps.read_settings.outputs.escenarios[i].titulo) | replace(' ', '_') | replace('-', '_') | replace('/', '_') | replace('', '_') }}/referencia_{{ciclo_generar_validar.loop.iteration}}.png" {{steps.generar_imagen.outputs.imagen_url}}
+            outputs:
+              imagen_path: "docs/guion/escenarios/{{ (steps.read_settings.outputs.escenarios[i].titulo) | replace(' ', '_') | replace('-', '_') | replace('/', '_') | replace('', '_') }}/referencia_{{ciclo_generar_validar.loop.iteration}}.png"
+          
+          - name: leer_archivo
+            depends_on: ["guardar_imagen"]
+            tool: ReadFileTool
+            description: "@{{steps.guardar_imagen.outputs.imagen_path}}"
+
+          - name: analizar_imagen
+            task: analiza
+            depends_on: ["leer_archivo"]
+            description: >
+              **IMPORTANTE** Criterios de validación:
+              - La imagen debe representar fielmente la descripción del escenario.
+              - El escenario debe ser reconocible y estar bien definido.
+              - No deben haber personajes en la imagen.
+        
+              - Si la imagen NO cumple con los criterios de validación y la descripción {{steps.read_settings.outputs.escenarios[i].descripcion}}
+                1. Lee @{{steps.optimizar_prompt.outputs.conocimiento_utilizado}} y ajusta {{steps.optimizar_prompt.outputs.prompt_optimizado}} para mejorar la imagen, las nuevas caracteristicas integralas **en inglés** al inicio del prompt, las menos relevantes al final, incluso puedes eliminar las que no aporten valor. Considera tambien ajustar caracteristicas como el guidance scale para forzar al modelo a seguir el prompt.
+              - Si la imagen SI cumple con los criterios de validación establece `{{steps.paso_intermedio.outputs.valida}} = true`
+            outputs:
+              valida: "false" # o "true" basado en la validación
+            
+          - name: involucrar_usuario
+            if: "{{steps.paso_intermedio.outputs.valida}} == true or {{ciclo_generar_validar.loop.iteration}} == 4"
+            depends_on: ["paso_intermedio"]
+            description: >
+              - Mostrar al usuario `{{steps.read_settings.outputs.escenarios[i].seed}} - {{steps.optimizar_prompt.outputs.prompt_optimizado}}`
+              - Preguntar al usuario si quiere hacer cambios al prompt o los ajustes.
+            outputs:
+              respuesta: "Respuesta del usuario sobre si desea hacer cambios al prompt o ajustes."
+
+          - name: continuar_ciclo
+            if: "{{steps.involucrar_usuario.outputs.respuesta}} afirmativa"
+            depends_on: ["involucrar_usuario"]
+            description: >
+              Establece {{steps.paso_intermedio.outputs.valida}} = false para continuar el ciclo de generación y validación.
+              Si el usuario incluye en su respuesta las modificaciones que desea hacer al prompt,
+              integra las modificaciones **en inglés** al inicio del prompt optimizado {{steps.optimizar_prompt.outputs.prompt_optimizado}}
+
+        outputs:
+          referencia_personaje: "{{steps.generar_imagen.outputs.imagen_path}}"
+
+      - name: actualizar_cast
+        task: analiza
+        depends_on: ["ciclo_generar_validar"]
+        description: >
+          Para el personaje crea una propiedad nueva "referencia" y establece el path relativo de la imagen del presonaje en formato markdown 
+          Ej. `- referencia: ![{{steps.read_settings.outputs.escenarios[i].nombre}}]({{steps.ciclo_generar_validar.outputs.referencia_personaje}})`
+          Actualiza el archivo docs/guion/cast.md con los cambios.
+a propiedad.

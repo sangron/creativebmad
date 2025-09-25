@@ -1,0 +1,28 @@
+template:
+  name: Plantilla de Sistema de Magia o Ciencia Avanzado
+  description: Una plantilla más detallada para sistemas complejos de magia o ciencia, incluyendo reglas, limitaciones, historia y cómo afecta a la sociedad.
+  content: |
+    # Sistema de Magia/Ciencia Avanzado
+
+    ## 1. Fundamentos del Sistema
+    *   **Nombre del Sistema:**
+    *   **Origen/Fuente de Poder:**
+    *   **Principios Fundamentales/Leyes:**
+
+    ## 2. Mecánicas y Limitaciones
+    *   **Cómo Funciona (Mecánicas Detalladas):**
+    *   **Costos y Consecuencias de Uso:**
+    *   **Limitaciones y Debilidades:**
+
+    ## 3. Usuarios y Sociedad
+    *   **Quién Puede Usarlo (Requisitos, Habilidades):**
+    *   **Impacto en la Sociedad y la Cultura:**
+    *   **Organizaciones/Facciones Relacionadas:**
+
+    ## 4. Historia y Evolución
+    *   **Historia del Sistema (Descubrimiento, Desarrollo):**
+    *   **Eventos Clave Relacionados:**
+
+    ## 5. Ejemplos de Aplicación
+    *   **Ejemplos de Uso Común:**
+    *   **Ejemplos de Uso Avanzado/Peligroso:**

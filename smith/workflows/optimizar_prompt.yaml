@@ -1,0 +1,41 @@
+# Workflow: Ingeniería de Prompts para Generación Multimedia
+# Versión 2.7 - Con Paso de Presentación Explícito
+
+workflow:
+  name: optimizar_prompt
+  agent: smith
+  inputs:
+    prompt:
+      description: "El prompt inicial del usuario que describe la creación deseada."
+      required: true
+  description: >
+    **IMPORTANTE**: Al realizar la optimización considera siempre la traducción al inglés del prompt, aunque el prompt original esté en otro idioma.
+    Un proceso estructurado para analizar, optimizar y generar prompts para imágenes, video y audio.
+    Presenta el resultado en formato markdown.
+  outputs:
+    prompt_optimizado: "{{steps.optimize_prompt.outputs.optimization}}"
+    conocimiento_utilizado: "knowledge_base/models/{{steps.pick_model.outputs.name}}.md"
+  # Definición detallada de cada paso del workflow.
+  steps:
+    - name: pick_model
+      task: analiza
+      description: >
+        1. Si esta disponible el tool mcp `media-generation` `get_current_model_state` selecciona el modelo que esta disponible en este momento.
+
+        2. Si NO esta disponible el tool mcp          
+          1. Analiza el prompt {{workflow.inputs.prompt}} para extraer su intención, formato y requisitos.
+          2. Basándose en este análisis, selecciona el modelo más adecuado de @knowledge_base/models.yaml
+          3. Seleccionar el nombre del mejor modelo para optimizar el prompt del usuario según su intención
+      outputs:
+        name: "Utiliza el nombre del modelo elegido en el siguiente paso."
+
+    - name: optimize_prompt
+      task: genera
+      depends_on: ["pick_model"]
+      description: >
+        Optimiza el prompt {{workflow.inputs.prompt}} y sugiere ajustes de configuración utilizando los 
+        conocimientos del modelo en el archivo @knowledge_base/models/{{steps.pick_model.outputs.name}}.md
+        y utiliza este template @templates/{{steps.pick_model.outputs.name}}.md para estructurarlo.
+        **Importante** NO lo incluyas dentro de un bloque de código markdown.
+      outputs:
+        optimization: "Optimización del prompt y sugerencias"

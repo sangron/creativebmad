@@ -1,0 +1,166 @@
+workflow:
+  name: Generación Inicial de Historia Automatizada
+  description: Genera los artefactos iniciales de la historia (brief, mundo, personajes, trama) de forma automatizada a partir de un archivo de visión.
+  inputs:
+    - name: vision_path
+      description: Ruta al archivo que contiene la visión completa de la historia (ej. usando plantilla_vision_usuario.md). Requerido si output_type es 'brief' o 'both'.
+      type: string
+      required: false # Ahora es opcional
+    - name: enable_git_backup
+      description: Si es true, inicializa Git y versiona los artefactos.
+      type: boolean
+      default: false
+    - name: output_type
+      description: Define qué parte del workflow se ejecutará ('brief', 'obra', o 'both').
+      type: string
+      default: "both"
+      enum: ["brief", "obra", "both"]
+
+  steps:
+    - name: Inicializar Git y Crear Rama (Condicional)
+      agent: bmad-orchestrator
+      task: check_and_init_git
+      if: "(inputs.output_type == 'brief' or inputs.output_type == 'both') and inputs.enable_git_backup"
+      inputs:
+        vision_file_path: "{{inputs.vision_path}}"
+
+    - name: Leer Contenido de la Visión
+      agent: bmad-orchestrator # O un agente genérico que pueda leer archivos
+      task: read_file_content
+      if: "inputs.output_type == 'brief' or inputs.output_type == 'both'"
+      inputs:
+        - file_path: "{{inputs.vision_path}}"
+      output_to: vision_content
+
+    - name: Generar Idea Inicial Detallada
+      agent: story-director
+      task: generar_idea_inicial_brief
+      if: "inputs.output_type == 'brief' or inputs.output_type == 'both'"
+      input_from: vision_content
+      output_to: initial_brief_output
+      knowledge_files:
+        - data/generos-literarios.md
+      inputs:
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        vision_file_path: "{{inputs.vision_path}}"
+        workflow_name: "initial-story-generation-workflow"
+        iteration: 0
+
+    - name: Manejar Merge de Continuación (Condicional)
+      agent: bmad-orchestrator
+      task: handle_continuation_merge
+      if: "(inputs.output_type == 'brief' or inputs.output_type == 'both') and inputs.enable_git_backup"
+      inputs:
+        initial_brief_output: "{{steps.Generar_Idea_Inicial_Detallada.outputs.initial_brief_output.path}}"
+        workflow_name: "initial-story-generation-workflow"
+        iteration: 0
+
+    - name: Desarrollar Elementos del Mundo
+      agent: world-builder
+      task: desarrollar_elementos_mundo
+      if: "inputs.output_type == 'brief' or inputs.output_type == 'both'"
+      input_from: initial_brief_output # Pasa el brief inicial ya interpretado
+      output_to: world_elements_output
+      knowledge_files:
+        - data/world-building/architecture.md
+        - data/world-building/geography.md
+        - data/world-building/history.md
+        - data/world-building/astronomy.md
+      inputs:
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "initial-story-generation-workflow"
+        iteration: 0
+
+    - name: Crear Perfil de Personaje
+      agent: character-psychologist
+      task: crear_perfil_personaje
+      if: "inputs.output_type == 'brief' or inputs.output_type == 'both'"
+      input_from: initial_brief_output # Pasa el brief inicial ya interpretado
+      output_to: character_profile_output
+      knowledge_files:
+        - data/arquetipos-personaje.md
+      inputs:
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "initial-story-generation-workflow"
+        iteration: 0
+
+    - name: Estructurar Trama Detallada
+      agent: plot-architect
+      task: estructurar_trama_detallada
+      if: "inputs.output_type == 'brief' or inputs.output_type == 'both'"
+      input_from: character_profile_output # Esta tarea aún depende de la salida de personajes
+      output_to: detailed_plot_output
+      knowledge_files:
+        - data/teorias-narrativas.md
+      inputs:
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "initial-story-generation-workflow"
+        iteration: 0
+
+    - name: Validar Coherencia de la Trama
+      agent: story-director
+      task: validar_coherencia_trama
+      if: "inputs.output_type == 'brief' or inputs.output_type == 'both'"
+      input_from: detailed_plot_output
+      output_to: validated_plot_output
+      inputs:
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "initial-story-generation-workflow"
+        iteration: 0
+
+    - name: Ciclo de Mejora de Trama (Condicional)
+      workflow: plot-improvement-cycle-workflow.yaml
+      if: "(inputs.output_type == 'brief' or inputs.output_type == 'both') and steps.Validar_Coherencia_de_la_Trama.outputs.validated_plot_output.has_more_suggestions"
+      inputs:
+        initial_detailed_plot_path: "{{steps.Estructurar_Trama_Detallada.outputs.detailed_plot_output.path}}"
+        initial_validation_report_path: "{{steps.Validar_Coherencia_de_la_Trama.outputs.validated_plot_output.path}}"
+        initial_has_more_suggestions: "{{steps.Validar_Coherencia_de_la_Trama.outputs.validated_plot_output.has_more_suggestions}}"
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+      output_to: final_plot_improvement_output
+
+    # Pasos para el modo 'obra' (leer artefactos existentes)
+    - name: Leer Trama Existente
+      agent: bmad-orchestrator
+      task: read_file_content
+      if: "inputs.output_type == 'obra'"
+      inputs:
+        - file_path: "docs/plot/detailed_plot.md"
+      output_to: existing_detailed_plot_content
+
+    - name: Leer Brief Existente
+      agent: bmad-orchestrator
+      task: read_file_content
+      if: "inputs.output_type == 'obra'"
+      inputs:
+        - file_path: "docs/briefs/brief_*.md"
+      output_to: existing_initial_brief_content
+
+    # Definir las variables finales para el ciclo de escritura
+    - name: Set Final Detailed Plot Path
+      type: set
+      value: "{{ steps.Ciclo_de_Mejora_de_Trama.outputs.final_plot_improvement_output.path | default(steps.Estructurar_Trama_Detallada.outputs.detailed_plot_output.path) if (inputs.output_type == 'brief' or inputs.output_type == 'both') else steps.Leer_Trama_Existente.outputs.existing_detailed_plot_content }}"
+      output_to: final_detailed_plot_path
+
+    - name: Set Final Brief Content
+      type: set
+      value: "{{ steps.Generar_Idea_Inicial_Detallada.outputs.initial_brief_output if (inputs.output_type == 'brief' or inputs.output_type == 'both') else steps.Leer_Brief_Existente.outputs.existing_initial_brief_content }}"
+      output_to: final_brief_output
+
+    - name: Extraer Sección de Metadatos del Brief
+      agent: story-director
+      task: extract_metadata_section_from_brief
+      if: "inputs.output_type == 'obra' or inputs.output_type == 'both'"
+      inputs:
+        brief_content: "{{steps.Set_Final_Brief_Content.outputs.final_brief_output}}"
+      output_to: extracted_metadata_section
+
+    - name: Iniciar Ciclo Completo de Escritura y Revisión
+      workflow: full-writing-and-revision-workflow.yaml
+      if: "inputs.output_type == 'obra' or inputs.output_type == 'both'"
+      inputs:
+        detailed_plot_output: "{{steps.Set_Final_Detailed_Plot_Path.outputs.final_detailed_plot_path}}"
+        metadata_content: "{{steps.Extraer_Sección_de_Metadatos_del_Brief.outputs.extracted_metadata_section}}"
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "{{inputs.workflow_name}}"
+        from: "all"
+      output_to: final_work_output

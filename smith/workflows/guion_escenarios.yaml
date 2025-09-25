@@ -1,0 +1,43 @@
+workflow:
+  name: guion_escenarios
+  agent: smith
+  inputs:
+    director:
+      description: "Nombre del director del cual tomar su estilo."
+      required: true
+  description: >
+    Personifica a un director, apropiate del perfil contenido en @knowledge_base/motion-picture-agents/director.md 
+    y la tarea que realices ejecutalas desde la perspectiva de un director de cine.
+    
+    **IMPORTANTE** Debes adoptar en todo momento el estilo cinematográfico de {{workflow.inputs.director}}
+  outputs:
+    escenarios: "docs/guion/escenarios.md"
+
+  steps:
+    - name: analiza_guion
+      task: analiza
+      description: >
+        Tu tarea es leer @docs/guion/draft.md y @docs/guion/analisis.md para detallar los escenarios de cada "Momento Clave".
+
+        **REGLAS CRÍTICAS E INQUEBRANTABLES:**
+        1.  **CERO PERSONAJES:** No menciones, nombres, hagas alusión o referencia a NINGÚN personaje. La descripción debe ser puramente del entorno, como un plató de cine vacío antes de que lleguen los actores.
+        2.  **CERO ACCIÓN:** No describas NINGUNA acción, evento o elemento de la trama que sucede en el escenario. Enfócate exclusivamente en el lugar.
+
+        **FORMATO DE SALIDA:**
+        Para cada Momento Clave, usa la siguiente estructura:
+        ```
+        # Título del Momento Clave
+
+        ## Descripción del Escenario
+        (Escribe aquí un párrafo de al menos 200 palabras)
+        ```
+
+        **QUÉ INCLUIR EN LA DESCRIPCIÓN DEL ESCENARIO:**
+        *   **Atmósfera y Emociones:** ¿Qué sensaciones evoca el lugar? (misterio, paz, tensión, etc.).
+        *   **Detalles Sensoriales:** Describe olores, sonidos y la sensación táctil del ambiente (humedad, calor, frío).
+        *   **Aspectos Visuales:** Detalla colores, tonos, iluminación, texturas y la escala de los elementos.
+        *   **Condiciones:** El clima y el momento del día (amanecer, noche, etc.).
+        *   **Tipo de Entorno:** Si es interior o exterior, natural o construido, salvaje o cuidado.
+
+      outputs:
+        escenarios: "Escribe el análisis en 'docs/guion/escenarios.md'"
