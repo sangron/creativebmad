@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+pnpm-lock.yaml
+bun.lock
+deno.lock
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Build output
+build/*.txt
+web-bundles/
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Development tools and configs
+.prettierignore
+.prettierrc
+.husky/
+
+# IDE and editor configs
+.windsurf/
+.trae/
+
+# AI assistant files
+CLAUDE.md
+.ai/*
+.claude
+.gemini
+
+# Project-specific
+test-project-install/*
+sample-project/*
+docs
+.idea

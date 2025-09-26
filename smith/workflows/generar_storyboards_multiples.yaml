@@ -1,0 +1,59 @@
+# Workflow: Generar Storyboards Múltiples
+# Coordinador para analizar múltiples escenas y generar sus storyboards
+
+name: generar_storyboards_multiples
+description: "Orquesta el proceso completo de generación de storyboards para múltiples escenas."
+
+agent: Smith
+
+inputs:
+  - name: scene_ids
+    type: array
+    description: "Lista de identificadores únicos de las escenas para las que se generarán storyboards. Si está vacío, se analizan todas las escenas disponibles."
+    default: []
+  - name: script_path
+    type: string
+    description: "Ruta al archivo de guion principal (ej. docs/guion/draft.md)."
+    default: "docs/guion/draft.md"
+  - name: cast_path
+    type: string
+    description: "Ruta al archivo del elenco (ej. docs/guion/cast.md)."
+    default: "docs/guion/cast.md"
+  - name: scenarios_path
+    type: string
+    description: "Ruta al archivo de escenarios (ej. docs/guion/escenarios.md)."
+    default: "docs/guion/escenarios.md"
+  - name: video_models
+    type: array
+    description: "Una lista de modelos de video para los que se optimizarán los prompts (ej. [veo3, wan2.1])."
+    default: ["veo3", "wan2.1"]
+
+outputs:
+  - name: storyboard_document_paths
+    type: array
+    description: "Lista de rutas a los documentos de storyboard final que incluyen imágenes y prompts."
+
+steps:
+  - step: 1
+    name: Analizar Múltiples Escenas
+    task: inicia
+    args:
+      workflow: analizar_escena
+      scene_ids: "{{scene_ids}}"
+      script_path: "{{script_path}}"
+      cast_path: "{{cast_path}}"
+      scenarios_path: "{{scenarios_path}}"
+
+  - step: 2
+    name: Generar Storyboard para Cada Escena
+    task: loop
+    args:
+      items: "{{steps.1.output.scene_list}}"  # Recibe la lista de escenas desde el paso anterior
+      as: scene_id
+      do:
+        - name: Generar Storyboard Individual
+          task: inicia
+          args:
+            workflow: generar_storyboard
+            scene_id: "{{scene_id}}"
+            video_models: "{{video_models}}"

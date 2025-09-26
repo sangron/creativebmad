@@ -1,0 +1,51 @@
+# Plantilla Shot List
+# Template for scene analysis output (shot list)
+
+id: plantilla_shot_list
+name: "Plantilla para Lista de Planos"
+version: 1.0
+
+config:
+  workflow_mode: single
+  interaction:
+    elicit: false
+
+structure:
+  header:
+    type: section
+    content: |
+      # Shot List para Escena {{scene_id}}
+      
+      Generado por el workflow `analizar_escena` basado en la escena del guion.
+      
+  shots_section:
+    type: section
+    instruction: |
+      Genera una lista de planos detallada para la escena {{scene_id}}.
+      Cada plano debe incluir los siguientes campos:
+      - shot_id: ID único del plano (ej. E1_P1, E1_P2)
+      - type: Tipo de plano (ej. Primer Plano, Plano Medio, Plano General)
+      - angle: Ángulo de cámara (ej. Ángulo Recto, Contrapicado, Picado)
+      - movement: Movimiento de cámara (ej. Fija, Seguimiento, Barrido)
+      - description: Descripción detallada de la acción y composición
+      - characters: Lista de personajes presentes en el plano
+    content: |
+      ## Planos
+      
+      {% for shot in shots %}
+      ### {{shot.shot_id}}: {{shot.type}}
+      
+      **Ángulo:** {{shot.angle}}  
+      **Movimiento:** {{shot.movement}}  
+      **Descripción:** {{shot.description}}  
+      **Personajes:** {{shot.characters | join: ", "}}
+      
+      {% endfor %}
+  
+  metadata:
+    type: section
+    content: |
+      ---
+      Fecha de generación: {{timestamp}}
+      Workflow: analizar_escena
+      Escena: {{scene_id}}

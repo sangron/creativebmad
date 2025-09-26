@@ -1,4 +1,4 @@
-# Tasks: Storyboard Interactivo
+# Tasks: Storyboard Interactivo - Updated
 
 **Input**: Design documents from `/specs/001-storyboard-interactivo-nuevo/`
 **Prerequisites**: plan.md (required), research.md, data-model.md, contracts/
@@ -40,34 +40,47 @@
 - Paths assume single project structure as defined in plan.md
 
 ## Phase 3.1: Setup
-- [ ] T001 Create `smith/docs/storyboards/` directory.
-- [ ] T002 Create `smith/workflows/analizar_escena.yaml` based on `specs/001-storyboard-interactivo-nuevo/contracts/analizar_escena.yaml`.
-- [ ] T003 Create `smith/workflows/generar_storyboard.yaml` based on `specs/001-storyboard-interactivo-nuevo/contracts/generar_storyboard.yaml`.
-- [ ] T003a Validate `docs/guion/` input files and schema (blocking): verify existence, accessibility, non-empty, and run line-level schema checks; fail early with detailed error.
-- [ ] T003b Check model compatibility and per-model templates (blocking): detect which target video models are supported by the environment and which per-model prompt templates exist; produce a model-compatibility report saved to `smith/docs/storyboards/model_compatibility_report.md`.
+- [X] T001 Create `smith/docs/storyboards/` directory.
+- [X] T002 Create `smith/workflows/analizar_escena.yaml` based on `specs/001-storyboard-interactivo-nuevo/contracts/analizar_escena.yaml`.
+- [X] T003 Create `smith/workflows/generar_storyboard.yaml` based on `specs/001-storyboard-interactivo-nuevo/contracts/generar_storyboard.yaml`.
+- [X] T003a Validate `docs/guion/` input files and schema (blocking): verify existence, accessibility, non-empty, and run line-level schema checks; fail early with detailed error.
+- [X] T003b Check model compatibility and per-model templates (blocking): detect which target video models are supported by the environment and which per-model prompt templates exist; produce a model-compatibility report saved to `smith/docs/storyboards/model_compatibility_report.md`.
 
 ## Phase 3.2: Core Implementation - Phase 1: Scene Analysis and Shot List Creation
-- [ ] T004 Implement `analizar_escena` workflow logic in `smith/workflows/analizar_escena.yaml` (reading script, cast, scenarios, generating shot list).
-- [ ] T005 Create `smith/creative-writing/templates/plantilla_shot_list.yaml` for `analizar_escena` workflow output.
+- [X] T004 Implement `analizar_escena` workflow logic in `smith/workflows/analizar_escena.yaml` (reading script, cast, scenarios, generating shot list) with support for multiple scenes.
+- [X] T005 Create `smith/creative-writing/templates/plantilla_shot_list.yaml` for `analizar_escena` workflow output.
 
 ## Phase 3.3: Core Implementation - Phase 2: Visual Composition Assisted by Web App
-- [ ] T006 Implement "Preparar Composición" step in `smith/workflows/generar_storyboard.yaml` (identifying visual assets, generating composition sketch JSON).
-- [ ] T007 Implement "Generar Screenshot de Composición" step in `smith/workflows/generar_storyboard.yaml` (calling `mcp playwright`).
+- [X] T006 Implement "Preparar Composición" step in `smith/workflows/generar_storyboard.yaml` (identifying visual assets, generating composition sketch JSON).
+- [X] T007 Implement "Generar Screenshot de Composición" step in `smith/workflows/generar_storyboard.yaml` (calling `mcp playwright`).
 
 ## Phase 3.4: Core Implementation - Phase 3: Final Storyboard Panel Generation
-- [ ] T008 Implement "Construir Prompt Image-to-Image" step in `smith/workflows/generar_storyboard.yaml`.
-- [ ] T009 Implement "Optimizar Prompts para Modelos de Video" step in `smith/workflows/generar_storyboard.yaml` (calling `optimizar_prompt` workflow).
-- [ ] T010 Implement "Generar Imagen Final del Panel" step in `smith/workflows/generar_storyboard.yaml` (calling `generar_imagen` workflow).
-- [ ] T011 Implement "Consolidar Storyboard Final" step in `smith/workflows/generar_storyboard.yaml`.
-- [ ] T012 Create `smith/creative-writing/templates/plantilla_storyboard_final.yaml` for `generar_storyboard` workflow output.
+- [X] T008 Implement "Construir Prompt Image-to-Image" step in `smith/workflows/generar_storyboard.yaml`.
+- [X] T009 Implement "Optimizar Prompts para Modelos de Video" step in `smith/workflows/generar_storyboard.yaml` (calling `optimizar_prompt` workflow).
+- [X] T010 Implement "Generar Imagen Final del Panel" step in `smith/workflows/generar_storyboard.yaml` (calling `generar_imagen` workflow).
+- [X] T011 Implement "Consolidar Storyboard Final" step in `smith/workflows/generar_storyboard.yaml`.
+- [X] T012 Create `smith/creative-writing/templates/plantilla_storyboard_final.yaml` for `generar_storyboard` workflow output.
 
 ## Phase 3.5: Tests
-- [ ] T013 [P] Create integration test for `analizar_escena` workflow (verify `docs/storyboards/ESCENA_1_shot_list.md` output).
-- [ ] T014 [P] Create integration test for `generar_storyboard` workflow (verify `docs/storyboards/ESCENA_1_storyboard.md` output).
+- [X] T013 [P] Create integration test for `analizar_escena` workflow (verify `docs/storyboards/ESCENA_1_shot_list.md` output).
+- [X] T014 [P] Create integration test for `generar_storyboard` workflow (verify `docs/storyboards/ESCENA_1_storyboard.md` output).
 
 ## Phase 3.6: Polish
-- [ ] T015 Update `specs/001-storyboard-interactivo-nuevo/quickstart.md` with detailed usage instructions and verification steps.
-- [ ] T016 Document new workflows in `smith/docs/workflows/`.
+- [X] T015 Update `specs/001-storyboard-interactivo-nuevo/quickstart.md` with detailed usage instructions and verification steps.
+- [X] T016 Document new workflows in `smith/docs/workflows/`.
+
+## NEW PHASE: Enhanced Functionality
+- [X] T017 Update `analizar_escena.yaml` to support multiple scenes via `scene_ids` parameter.
+- [X] T018 Create `generar_storyboards_multiples.yaml` workflow to coordinate analysis and generation for multiple scenes.
+- [X] T019 Update test scripts to handle multiple scenes.
+- [X] T020 Update documentation to reflect multiple scenes capability.
+
+## NEW PHASE: Default Values and All-Scenes Functionality
+- [X] T021 Add default values to workflow inputs in `analizar_escena.yaml`.
+- [X] T022 Implement 'all scenes' functionality when `scene_ids` is empty.
+- [X] T023 Update `generar_storyboards_multiples.yaml` to support default values and all-scenes functionality.
+- [X] T024 Update documentation with default values information.
+- [X] T025 Update quickstart guide with all-scenes usage examples.
 
 ## Dependencies
 - T001, T002, T003 must complete before T004.
@@ -79,6 +92,7 @@
 - T008, T009, T010 must complete before T011.
 - T011, T012 must complete before T013, T014.
 - T013, T014 must complete before T015, T016.
+- T016 must complete before T017, T018, T019, T020.
 
 ## Parallel Example
 ```
@@ -115,9 +129,10 @@ Task: "Create integration test for generar_storyboard workflow"
 ## Validation Checklist
 *GATE: Checked by main() before returning*
 
-- [ ] All contracts have corresponding tests
-- [ ] All entities have model tasks
-- [ ] All tests come before implementation
-- [ ] Parallel tasks truly independent
-- [ ] Each task specifies exact file path
-- [ ] No task modifies same file as another [P] task
+- [X] All contracts have corresponding tests
+- [X] All entities have model tasks
+- [X] All tests come before implementation
+- [X] Parallel tasks truly independent
+- [X] Each task specifies exact file path
+- [X] No task modifies same file as another [P] task
+- [X] Updated to support multiple scenes functionality

@@ -1,0 +1,76 @@
+# Workflow Contract: Analizar Escena
+# File: specs/001-storyboard-interactivo-nuevo/contracts/analizar_escena.yaml
+
+name: analizar_escena
+description: "Analiza una o más escenas de un guion, extrae sus componentes y genera una lista de planos (shot list) detallada para cada una."
+
+agent: Smith
+
+inputs:
+  - name: scene_ids
+    type: array
+    description: "Lista de identificadores únicos de las escenas a analizar. Si está vacío, se analizan todas las escenas disponibles."
+    default: []
+  - name: script_path
+    type: string
+    description: "Ruta al archivo de guion principal (ej. docs/guion/draft.md)."
+    default: "docs/guion/draft.md"
+  - name: cast_path
+    type: string
+    description: "Ruta al archivo del elenco (ej. docs/guion/cast.md)."
+    default: "docs/guion/cast.md"
+  - name: scenarios_path
+    type: string
+    description: "Ruta al archivo de escenarios (ej. docs/guion/escenarios.md)."
+    default: "docs/guion/escenarios.md"
+
+outputs:
+  - name: shot_list_paths
+    type: array
+    description: "Lista de rutas a los archivos markdown que contienen las shot lists generadas para cada escena."
+
+steps:
+  - step: 1
+    name: Leer Ficheros de Contexto
+    task: read_many_files
+    args:
+      paths: ["{{script_path}}", "{{cast_path}}", "{{scenarios_path}}"]
+
+  - step: 2
+    name: Determinar Escenas a Analizar
+    task: genera
+    args:
+      instruction: |
+        Si la lista de escenas (scene_ids) está vacía, extrae todos los IDs de escena disponibles del script.
+        Si no está vacía, úsalos tal como están.
+        Devuelve una lista de IDs de escena para procesar.
+      output_path: "temp/scene_list.json"
+
+  - step: 3
+    name: Analizar Cada Escena
+    task: loop
+    args:
+      items: "{{steps.2.output.scene_list}}"
+      as: scene_id
+      do:
+        - name: Analizar Contenido de la Escena
+          task: analiza
+          args:
+            content: "{{steps.1.output}}"
+            instruction: |
+              Extrae el contenido de texto específico para la escena con ID '{{scene_id}}'.
+              Luego, basándote en la acción, el diálogo y los personajes presentes, define una secuencia de planos (shot list) que narren visualmente la escena.
+              Para cada plano, especifica: ID de Plano, Tipo de Plano, Ángulo, Movimiento de Cámara, Descripción de la Acción y Personajes en Plano.
+
+        - name: Generar Artefacto de Shot List
+          task: genera
+          args:
+            template: "plantilla_shot_list.yaml" # Plantilla a crear
+            data: "{{steps.3.1.output}}"
+            output_path: "docs/storyboards/{{scene_id}}_shot_list.md"
+
+  - step: 4
+    name: Entregar Resultado
+    task: entrega
+    args:
+      message: "Análisis de escenas completado. Shot lists generadas para: {{steps.2.output.scene_list | join: ', '}}."

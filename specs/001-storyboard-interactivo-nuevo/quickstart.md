@@ -12,6 +12,9 @@ This guide provides instructions on how to execute the new interactive storyboar
     *   `docs/guion/cast.md`: File containing character descriptions.
     *   `docs/guion/escenarios.md`: File containing scenario and location descriptions.
 3.  **Web Composition Tool**: The web-based composition application must be running and accessible at `http://localhost:3000/compose`.
+4.  **Required Directories**: The following directories must exist:
+    *   `docs/storyboards/` (created by setup)
+    *   `smith/workflows/` (for workflow files)
 
 ## Execution Steps
 
@@ -19,22 +22,37 @@ The storyboard generation is a two-stage process.
 
 ### Stage 1: Scene Analysis (Per-Scene)
 
-First, you must run the analysis workflow for each scene you want to include in the storyboard. This step is atomic and can be run in parallel for multiple scenes.
+First, you must run the analysis workflow for each scene you want to include in the storyboard. This step can analyze one or multiple scenes in a single execution, or all available scenes if no specific ones are provided.
 
 **Command**:
 
 ```bash
-inicia analizar_escena scene_id="ESCENA_1" script_path="docs/guion/draft.md" cast_path="docs/guion/cast.md" scenarios_path="docs/guion/escenarios.md"
+inicia analizar_escena scene_ids=["ESCENA_1"] script_path="docs/guion/draft.md" cast_path="docs/guion/cast.md" scenarios_path="docs/guion/escenarios.md"
+```
+
+**Multiple Scenes Command**:
+
+```bash
+inicia analizar_escena scene_ids=["ESCENA_1", "ESCENA_2", "ESCENA_3"] script_path="docs/guion/draft.md" cast_path="docs/guion/cast.md" scenarios_path="docs/guion/escenarios.md"
+```
+
+**All Scenes Command** (using default empty array):
+
+```bash
+inicia analizar_escena
 ```
 
 **Description**:
 
 *   `inicia analizar_escena`: Invokes the scene analysis workflow.
-*   `scene_id="ESCENA_1"`: Specifies the unique identifier of the scene to be analyzed.
+*   `scene_ids=["ESCENA_1", ...]`: Specifies a list of unique identifiers of the scenes to be analyzed. If empty (default), analyzes all available scenes.
+*   `script_path="docs/guion/draft.md"`: Path to the main script file (default: docs/guion/draft.md).
+*   `cast_path="docs/guion/cast.md"`: Path to the cast descriptions file (default: docs/guion/cast.md).
+*   `scenarios_path="docs/guion/escenarios.md"`: Path to the scenario descriptions file (default: docs/guion/escenarios.md).
 
 **Expected Output**:
 
-This command will generate a new file: `docs/storyboards/ESCENA_1_shot_list.md`. This file contains the detailed cinematographic breakdown of the scene.
+This command will generate new files: `docs/storyboards/ESCENA_1_shot_list.md`, `docs/storyboards/ESCENA_2_shot_list.md`, etc. Each file contains the detailed cinematographic breakdown of the respective scene.
 
 ### Stage 2: Storyboard Generation (Per-Scene)
 
@@ -61,10 +79,51 @@ This command will execute the full pipeline:
 3.  It will then use an image-to-image process to generate the final, high-quality storyboard panel.
 4.  Finally, it will create the consolidated storyboard document at `docs/storyboards/ESCENA_1_storyboard.md`, which will contain the final images and the optimized video prompts.
 
-## Verification
+## Verification Steps
 
-After running the `generar_storyboard` workflow, you can verify its success by:
+After running the workflows, you can verify their success by:
 
-1.  Checking for the existence of the final storyboard document: `docs/storyboards/ESCENA_1_storyboard.md`.
-2.  Opening the document to ensure it contains images for each shot.
-3.  Confirming that each shot has a list of optimized prompts for the specified video models.
+### For Scene Analysis Workflow:
+1.  Check for the existence of the shot list file: `docs/storyboards/ESCENA_1_shot_list.md`.
+2.  Verify the file contains shot definitions with required fields (shot_id, type, angle, movement, description, characters).
+3.  Run the test script: `powershell -ExecutionPolicy Bypass -File "smith/tests/test_analizar_escena.ps1"`
+
+### For Storyboard Generation Workflow:
+1.  Check for the existence of the final storyboard document: `docs/storyboards/ESCENA_1_storyboard.md`.
+2.  Verify the document contains images for each shot.
+3.  Confirm that each shot has a list of optimized prompts for the specified video models.
+4.  Run the test script: `powershell -ExecutionPolicy Bypass -File "smith/tests/test_generar_storyboard.ps1"`
+
+### System Verification:
+1.  Validate input files: `powershell -ExecutionPolicy Bypass -File "smith/scripts/validate_guion_files.ps1"`
+2.  Check model compatibility: Review `smith/docs/storyboards/model_compatibility_report.md`
+
+## Troubleshooting
+
+### Error: File does not exist
+*   Verify all input files exist in `docs/guion/`
+*   Check the validation script: `smith/scripts/validate_guion_files.ps1`
+
+### Error: Missing model templates
+*   Check `smith/docs/storyboards/model_compatibility_report.md` for missing models
+*   Ensure required model-specific templates exist in `smith/templates/`
+
+### Playwright execution fails
+*   Verify the web composition tool is running at `http://localhost:3000/compose`
+*   Check if the correct data is being passed in `temp/` directory files
+
+## Example Complete Workflow
+
+```bash
+# Step 1: Validate prerequisites
+powershell -ExecutionPolicy Bypass -File "smith/scripts/validate_guion_files.ps1"
+
+# Step 2: Analyze scene
+inicia analizar_escena scene_id="ESCENA_1" script_path="docs/guion/draft.md" cast_path="docs/guion/cast.md" scenarios_path="docs/guion/escenarios.md"
+
+# Step 3: Generate storyboard
+inicia generar_storyboard scene_id="ESCENA_1" video_models=["veo3", "wan2.1"]
+
+# Step 4: Verify results
+powershell -ExecutionPolicy Bypass -File "smith/tests/test_generar_storyboard.ps1"
+```

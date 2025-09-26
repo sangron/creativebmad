@@ -1,0 +1,55 @@
+# Plantilla Storyboard Final
+# Template for final storyboard output
+
+id: plantilla_storyboard_final
+name: "Plantilla para Storyboard Final"
+version: 1.0
+
+config:
+  workflow_mode: single
+  interaction:
+    elicit: false
+
+structure:
+  header:
+    type: section
+    content: |
+      # Storyboard Final - Escena {{scene_id}}
+      
+      Este documento contiene el storyboard final generado para la escena {{scene_id}}, 
+      incluyendo las imágenes de los paneles y los prompts optimizados para diferentes modelos de video.
+      
+  panels_section:
+    type: section
+    instruction: |
+      Genera la sección de paneles con las imágenes generadas y los prompts optimizados.
+      Cada panel debe incluir:
+      - Imagen del panel (embed de imagen en markdown)
+      - ID del plano
+      - Descripción del plano
+      - Prompts optimizados por modelo de video
+    content: |
+      ## Paneles del Storyboard
+      
+      {% for shot in shots %}
+      ### {{shot.shot_id}}
+      
+      ![{{shot.shot_id}}](../{{scene_id}}/{{shot.shot_id}}.png)
+      
+      **Descripción:** {{shot.description}}
+      
+      **Prompts Optimizados:**
+      {% for model in video_models %}
+      - **{{model}}:** {{optimized_prompts[shot.shot_id][model]}}
+      {% endfor %}
+      
+      {% endfor %}
+  
+  metadata:
+    type: section
+    content: |
+      ---
+      Fecha de generación: {{timestamp}}
+      Workflow: generar_storyboard
+      Escena: {{scene_id}}
+      Modelos de video: {{video_models | join: ", "}}
