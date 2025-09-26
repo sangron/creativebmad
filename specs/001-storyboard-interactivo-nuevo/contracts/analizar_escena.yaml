@@ -1,0 +1,57 @@
+# Workflow Contract: Analizar Escena
+# File: specs/001-storyboard-interactivo-nuevo/contracts/analizar_escena.yaml
+
+name: analizar_escena
+description: "Analiza una única escena de un guion, extrae sus componentes y genera una lista de planos (shot list) detallada."
+
+agent: Smith
+
+inputs:
+  - name: scene_id
+    type: string
+    description: "El identificador único de la escena a analizar (ej. ESCENA_1)."
+  - name: script_path
+    type: string
+    description: "Ruta al archivo de guion principal (ej. docs/guion/draft.md)."
+  - name: cast_path
+    type: string
+    description: "Ruta al archivo del elenco (ej. docs/guion/cast.md)."
+  - name: scenarios_path
+    type: string
+    description: "Ruta al archivo de escenarios (ej. docs/guion/escenarios.md)."
+
+outputs:
+  - name: shot_list_path
+    type: string
+    description: "La ruta al archivo markdown que contiene la shot list generada para la escena."
+
+steps:
+  - step: 1
+    name: Leer Ficheros de Contexto
+    task: read_many_files
+    args:
+      paths: ["{{script_path}}", "{{cast_path}}", "{{scenarios_path}}"]
+
+  - step: 2
+    name: Analizar Contenido de la Escena
+    task: analiza
+    args:
+      content: "{{steps.1.output}}"
+      instruction: |
+        Extrae el contenido de texto específico para la escena con ID '{{scene_id}}'.
+        Luego, basándote en la acción, el diálogo y los personajes presentes, define una secuencia de planos (shot list) que narren visualmente la escena.
+        Para cada plano, especifica: ID de Plano, Tipo de Plano, Ángulo, Movimiento de Cámara, Descripción de la Acción y Personajes en Plano.
+
+  - step: 3
+    name: Generar Artefacto de Shot List
+    task: genera
+    args:
+      template: "plantilla_shot_list.yaml" # Plantilla a crear
+      data: "{{steps.2.output}}"
+      output_path: "docs/storyboards/{{scene_id}}_shot_list.md"
+
+  - step: 4
+    name: Entregar Resultado
+    task: entrega
+    args:
+      message: "Análisis de escena completado. Shot list generada en {{steps.3.output.shot_list_path}}."

@@ -1,0 +1,100 @@
+# Workflow Contract: Generar Storyboard
+# File: specs/001-storyboard-interactivo-nuevo/contracts/generar_storyboard.yaml
+
+name: generar_storyboard
+description: "Orquesta el proceso completo de generación de un storyboard para una escena, desde la shot list hasta el panel final."
+
+agent: Smith
+
+inputs:
+  - name: scene_id
+    type: string
+    description: "El identificador único de la escena para la que se generará el storyboard."
+  - name: video_models
+    type: array
+    description: "Una lista de modelos de video para los que se optimizarán los prompts (ej. [veo3, wan2.1])."
+
+outputs:
+  - name: storyboard_document_path
+    type: string
+    description: "Ruta al documento de storyboard final que incluye imágenes y prompts."
+
+steps:
+  # --- Fase 1: Análisis (se asume que ya se ejecutó) ---
+  - step: 1
+    name: Cargar Shot List
+    task: read_file
+    args:
+      path: "docs/storyboards/{{scene_id}}_shot_list.md"
+
+  # --- Fase 2: Composición Visual ---
+  - step: 2
+    name: Preparar Composición para Cada Plano
+    task: loop # Tarea hipotética para iterar sobre los planos de la shot list
+    args:
+      items: "{{steps.1.output.shots}}"
+      as: shot
+      do:
+        - name: Preparar Datos de Composición
+          task: genera
+          args:
+            instruction: |
+              Para el plano '{{shot.shot_id}}', identifica las imágenes de referencia para el escenario y los personajes '{{shot.characters}}'.
+              Genera un boceto de composición en JSON que describa la posición de los elementos.
+            output_path: "temp/{{shot.shot_id}}_composition_data.json"
+
+        - name: Generar Screenshot de Composición
+          task: run_shell_command
+          args:
+            command: "mcp playwright --url http://localhost:3000/compose --data temp/{{shot.shot_id}}_composition_data.json --output temp/{{shot.shot_id}}_composition.png"
+            description: "Ejecuta Playwright para generar un screenshot de la composición visual del plano."
+
+  # --- Fase 3: Generación del Panel Final ---
+  - step: 3
+    name: Generar Panel Final para Cada Plano
+    task: loop
+    args:
+      items: "{{steps.1.output.shots}}"
+      as: shot
+      do:
+        - name: Construir Prompt Image-to-Image
+          task: genera
+          args:
+            instruction: |
+              Crea un prompt detallado para image-to-image usando la descripción: '{{shot.description}}'.
+              La imagen de entrada es 'temp/{{shot.shot_id}}_composition.png'.
+              El estilo debe ser cinematográfico y consistente.
+            output_path: "temp/{{shot.shot_id}}_i2i_prompt.txt"
+
+        - name: Optimizar Prompts para Modelos de Video
+          task: inicia
+          args:
+            workflow: optimizar_prompt
+            prompt_usuario: "{{steps.3.1.output}}" # Usando el prompt de texto del paso anterior
+            modelos: "{{video_models}}"
+            output_path: "temp/{{shot.shot_id}}_optimized_prompts.json"
+
+        - name: Generar Imagen Final del Panel
+          task: inicia # Suponiendo un workflow de generación de imagen
+          args:
+            workflow: generar_imagen
+            prompt: "{{steps.3.1.output}}"
+            input_image: "temp/{{shot.shot_id}}_composition.png"
+            output_path: "docs/storyboards/{{scene_id}}/{{shot.shot_id}}.png"
+
+  - step: 4
+    name: Consolidar Storyboard Final
+    task: genera
+    args:
+      template: "plantilla_storyboard_final.yaml" # Plantilla a crear
+      data:
+        scene_id: "{{scene_id}}"
+        shots: "{{steps.1.output.shots}}"
+        panels: "{{steps.3.outputs}}" # Agregación de los resultados del loop
+      output_path: "docs/storyboards/{{scene_id}}_storyboard.md"
+
+  - step: 5
+    name: Entregar Resultado
+    task: entrega
+    args:
+      message: "Storyboard para la escena '{{scene_id}}' generado en {{steps.4.output.storyboard_document_path}}."

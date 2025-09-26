@@ -44,3 +44,13 @@ El paquete de expansión `creative-writing` proporciona un conjunto completo de 
 *   **Flujo de trabajo iterativo:** El paquete se basa en un flujo de trabajo iterativo que simula un equipo de escritura profesional, con fases claras para la planificación, producción y revisión.
 
 El paquete `creative-writing` es un buen ejemplo de cómo se puede ampliar el framework de Smith para admitir una amplia gama de tareas complejas basadas en el conocimiento.
+
+## Gemini Added Memories
+- Lenguaje: `YAML` (workflows), `PowerShell` (scripting)
+- Framework: `smith` framework, `mcp playwright`
+- Base de Datos: Filesystem (`.md`, `.yaml`, `.png`, `.json`)
+- Tipo de Proyecto: `single`
+## End of Gemini Added Memories
+
+--- End of Context from: GEMINI.md ---
+
