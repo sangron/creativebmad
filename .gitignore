@@ -38,5 +38,5 @@ CLAUDE.md
 # Project-specific
 test-project-install/*
 sample-project/*
-docs
 .idea
+temp/

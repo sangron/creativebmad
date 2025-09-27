@@ -9,7 +9,7 @@ agent: Smith
 inputs:
   - name: scene_ids
     type: array
-    description: "Lista de identificadores únicos de las escenas para las que se generarán storyboards. Si está vacío, se analizan todas las escenas disponibles."
+    description: "Lista de identificadores únicos de las escenas para las que se generarán storyboards. Si está vacío, se analizan todas las escenas disponibles que no tengan el artefacto shot_list generado. Si no está vacío, se procesan todas las escenas en la lista reemplazando cualquier artefacto existente."
     default: []
   - name: script_path
     type: string
@@ -27,6 +27,10 @@ inputs:
     type: array
     description: "Una lista de modelos de video para los que se optimizarán los prompts (ej. [veo3, wan2.1])."
     default: ["veo3", "wan2.1"]
+  - name: cinematographer
+    type: string
+    description: "Nombre del cinematógrafo del cual tomar su estilo."
+    default: "Greig Fraser ASC ACS"
 
 outputs:
   - name: storyboard_document_paths
@@ -43,6 +47,7 @@ steps:
       script_path: "{{script_path}}"
       cast_path: "{{cast_path}}"
       scenarios_path: "{{scenarios_path}}"
+      cinematographer: "{{cinematographer}}"
 
   - step: 2
     name: Generar Storyboard para Cada Escena

@@ -27,13 +27,13 @@ First, you must run the analysis workflow for each scene you want to include in 
 **Command**:
 
 ```bash
-inicia analizar_escena scene_ids=["ESCENA_1"] script_path="docs/guion/draft.md" cast_path="docs/guion/cast.md" scenarios_path="docs/guion/escenarios.md"
+inicia analizar_escena scene_ids=["ESCENA_1"] script_path="docs/guion/draft.md" cast_path="docs/guion/cast.md" scenarios_path="docs/guion/escenarios.md" cinematographer="Greig Fraser ASC ACS"
 ```
 
 **Multiple Scenes Command**:
 
 ```bash
-inicia analizar_escena scene_ids=["ESCENA_1", "ESCENA_2", "ESCENA_3"] script_path="docs/guion/draft.md" cast_path="docs/guion/cast.md" scenarios_path="docs/guion/escenarios.md"
+inicia analizar_escena scene_ids=["ESCENA_1", "ESCENA_2", "ESCENA_3"] script_path="docs/guion/draft.md" cast_path="docs/guion/cast.md" scenarios_path="docs/guion/escenarios.md" cinematographer="Hoyte van Hoytema"
 ```
 
 **All Scenes Command** (using default empty array):
@@ -45,14 +45,20 @@ inicia analizar_escena
 **Description**:
 
 *   `inicia analizar_escena`: Invokes the scene analysis workflow.
-*   `scene_ids=["ESCENA_1", ...]`: Specifies a list of unique identifiers of the scenes to be analyzed. If empty (default), analyzes all available scenes.
+*   `scene_ids=["ESCENA_1", ...]`: Specifies a list of unique identifiers of the scenes to be analyzed. If provided, always processes these scenes (replacing any existing artifacts). If empty (default), analyzes only scenes that don't have existing shot_list artifacts.
 *   `script_path="docs/guion/draft.md"`: Path to the main script file (default: docs/guion/draft.md).
 *   `cast_path="docs/guion/cast.md"`: Path to the cast descriptions file (default: docs/guion/cast.md).
 *   `scenarios_path="docs/guion/escenarios.md"`: Path to the scenario descriptions file (default: docs/guion/escenarios.md).
+*   `cinematographer`: Name of the cinematographer whose style to adopt for the scene analysis (default: "Greig Fraser ASC ACS").
 
 **Expected Output**:
 
 This command will generate new files: `docs/storyboards/ESCENA_1_shot_list.md`, `docs/storyboards/ESCENA_2_shot_list.md`, etc. Each file contains the detailed cinematographic breakdown of the respective scene.
+
+**Selective Processing Behavior**:
+
+*   When `scene_ids` is empty: Only processes scenes that don't already have a shot_list artifact (e.g., `ESCENA_X_shot_list.md` doesn't exist)
+*   When `scene_ids` has values: Processes all specified scenes regardless of existing artifacts, potentially replacing them
 
 ### Stage 2: Storyboard Generation (Per-Scene)
 

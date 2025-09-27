@@ -9,7 +9,7 @@ agent: Smith
 inputs:
   - name: scene_ids
     type: array
-    description: "Lista de identificadores únicos de las escenas a analizar. Si está vacío, se analizan todas las escenas disponibles."
+    description: "Lista de identificadores únicos de las escenas a analizar. Si está vacío, se analizan todas las escenas disponibles que no tengan el artefacto shot_list generado. Si no está vacío, se procesan todas las escenas en la lista reemplazando cualquier artefacto existente."
     default: []
   - name: script_path
     type: string
@@ -23,6 +23,10 @@ inputs:
     type: string
     description: "Ruta al archivo de escenarios (ej. docs/guion/escenarios.md)."
     default: "docs/guion/escenarios.md"
+  - name: cinematographer
+    type: string
+    description: "Nombre del cinematógrafo del cual tomar su estilo."
+    default: "Greig Fraser ASC ACS"
 
 outputs:
   - name: shot_list_paths
@@ -41,8 +45,8 @@ steps:
     task: genera
     args:
       instruction: |
-        Si la lista de escenas (scene_ids) está vacía, extrae todos los IDs de escena disponibles del script.
-        Si no está vacía, úsalos tal como están.
+        Si la lista de escenas (scene_ids) está vacía, extrae todos los IDs de escena disponibles del script y excluye aquellos que ya tengan su archivo shot_list.md generado.
+        Si no está vacía, úsalos tal como están sin verificar si ya tienen artefactos generados.
         Devuelve una lista de IDs de escena para procesar.
       output_path: "temp/scene_list.json"
 
@@ -58,6 +62,11 @@ steps:
           args:
             content: "{{steps.1.output}}"
             instruction: |
+              Personifica a un cinematógrafo, apropiate del perfil contenido en @knowledge_base/motion-picture-agents/cinematographer.md
+              y la tarea que realices ejecútala desde la perspectiva de un director de fotografía.
+              
+              **IMPORTANTE** Debes adoptar en todo momento el estilo cinematográfico de {{workflow.inputs.cinematographer}}
+              
               Extrae el contenido de texto específico para la escena con ID '{{scene_id}}'.
               Luego, basándote en la acción, el diálogo y los personajes presentes, define una secuencia de planos (shot list) que narren visualmente la escena.
               Para cada plano, especifica: ID de Plano, Tipo de Plano, Ángulo, Movimiento de Cámara, Descripción de la Acción y Personajes en Plano.

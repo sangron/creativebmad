@@ -82,6 +82,20 @@
 - [X] T024 Update documentation with default values information.
 - [X] T025 Update quickstart guide with all-scenes usage examples.
 
+## NEW PHASE: Selective Processing Based on Artifacts
+- [X] T026 Update `analizar_escena.yaml` to only process scenes without existing shot_list artifacts when `scene_ids` is empty.
+- [X] T027 Update `analizar_escena.yaml` to always process scenes in `scene_ids` regardless of existing artifacts.
+- [X] T028 Update `generar_storyboards_multiples.yaml` to reflect the new processing logic.
+- [X] T029 Update documentation to clarify the selective processing behavior.
+- [X] T030 Update quickstart guide to explain the new behavior.
+
+## NEW PHASE: Cinematographer Style Integration
+- [X] T031 Add `cinematographer` input parameter to `analizar_escena.yaml` with default value "Greig Fraser ASC ACS".
+- [X] T032 Include cinematographer profile reference in the instruction for scene analysis.
+- [X] T033 Create `knowledge_base/motion-picture-agents/cinematographer.md` profile file.
+- [X] T034 Update `generar_storyboards_multiples.yaml` to pass the cinematographer parameter.
+- [X] T035 Update all documentation to include the new parameter.
+
 ## Dependencies
 - T001, T002, T003 must complete before T004.
  - T003a must complete (PASS) before T004 (blocking validation).
