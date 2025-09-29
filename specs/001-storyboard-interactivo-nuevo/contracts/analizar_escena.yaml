@@ -46,8 +46,11 @@ steps:
     name: Generar Artefacto de Shot List
     task: genera
     args:
-      template: "plantilla_shot_list.yaml" # Plantilla a crear
+      template: "templates/plantilla_shot_list.yaml" # Plantilla a crear
       data: "{{steps.2.output}}"
+      instruction: |
+        Crea o actualiza el archivo markdown que se especifica como output_path.
+        Si el archivo ya existe, reemplázalo completamente con el nuevo contenido.
       output_path: "docs/storyboards/{{scene_id}}_shot_list.md"
 
   - step: 4

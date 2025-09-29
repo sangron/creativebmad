@@ -58,6 +58,7 @@ steps:
       as: scene_id
       do:
         - name: Analizar Contenido de la Escena
+          step: 3.1
           task: analiza
           args:
             content: "{{steps.1.output}}"
@@ -72,11 +73,16 @@ steps:
               Para cada plano, especifica: ID de Plano, Tipo de Plano, Ángulo, Movimiento de Cámara, Descripción de la Acción y Personajes en Plano.
 
         - name: Generar Artefacto de Shot List
+          step: 3.2
           task: genera
           args:
-            template: "plantilla_shot_list.yaml" # Plantilla a crear
+            template: "templates/plantilla_shot_list.yaml" # Plantilla a crear
             data: "{{steps.3.1.output}}"
-            output_path: "docs/storyboards/{{scene_id}}_shot_list.md"
+            instruction: |
+              Crea el archivo markdown que se especifica en {{output.file}}.
+              Si el archivo ya existe, reemplázalo completamente con el nuevo contenido.
+          output:
+            file: "docs/storyboards/{{scene_id}}_shot_list.md"
 
   - step: 4
     name: Entregar Resultado

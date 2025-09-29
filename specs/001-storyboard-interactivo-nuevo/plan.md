@@ -59,10 +59,9 @@ smith/
 │   └── storyboards/              # New directory for outputs
 │       ├── ESCENA_1_shot_list.md
 │       └── ESCENA_1_storyboard.md
-└── creative-writing/
-    └── tasks/                    # Potential new/updated tasks
-        ├── plantilla_shot_list.yaml
-        └── plantilla_storyboard_final.yaml
+└── templates/
+    ├── plantilla_shot_list.yaml
+    └── plantilla_storyboard_final.yaml
 ```
 
 **Structure Decision**: The feature will be implemented as a `single` project within the existing `smith` repository. New workflows will be added to the central `smith/workflows` directory. All generated artifacts will be stored in a new `smith/docs/storyboards` directory to keep outputs organized and separate from the core script data.

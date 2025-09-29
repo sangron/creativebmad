@@ -48,7 +48,7 @@
 
 ## Phase 3.2: Core Implementation - Phase 1: Scene Analysis and Shot List Creation
 - [X] T004 Implement `analizar_escena` workflow logic in `smith/workflows/analizar_escena.yaml` (reading script, cast, scenarios, generating shot list) with support for multiple scenes.
-- [X] T005 Create `smith/creative-writing/templates/plantilla_shot_list.yaml` for `analizar_escena` workflow output.
+- [X] T005 Create `smith/templates/plantilla_shot_list.yaml` for `analizar_escena` workflow output.
 
 ## Phase 3.3: Core Implementation - Phase 2: Visual Composition Assisted by Web App
 - [X] T006 Implement "Preparar Composición" step in `smith/workflows/generar_storyboard.yaml` (identifying visual assets, generating composition sketch JSON).
@@ -59,7 +59,7 @@
 - [X] T009 Implement "Optimizar Prompts para Modelos de Video" step in `smith/workflows/generar_storyboard.yaml` (calling `optimizar_prompt` workflow).
 - [X] T010 Implement "Generar Imagen Final del Panel" step in `smith/workflows/generar_storyboard.yaml` (calling `generar_imagen` workflow).
 - [X] T011 Implement "Consolidar Storyboard Final" step in `smith/workflows/generar_storyboard.yaml`.
-- [X] T012 Create `smith/creative-writing/templates/plantilla_storyboard_final.yaml` for `generar_storyboard` workflow output.
+- [X] T012 Create `smith/templates/plantilla_storyboard_final.yaml` for `generar_storyboard` workflow output.
 
 ## Phase 3.5: Tests
 - [X] T013 [P] Create integration test for `analizar_escena` workflow (verify `docs/storyboards/ESCENA_1_shot_list.md` output).

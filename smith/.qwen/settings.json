@@ -1,14 +1,3 @@
 {
-  "mcpServers": {
-    "playwright": {
-      "command": "npx",
-      "args": [
-        "@playwright/mcp@latest"
-      ]
-    },
-    "colab-diffusion": {
-      "httpUrl": "https://buffalo-probable-entirely.ngrok-free.app/llm/mcp",
-      "timeout": 1200000
-    }
-  }
+  "mcpServers": {}
 }

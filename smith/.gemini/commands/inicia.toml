@@ -1,0 +1,32 @@
+# In: .gemini/commands/inicia.toml
+# Invoked via: /inicia {{workflow_name}} {{otros_argumentos}}
+
+description="Inicia el {{workflow_name}} especificado o presenta una lista de los disponibles."
+prompt = """
+**IMPORTANTE** - Revisa en tu contexto si esta disponible el agente Smith. Si no lo esta advierte al usuario.
+
+# Task: ReadRun
+- Si hay argumentos {{workflow_name}}
+ 1. Divide los argumentos en dos, el primero es el nombre del workflow, y el resto son parametros para el workflow, pasalos tal cual al procesar.
+ 2. Lee @workflows/{{workflow_name}}.yaml
+ 3. Este no es un comando ejecutable shell, es un script que contiene el flujo de trabajo que debe seguir el agente llm.
+ 4. Procesar los pasos del workflow pasando {{otros_argumentos}}
+
+- Si NO hay argumentos {{workflow_name}} del comando:
+ 1. Lee el nombre de los archivos contenidos en la carpeta `workflows/`
+ 2. Sin incluir la extensión '.yaml' de los archivos presentalos en una tabla.
+ 3. Incluyelos en la columna que corresponda (Prompting, Motion Picture) según el nombre del archivo.
+ 4. Utiliza el siguiente bloque de codigo markdown como template para presentar al usuario.
+ 5. Importante, no imprimas el bloque de codigo markdown para presentarlo. solo lo que esta dentro.
+
+```markdown
+# Workflows disponibles
+
+> ejecuta el comando /inicia especificando el nombre del workflow
+
+|Prompting|Motion Picture|
+|---|---|
+|workflow|motion_workflow|
+```
+
+"""
