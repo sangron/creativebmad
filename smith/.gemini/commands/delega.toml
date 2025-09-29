@@ -1,0 +1,12 @@
+description = "Delega tarea, argumentos minimos: man=agente, pro=proceso, t=task, i=entrada."
+
+prompt = """
+# Task RunShell
+- Si la cadena de '{{man}}' está vacía O la cadena de '{{pro}}' está vacía O la cadena de '{{t}}' está vacía O la cadena de '{{i}}' está vacía:
+ 1. Presenta al usuario el siguiente mensaje: "Error: Los argumentos `t` (task), `i` (input), `man` (manager) y `pro` (proceso) son obligatorios."
+
+- Si la cadena de '{{man}}' NO está vacía Y la cadena de '{{pro}}' NO está vacía Y la cadena de '{{t}}' NO está vacía Y la cadena de '{{i}}' NO está vacía:
+ 1. Si la cadena de '{{a}}' esta vacía, establece "gemini" por defecto.
+ 2. Si la cadena de '{{m}}' esta vacía, establece "gemini-2.5-flash" por defecto.
+ 3. Ejecuta el script usando (powershell.exe -File) `.gemini/scripts/powershell/delega.ps1 -man "{{man}}" -pro "{{pro}}" -t "{{t}}" -i "{{i}}" -a "{{a}}" -m "{{m}}" -o "{{o}}" -of "{{of}}" -mcpNames "{{mcpNames}}" -mcpCommands "{{mcpCommands}}" -mcpArgs "{{mcpArgs}}" `
+"""

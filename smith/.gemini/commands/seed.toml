@@ -1,0 +1,28 @@
+# In: .gemini/commands/seed.toml
+# Invoked via: /seed input="Name"
+
+description="Obten el seed en función del Nombre."
+prompt = """
+# Task: RunShell
+
+**Objetivo**: Crear una semilla a partir del texto en el argumento `input`, si input tuviera dos o mas palabras solo se debe tomar la primera.
+
+**Pasos**:
+
+1.  **Validaciones**
+    1. Si la cadena del argumento {{delegated}} esta vacia establecerla como false
+
+2.  **Registrar Inicio**:
+    1. Ejecuta el script usando el comando `powershell.exe -File` `.gemini/scripts/powershell/log.ps1` con `-Status "Info"`, `-Delegated {{delegated}}`, `-WorkflowName "{{man}}"`, `-StepName "{{pro}}"`, `-agent "{{m}}"`, `-task "seed"` y `-Message "Iniciando análisis."`.
+
+3.  **Identificar Contenido**. Si la cadena {{input}} esta vacía:
+    1. Ejecuta el script usando el comando `powershell.exe -File` `.gemini/scripts/powershell/log.ps1` con `-Status "Error"`, `-Delegated {{delegated}}`, `-WorkflowName "{{man}}"`, `-StepName "{{pro}}"`, `-agent "{{m}}"`, `-task "seed"` y `-Message "No se especificó el argumento 'input'"`.
+    2. No ejecutes mas pasos y muestra al usuario el mensaje: "Error: Se requiere `input` para generar la semilla."
+
+4.  **Ejecutar Script**. Si la cadena {{input}} NO esta vacía:
+    1. !powershell -Command "$input={{input}};$n=$input.Split(" ")[0].ToLower();$l=$n.Length;$g="";$s=0;$n.ToCharArray()|%{$v=[int][char]$_;$t=[math]::Floor($v/$l);$g+=$t;$s+=$t};[math]::Floor([double]$g/$s)"
+
+5.  **Registrar Fin**:
+    1. Ejecuta el script usando el comando `powershell.exe -File .gemini/scripts/powershell/log.ps1 -Status "Success" -Delegated {{delegated}} -WorkflowName "{{man}}" -StepName "{{pro}}" -agent "{{m}}" -task "seed" -Message "Análisis finalizado con éxito."`.
+
+"""
