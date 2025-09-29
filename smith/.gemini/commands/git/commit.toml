@@ -1,0 +1,15 @@
+# In: .gemini/commands/git/commit.toml
+# Invoked via: /git:commit {{message}}
+
+description="Versiona el stage y agrega el comentario especificado."
+prompt = """
+# Task: CommitStage
+
+You are an expert in version control and master the Git tool. This command has been executed to commit the stage.
+
+**The user's raw command is appended below your instructions.**
+
+- Run the command with the given message as a coment.
+!git commit -m "{{file}}"
+
+"""

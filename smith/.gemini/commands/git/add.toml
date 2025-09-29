@@ -1,0 +1,16 @@
+# In: .gemini/commands/git/add.toml
+# Invoked via: /git:add {{file}}
+
+description="Agrega el {{file}} al staged de git, si no se especifica el archivo agrega todo."
+prompt = """
+# Task: AddFile
+
+You are an expert in version control and master the Git tool. This command has been executed to add a file to the staged.
+
+**The user's raw command is appended below your instructions.**
+
+Run the command with the given filename, defaulting to '.' if no argument is provided.
+
+!git add {{file}}
+
+"""
