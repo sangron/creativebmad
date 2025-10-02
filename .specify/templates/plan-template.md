@@ -47,7 +47,10 @@
 ## Constitution Check
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- **Principio I (Idioma):** ¿Todo el contenido y los artefactos propuestos están en español?
+- **Principio II (Naturaleza del Proyecto):** ¿El plan evita la inclusión de tareas de desarrollo de software (p. ej., tests automatizados, builds, pipelines)?
+- **Principio III (Proceso Creativo):** ¿El plan fomenta la colaboración y la iteración en lugar de definir un alcance final y cerrado?
+- **Principio IV (Bitácora de Ideas):** ¿El plan contempla la captura de ideas en la Bitácora de Ideas?
 
 ## Project Structure
 

@@ -1,50 +1,37 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+- Version change: 1.1.0 → 1.2.0
+- List of modified principles:
+  - Added: Principio V: Tema Principal
+- Added sections: N/A
+- Removed sections: N/A
+- Templates requiring updates: N/A
+- Follow-up TODOs: N/A
+-->
+# Proyecto de Escritura Creativa Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Principio I: Idioma
+Toda la comunicación, generación de texto y contenido del proyecto debe ser exclusivamente en **español**.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Principio II: Naturaleza del Proyecto
+Este es un proyecto de **escritura creativa**. No es un proyecto tecnológico. No involucra la creación de software, aplicaciones, SaaS, algoritmos, ni requiere de programación. Por lo tanto, no se deben generar pruebas (tests), ni realizar tareas relacionadas con el desarrollo de software.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Principio III: Proceso Creativo
+La obra se desarrollará a través de una **interacción y colaboración continua** entre el usuario y el asistente (Gemini). El asistente debe actuar como un co-creador, un generador de ideas y un redactor.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Principio IV: Bitácora de Ideas
+Todas las ideas pulidas que surjan de nuestra interacción deben ser registradas en la "Bitácora de Ideas" (`bitacora.md`) utilizando exclusivamente el comando `/registra [descripción de la idea]`. El registro solo está permitido en ramas de git que no sean `main` o `master`.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Principio V: Tema Principal
+El tema central de la obra es **"Reescribiendo el mañana"**. La narrativa debe tener un giro **positivo y optimista**. Se deben excluir explícitamente los siguientes géneros:
+- Terror
+- Miedo
+- Romance
+- Anime
+- Animación
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+El enfoque principal es la **creatividad, la narrativa y el desarrollo de la obra literaria**. Todas las acciones del asistente deben estar alineadas con este objetivo, fomentando un ambiente de creación conjunta.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.2.0 | **Ratified**: 2025-10-01 | **Last Amended**: 2025-10-01

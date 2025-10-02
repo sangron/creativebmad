@@ -1,0 +1,51 @@
+
+description = "Registra una idea pulida en la bitácora del proyecto (bitacora.md) bajo la sección de la rama git actual."
+prompt = """
+---
+description: "Registra una idea pulida en la bitácora del proyecto (bitacora.md) bajo la sección de la rama git actual, resumiendo la interacción reciente."
+---
+
+The user input to you can be provided directly by the agent or as a command argument - you **MUST** consider it before proceeding with the prompt (if not empty).
+
+User input:
+
+$ARGUMENTS
+
+Goal: Resumir la idea pulida de la interacción reciente y registrarla en `bitacora.md` siguiendo un formato y reglas estrictas.
+
+Execution steps:
+
+1.  **Obtener la rama actual de Git.** Ejecuta el comando `git rev-parse --abbrev-ref HEAD` para obtener el nombre de la rama actual.
+
+2.  **Validar la rama.**
+    *   Compara el nombre de la rama con "main" y "master".
+    *   Si la rama es "main" o "master", detén la ejecución y responde al usuario: "Error: No se pueden registrar ideas directamente en las ramas `main` o `master`. Por favor, crea una rama de feature para continuar."
+    *   Si la rama es diferente, continúa con el siguiente paso.
+
+3.  **Resumir la idea.**
+    *   El argumento del usuario {{args}} es una indicación sobre qué idea de la conversación reciente se debe registrar.
+    *   Analiza las últimas interacciones de la conversación para identificar el concepto, personaje, trama o elemento creativo que se ha estado puliendo.
+    *   Crea un **resumen conciso y bien redactado** de esa idea final. Este resumen es el que se registrará, no el argumento del usuario ni los prompts.
+
+4.  **Preparar el registro.**
+    *   Obtén la fecha y hora actual. En PowerShell, puedes usar `Get-Date -Format "yyyy-MM-dd - HH:mm"`.
+    *   Construye la línea de registro con el formato: `fecha - hora [nombre-de-la-rama]: resumen de la idea pulida`.
+
+5.  **Actualizar el archivo `bitacora.md`.**
+    *   Lee el contenido completo del archivo `bitacora.md`.
+    *   Busca una sección que corresponda a la rama actual (por ejemplo, `## nombre-de-la-rama`).
+    *   **Si la sección existe:** Agrega la nueva línea de registro al final de esa sección.
+    *   **Si la sección no existe:** Agrega una nueva sección para la rama al final del archivo (ej. `## nombre-de-la-rama`) y luego agrega la línea de registro debajo de ella. Asegúrate de que haya un salto de línea antes del nuevo encabezado de sección.
+
+6.  **Escribir los cambios.**
+    *   Usa la herramienta `write_file` para sobrescribir `bitacora.md` con el contenido actualizado.
+
+7.  **Confirmar al usuario.**
+    *   Informa al usuario que la idea ha sido resumida y registrada exitosamente en `bitacora.md` bajo la sección de la rama actual.
+
+Behavior rules:
+- El argumento del comando es una guía, no el texto final a registrar.
+- El texto a registrar debe ser un resumen de la idea creativa pulida durante la conversación.
+- Mantén el formato exacto: `fecha - hora [ramagit]: descripcion`.
+- Siempre añade un salto de línea entre registros si ya existen otros en la misma sección.
+"""
