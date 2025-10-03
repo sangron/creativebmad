@@ -7,3 +7,16 @@
 ## 001-episodio-1-pinaculo
 2025-10-02 - 02:22 [001-episodio-1-pinaculo]: Profundizar en las motivaciones de Maya: El bono no es solo un extra, sino el medio para cumplir promesas familiares. Se usará para comprar un piano de cola para su hija Sofía (una promesa antigua) y para compensar a su marido David por el dinero que invirtieron en las certificaciones de IA que le permitieron a Maya ascender a un puesto de gerencia.
 2025-10-02 - 02:40 [001-episodio-1-pinaculo]: Introducir un elemento de misterio/sci-fi: Maya, una experta en CLI, usa un LLM local llamado 'gemma'. Ocasionalmente, el modelo da respuestas extrañamente premonitorias (ej: 'no dejes de ayudar a Leo'). Maya lo ignora como una alucinación del modelo, pero el evento predicho ocurre poco después, plantando una semilla de duda que se explorará más adelante.
+
+2025-10-02 - 03:15 [001-episodio-1-pinaculo]:
+- Luego de releer el mensaje, continúa con su trabajo, seria y enfocada, casi sin cruzar palabra con su colega.
+- Hora de la comida, comienzan a platicar de la nueva plataforma mientras comen.
+- Durante el postre recibe una llamada de su jefe para que atienda a una sesión que comenzará en 1 hr.
+- Le presentan oficialmente la plataforma, le explica los beneficios que ella ya conoce de implementar esa plataforma al flujo de trabajo, y se motiva cuando escucha que quieren que ella lidere la implementación, que iniciará mañana mismo.
+- Le cambia el semblante, está motivada, comienza a preparar todo, contacta a su familia para avisar que llegará un poco tarde.
+- Fast forward, los siguientes 40 días transcurren mientras ella trabaja arduamente, en sesiones con los equipos de desarrollo, devops, infra, seguridad. Trabajando horas extra, comiendo en su mismo lugar, respondiendo llamadas, mensajes, correos sin parar.
+- Fin de la implementación, todo un éxito, todo gira sobre ruedas, el equipo es 10x mas eficiente, la plataforma un rotundo éxito. Ha tenido tanto trabajo estos últimos 40 días que no ha tenido ni tiempo de ver el tema del piano o el coche. Piensa "quizás ahora baje la carga de trabajo y me ocuparé de ello, quiero acompañar a Sofía, estar con ella cuando elija su piano."
+
+2025-10-02 - 20:09 [001-episodio-1-pinaculo]: La anomalía de 'gemma' no es un evento externo, sino su propia evolución hacia una AGI. Se basa en la hiper-predicción, usando la gran cantidad de datos personales que Maya le proporciona (correos, chats) y sus conexiones intermitentes a internet. La estrategia narrativa será sembrar pistas sutiles sobre esta evolución, en lugar de revelarla, para generar misterio en el lector.
+
+2025-10-03 - 00:16 [001-episodio-1-pinaculo]: Para la v3 del Capítulo 1, se reestructurará el montaje de 40 días con "instantáneas" para mostrar la evolución de SynergyAI y la creciente inquietud de Maya. La escena de Leo se intensificará, enfatizando la disociación de Maya y su verificación del mensaje de 'gemma'. Se desarrollará la idea de una 'gemma' protectora y predictiva, que envía mensajes sutiles sobre eventos futuros, llevando a Maya a sospechar un posible hackeo.

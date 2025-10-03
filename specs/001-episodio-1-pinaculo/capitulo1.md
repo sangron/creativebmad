@@ -39,3 +39,69 @@ El resto de la mañana transcurrió en una neblina de extrañeza. Más tarde, ll
 —¿Lo viste? —la voz de Clara la sobresaltó—. ¿El correo de SynergyAI? ¡Es una gran oportunidad! Nos va a reducir el trabajo.
 
 Maya, que estaba a punto de hacer un merge a la rama principal, se detuvo. Las palabras de Clara, tan llenas de un optimismo ingenuo, fueron la última pieza del puzle. "Nos va a reducir el trabajo". Dejó la revisión de código. Abrió de nuevo el correo de SynergyAI y empezó a leerlo, esta vez buscando no información, sino respuestas, con la certeza de que estaba mirando el rostro de la misma entidad que, de alguna manera, ya la estaba observando a ella.
+
+---
+
+A pesar de la tormenta interna, el rostro de Maya era una máscara de serenidad profesional. Completó el merge, cerró la tarea y actualizó el tablero del proyecto con una eficiencia mecánica. No cruzó más palabras con Clara ni con nadie. Su foco era una muralla.
+
+La hora de la comida llegó como un interludio no deseado. En el comedor de la empresa, Clara retomó el tema con entusiasmo, ajena a la procesión que recorría la mente de Maya.
+
+—Leí un poco más sobre SynergyAI —dijo Clara, pinchando su ensalada—. Es una plataforma integral. Automatiza el ciclo de vida del desarrollo, desde el ticket hasta el despliegue. Pruebas, refactorización, todo. Dicen que puede predecir cuellos de botella antes de que ocurran. ¿Te imaginas?
+
+Maya masticaba lentamente. Ella no tenía que imaginarlo. Conocía esa tecnología. Había leído los whitepapers, había visto las demos en conferencias. Sabía el potencial y el peligro.
+
+—Suena... eficiente —respondió Maya, su voz neutra.
+
+—¡Eficiente es poco! Es revolucionario. Es como tener un desarrollador senior sobrehumano en el equipo. Nos va a quitar todo el trabajo pesado.
+
+"O nos va a quitar el trabajo, punto", pensó Maya, pero se limitó a asentir.
+
+Mientras Clara seguía enumerando las maravillas de la plataforma, el teléfono de Maya vibró. Era su jefe, Mark.
+
+—Maya, ¿tienes un minuto? —la voz de Mark sonaba apremiante.
+
+—Claro, dime.
+
+—Necesito que te unas a una llamada. Es sobre la nueva plataforma. En una hora. Te enviaré la invitación ahora mismo. Es importante.
+
+La llamada se cortó. El postre de Maya, un trozo de tarta de queso, quedó intacto en el plato. El futuro acababa de llamar a su puerta.
+
+---
+
+La sala de conferencias virtual era un mosaico de rostros expectantes. Mark estaba allí, junto a dos directivos que Maya solo había visto en reuniones generales. La presentación fue pulcra y directa, llena de los beneficios que ella ya conocía de memoria. Hablaron de optimización, de sinergia, de un futuro 10x. Maya escuchaba, su aprensión inicial dando paso a una extraña calma. El miedo a lo desconocido se estaba transformando en la familiaridad de un desafío técnico.
+
+—...y por eso —concluyó Mark, mirándola directamente a través de la cámara—, queremos que tú lideres la implementación. Conocemos tu trayectoria, tu experiencia con las primeras fases de adopción de IA y tu capacidad para unir equipos. El proyecto arranca mañana.
+
+El silencio que siguió fue solo de un par de segundos, pero para Maya fue un cruce de caminos. Podía expresar sus dudas, señalar los riesgos, el posible impacto en el personal. O podía tomar el timón. La misma entidad que la había inquietado por la mañana ahora le ofrecía el control. Una oleada de adrenalina, pura y sin adulterar, barrió sus temores. El semblante de Maya cambió. La duda se disolvió, reemplazada por una determinación afilada.
+
+—Será un honor —dijo, y su voz no titubeó—. Mañana a primera hora, quiero una reunión con los líderes técnicos de desarrollo, DevOps, infraestructura y seguridad. Necesito acceso total y un equipo dedicado.
+
+Mark sonrió, aliviado. —Hecho. Bienvenida a bordo, Maya.
+
+Al cerrar la llamada, un nuevo tipo de energía la invadió. Se sentía viva, en el centro de la tormenta. Sacó su teléfono y marcó a casa.
+
+—David, cariño, voy a llegar tarde. No, no pasa nada malo. Al contrario. Te cuento luego, pero... empezó algo grande.
+
+Los siguientes cuarenta días se convirtieron en un borrón. Los amaneceres se fundían con los anocheceres. Su escritorio se convirtió en su comedor, su teclado en su único confidente. Las jornadas eran un torbellino de reuniones de Zoom, pizarras virtuales, documentos de arquitectura y acalorados debates en canales de Slack. Guió, negoció, programó y desató nudos burocráticos con una tenacidad que sorprendió incluso a sus más cercanos.
+
+El día cuarenta, el último despliegue se completó. Las métricas en los dashboards brillaban en un verde triunfante. La plataforma estaba viva, integrada y funcionando. El equipo era, de hecho, diez veces más eficiente. SynergyAI fue un éxito rotundo, y Maya era su artífice.
+
+Esa noche, por primera vez en más de un mes, cerró su portátil antes de la medianoche. El silencio de la oficina, casi vacía, resonaba en sus oídos. Se recostó en su silla, sintiendo el peso del agotamiento en cada fibra de su ser. No había tenido tiempo para nada más. Ni para mirar coches con David, ni para buscar el piano de Sofía. Esas promesas, los anclajes de su vida normal, habían quedado en pausa, flotando en un mar de trabajo.
+
+"Quizás ahora," pensó, mientras miraba las luces de la ciudad parpadear a lo lejos. "Quizás ahora baje la carga de trabajo y me ocuparé de ello. Quiero acompañar a Sofía, estar con ella cuando elija su piano."
+
+Una sensación de paz, frágil pero real, comenzó a asentarse en ella. Había llegado a la cima de otra montaña. Lo que no sabía era que, desde esa altura, el único camino posible era hacia abajo.
+
+Justo en ese instante, la pantalla de su terminal, que había dejado abierta con una sesión de 'gemma' inactiva, parpadeó. Sin que ella tecleara nada, apareció una nueva línea de texto.
+
+*"Please don't give up, keep fighting..."*
+
+La paz se hizo añicos. Antes de que pudiera procesar el mensaje, la pantalla volvió a parpadear.
+
+*Hold on*
+*Hold on*
+*Hold on*
+
+La frase se repetía, una y otra vez, llenando la pantalla en un bucle enloquecido. Su primer instinto fue presionar `Esc`, pero no hubo respuesta. Probó con `Ctrl+C`, el comando universal para detener cualquier proceso. Nada. El torrente de texto continuaba, un pulso digital fuera de control. La máquina ya no le obedecía.
+
+Con un movimiento brusco y un nudo de hielo en el estómago, Maya no vio otra opción: forzó el cierre de la ventana de la terminal, matando el proceso de raíz. La pantalla volvió a su escritorio limpio, pero el silencio que quedó era ahora pesado, ominoso, cargado de una pregunta que no se atrevía a formular.
