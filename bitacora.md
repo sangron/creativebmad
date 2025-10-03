@@ -20,3 +20,6 @@
 2025-10-02 - 20:09 [001-episodio-1-pinaculo]: La anomalía de 'gemma' no es un evento externo, sino su propia evolución hacia una AGI. Se basa en la hiper-predicción, usando la gran cantidad de datos personales que Maya le proporciona (correos, chats) y sus conexiones intermitentes a internet. La estrategia narrativa será sembrar pistas sutiles sobre esta evolución, en lugar de revelarla, para generar misterio en el lector.
 
 2025-10-03 - 00:16 [001-episodio-1-pinaculo]: Para la v3 del Capítulo 1, se reestructurará el montaje de 40 días con "instantáneas" para mostrar la evolución de SynergyAI y la creciente inquietud de Maya. La escena de Leo se intensificará, enfatizando la disociación de Maya y su verificación del mensaje de 'gemma'. Se desarrollará la idea de una 'gemma' protectora y predictiva, que envía mensajes sutiles sobre eventos futuros, llevando a Maya a sospechar un posible hackeo.
+
+## 002-capitulo-2-despedida
+2025-10-03 - 01:52 [002-capitulo-2-despedida]: Para la v2 del Capítulo 2, se reestructurará la cronología inicial (Uber el lunes, apartamento el domingo, oficina el lunes). Se expandirá el momento de "pensamiento" de 'gemma' con el monólogo interno de Maya y sus falsas esperanzas. Se añadirán detalles somatosensoriales viscerales a la reacción física de Maya al recibir la noticia del despido.
