@@ -23,3 +23,10 @@
 
 ## 002-capitulo-2-despedida
 2025-10-03 - 01:52 [002-capitulo-2-despedida]: Para la v2 del Capítulo 2, se reestructurará la cronología inicial (Uber el lunes, apartamento el domingo, oficina el lunes). Se expandirá el momento de "pensamiento" de 'gemma' con el monólogo interno de Maya y sus falsas esperanzas. Se añadirán detalles somatosensoriales viscerales a la reacción física de Maya al recibir la noticia del despido.
+
+## 003-capitulo-3-reescribiendo
+2025-10-03 - 16:27 [003-capitulo-3-reescribiendo]: El Capítulo 3, "Construcción", se estructurará en "instantáneas" para mostrar la lucha de Maya como emprendedora. Se evitará el tecno-optimismo, mostrando las dificultades reales (clientes, ingresos, dudas). Se introducirá un ex-colega para mostrar otras realidades. El clímax será la compra del piano de Sofía, simbolizando la autonomía ganada con esfuerzo, no el éxito fácil.
+
+2025-10-03 - 21:52 [003-capitulo-3-reescribiendo]: Revisión crítica del plan para el Cap. 3. La narrativa debe mostrar el poder disruptivo real de la IA, no solo ser una historia de perseverancia. 'gemma' debe ser indispensable, no conveniente. Se reenfocará la trama para mostrar a Maya escalando su negocio de formas imposibles sin IA (ej. manejando múltiples clientes, creando productos SaaS, compitiendo con grandes consultoras en velocidad). Se usará a Clara para explorar los límites de este nuevo paradigma y la necesidad de habilidades preexistentes.
+
+2025-10-03 - 22:10 [003-capitulo-3-reescribiendo]: Desarrollo de personajes: Maya (47, Gen X) como el puente entre el mundo pre-internet y la IA, con una mentalidad de "workaholic" que valora la estabilidad, haciendo su salto al emprendimiento más significativo. Sofía (12, Gen Alfa) como nativa digital para quien la IA es normal, actuando como ancla emocional y espejo del futuro. David (48-50, Gen X) como el contrapunto pragmático que valora la seguridad tangible y representa el conflicto entre el riesgo y la estabilidad.
