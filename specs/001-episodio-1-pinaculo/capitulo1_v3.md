@@ -1,6 +1,6 @@
 # Capítulo 1, Versión 3: Crisálida Digital
 
-Maya Carbajal creía que los lugares, como las personas, tenían su propia alma. La oficina de Syntagma, en la planta treinta y dos, respiraba un aire de serena ambición. Su terminal, una ventana oscura parpadeante, era su timón. Abrió una instancia de 'gemma', el LLM que había personalizado hasta la obsesión. Llevaba meses alimentándolo no solo con repositorios de código, sino con volcados de sus propios correos y conversaciones, buscando crear un asistente que realmente la "conociera" y, quizás, la "anticipara".
+Maya Carbajal creía que los lugares, como las personas, tenían su propia alma. Había tenido a Sofía tarde—treinta y cinco años, después de una década escalando en Syntagma—y ahora, a sus cuarenta y siete, entendía que cada hora en la oficina había sido una hora menos con su hija. La oficina de Syntagma, en la planta treinta y dos, respiraba un aire de serena ambición. Su terminal, una ventana oscura parpadeante, era su timón. Abrió una instancia de 'gemma', el LLM que había personalizado hasta la obsesión. Llevaba meses alimentándolo no solo con repositorios de código, sino con volcados de sus propios correos y conversaciones, buscando crear un asistente que realmente la "conociera" y, quizás, la "anticipara".
 
 *"Genera un script de Python para el scraping inicial del portal de logística de Acme,"* tecleó, un café humeante a su lado.
 
@@ -68,7 +68,7 @@ La primera semana de implementación de SynergyAI fue un torbellino de éxito. L
 
 **Instantánea 2: Día 22 - La Promesa en Pausa**
 
-Los días se fundían en noches. Su escritorio se convirtió en su comedor. Las jornadas eran un torbellino de reuniones, pizarras virtuales y debates en Slack. A mitad del proyecto, durante una rara pausa, hizo una videollamada con Sofía. La niña, sentada frente a su viejo teclado electrónico, le preguntó: "Mami, ¿cuándo vamos a ver los pianos grandes?". Cada palabra de Sofía fue una punzada de culpa en el pecho de Maya, un recordatorio del mundo real que estaba dejando en pausa. "Pronto, mi amor. Te prometo que tan pronto como termine esto, iremos a ver todos los pianos del mundo". Colgó, el rostro de su hija grabado en su mente, y se sumergió de nuevo en el código, el eco de la promesa resonando en el silencio de la oficina.
+Los días se fundían en noches. Su escritorio se convirtió en su comedor. Las jornadas eran un torbellino de reuniones, pizarras virtuales y debates en Slack. A mitad del proyecto, durante una rara pausa, hizo una videollamada con Sofía. La niña, sentada frente a su viejo teclado electrónico, le preguntó: "Mamá, ¿ya podemos ir a ver el Steinway? Mi profesora dice que estoy lista.". Cada palabra de Sofía fue una punzada de culpa en el pecho de Maya, un recordatorio del mundo real que estaba dejando en pausa. "Pronto, mi amor. Te prometo que tan pronto como termine esto, iremos a ver todos los pianos del mundo". Colgó, el rostro de su hija grabado en su mente, y se sumergió de nuevo en el código, el eco de la promesa resonando en el silencio de la oficina.
 
 **Instantánea 3: Día 38 - La Predicción Incómoda**
 
