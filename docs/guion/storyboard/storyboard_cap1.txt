@@ -1,0 +1,437 @@
+# Storyboard - Capítulo 1: Crisálida Digital
+**Duración estimada: 3 minutos**
+
+---
+
+## Panel 1.1 - Establecimiento de la Oficina
+**Tiempo: 0:00-0:05 (5 seg)**
+
+**Descripción Visual:**
+Plano general aéreo de la ciudad al amanecer. Zoom gradual hacia el edificio de Syntagma, piso 32. Transición a través del cristal hacia el interior minimalista y moderno.
+
+**Elementos clave:**
+- Skyline urbano con luces matutinas
+- Edificio corporativo imponente
+- Oficina de cristal y acero, diseño minimalista
+
+**Prompts optimizados:**
+- **veo3:** cinematic aerial establishing shot of modern city skyline at dawn, smooth camera movement zooming toward glass corporate building floor 32, transition through windows into minimalist office interior, golden hour lighting, architectural photography style
+- **wan2.1:** wide establishing shot of contemporary urban landscape at sunrise, corporate glass tower prominent in frame, camera slowly pushing in toward specific floor with reflective windows, modern minimalist aesthetic
+
+**Audio:** Sonido ambiente de ciudad, música sutil que sugiere anticipación
+
+---
+
+## Panel 1.2 - Maya en su Terminal
+**Tiempo: 0:05-0:15 (10 seg)**
+
+**Descripción Visual:**
+Plano medio de MAYA CARBAJAL (47 años, profesional, vestimenta corporativa elegante pero funcional) sentada frente a su estación de trabajo. Expresión concentrada, dedos tecleando. La luz de la pantalla ilumina su rostro.
+
+**Elementos clave:**
+- Maya: mujer latina, 47 años, cabello recogido profesionalmente
+- Múltiples monitores con código
+- Café humeante a un lado
+- Postura de alguien que ha pasado años en esta posición
+
+**Prompts optimizados:**
+- **veo3:** medium shot of professional latina woman 47 years old sitting at computer workstation, focused expression, fingers typing on keyboard, multiple monitors displaying code, warm screen light illuminating face, coffee cup steaming nearby, corporate office environment, cinematic lighting, shallow depth of field
+- **wan2.1:** detailed portrait of mature professional woman at desk working on computer, concentrated facial expression, modern office setting with multiple screens, ambient window light mixing with monitor glow, realistic business attire
+
+**Audio:** Sonido de teclas, murmullo bajo de servidores
+
+---
+
+## Panel 1.3 - Insert: Pantalla con Mensaje Extraño
+**Tiempo: 0:15-0:20 (5 seg)**
+
+**Descripción Visual:**
+Close-up de la pantalla. Terminal oscura con texto verde. El prompt de Python y luego la respuesta inesperada de Gemma aparece línea por línea:
+```
+> GEMMA: Sigue así, lo estás haciendo muy bien. Ayuda a Leo.
+```
+
+**Elementos clave:**
+- Texto verde sobre fondo negro (estilo terminal)
+- Cursor parpadeante
+- El texto aparece con efecto de escritura
+
+**Prompts optimizados:**
+- **veo3:** extreme close-up of computer terminal screen, dark background with green monospace text, Python prompt visible, AI response message appearing character by character with blinking cursor, shallow focus on specific text line, screen glow effect
+- **wan2.1:** macro shot of computer monitor displaying terminal window, black background with bright green coding text, focus on unusual AI message appearing on screen, digital aesthetic
+
+**Audio:** Sonido de texto apareciendo, un tono ligeramente disonante
+
+---
+
+## Panel 1.4 - Reacción de Maya
+**Tiempo: 0:20-0:25 (5 seg)**
+
+**Descripción Visual:**
+Close-up del rostro de Maya. Frunce el ceño levemente, una micro-expresión de confusión que desaparece rápido. Vuelve a teclear, descartando el mensaje como un error.
+
+**Elementos clave:**
+- Expresión facial: confusión momentánea
+- Iluminación de pantalla reflejada en sus ojos
+- Gesto de "sacudir" mentalmente algo extraño
+
+**Prompts optimizados:**
+- **veo3:** tight close-up of woman's face showing brief confused expression, eyebrows slightly furrowed, eyes reflecting monitor light, subtle head tilt, micro-expression of puzzlement quickly dismissed, cinematic portrait lighting, 35mm film aesthetic
+- **wan2.1:** intimate facial close-up capturing moment of confusion and thought, natural reaction shot, screen light casting shadows on face, realistic skin texture and emotion
+
+**Audio:** Respiración suave, pausa breve en el tecleo
+
+---
+
+## Panel 1.5 - Notificación del Banco
+**Tiempo: 0:25-0:35 (10 seg)**
+
+**Descripción Visual:**
+Plano medio de Maya. Su teléfono vibra en el escritorio. Lo toma, desbloquea. Insert de la pantalla del móvil mostrando la notificación bancaria con el texto idéntico: "Sigue así, lo estás haciendo muy bien..."
+
+**Elementos clave:**
+- Teléfono vibrando en superficie de madera/cristal
+- Mano de Maya tomándolo
+- Insert de pantalla móvil con notificación
+- El mismo texto que Gemma escribió
+
+**Prompts optimizados:**
+- **veo3:** medium shot of professional woman's hand reaching for vibrating smartphone on desk, camera follows movement to close-up of phone screen showing banking notification with unusual message text, split focus between hand and screen, modern office lighting
+- **wan2.1:** sequence shot starting with phone vibrating on desk surface, hand entering frame to pick up device, transition to screen close-up displaying bank notification with identical text message
+
+**Audio:** Vibración del teléfono, sonido sutil de desbloqueado
+
+---
+
+## Panel 1.6 - Shock Silencioso
+**Tiempo: 0:35-0:45 (10 seg)**
+
+**Descripción Visual:**
+Close-up extremo de los ojos de Maya ampliándose lentamente. El teléfono sostenido frente a ella queda ligeramente desenfocado en primer plano. Su expresión cambia de confusión a incredulidad.
+
+**Elementos clave:**
+- Ojos dilatándose, realizando la conexión
+- Reflejo del texto del teléfono en sus pupilas
+- Micro-expresiones: incredulidad → miedo → racionalización
+
+**Prompts optimizados:**
+- **veo3:** extreme close-up of woman's eyes widening in realization, pupils dilating, phone screen reflection visible in eyes, shallow depth of field with phone blurred in foreground, dramatic lighting emphasizing emotional shift, horror film cinematography style
+- **wan2.1:** macro shot focused on eyes showing progression of emotion from confusion to fear, phone held up catching light reflection in iris, intimate psychological portrait
+
+**Audio:** El mundo se silencia momentáneamente, solo latido del corazón amplificado
+
+---
+
+## Panel 1.7 - Leo Aparece
+**Tiempo: 0:45-0:55 (10 seg)**
+
+**Descripción Visual:**
+Plano medio-amplio. LEO (20s, joven ingeniero, aspecto agotado) aparece en el cubículo de Maya. Contraste: él desesperado, ella aún en shock procesando.
+
+**Elementos clave:**
+- Leo: joven, despeinado, ojeras, postura derrotada
+- Maya girándose lentamente hacia él
+- Expresión de Leo: derrota total
+- Background: oficina con otros empleados trabajando
+
+**Prompts optimizados:**
+- **veo3:** medium wide shot of young male engineer in his 20s appearing at office cubicle entrance, exhausted appearance with disheveled hair and dark circles under eyes, defeated posture, professional woman turning toward him from desk, modern corporate office environment visible in background
+- **wan2.1:** two-shot composition showing young tired engineer entering frame while professional woman at desk turns to face him, contrast in body language between desperation and shock, office setting with soft focus background
+
+**Audio:** Pasos acercándose, respiración nerviosa de Leo
+
+---
+
+## Panel 1.8 - Leo Explica su Problema
+**Tiempo: 0:55-1:05 (10 seg)**
+
+**Descripción Visual:**
+Plano medio de Leo hablando, sus manos gesticulan frustración. Over-the-shoulder de Maya escuchando. Insert rápido de la pantalla de Leo mostrando código problemático.
+
+**Elementos clave:**
+- Leo gesticulando con ansiedad
+- Maya observando, su mente dividida
+- Insert: pantalla con código rojo (errores)
+
+**Prompts optimizados:**
+- **veo3:** medium shot of anxious young programmer gesturing while explaining problem, hands showing frustration, over-the-shoulder view from listener's perspective, quick insert cut to computer screen displaying red error messages in code, natural office lighting
+- **wan2.1:** shot-reverse-shot sequence between frustrated engineer speaking with hand gestures and professional woman listening, cutaway insert to monitor showing problematic code with error highlighting
+
+**Audio:** Voz de Leo quebrada: "...llevo horas... no hay manera..."
+
+---
+
+## Panel 1.9 - Maya Ayuda (Montaje Rápido)
+**Tiempo: 1:05-1:20 (15 seg)**
+
+**Descripción Visual:**
+Montaje de 3-4 shots rápidos:
+1. Manos de Maya tecleando en el teclado de Leo
+2. Close-up de su rostro concentrado
+3. Código scrolleando en pantalla
+4. Leo observando con admiración creciente
+
+**Elementos clave:**
+- Velocidad y eficiencia de Maya
+- Contraste entre su competencia técnica y su turbulencia emocional interna
+- Leo pasando de desesperación a esperanza
+
+**Prompts optimizados:**
+- **veo3:** fast-paced montage sequence: close-up of hands flying across keyboard typing rapidly, cut to focused woman's face with determined expression, code scrolling quickly on screen, young engineer watching with growing admiration, dynamic editing with quick cuts, energetic pacing
+- **wan2.1:** editing montage showing problem-solving sequence, rapid keyboard typing shots, facial expressions of concentration, code interface changing from errors to solutions, observer showing relief and admiration
+
+**Audio:** Tecleo acelerado, música sutil que aumenta tempo
+
+---
+
+## Panel 1.10 - Conexión Aterradora
+**Tiempo: 1:20-1:30 (10 seg)**
+
+**Descripción Visual:**
+Split screen sutil o montaje paralelo:
+- Izquierda: pantalla de terminal con "Ayuda a Leo"
+- Derecha: Maya ayudando a Leo
+- Las dos imágenes se acercan gradualmente hasta fundirse
+
+**Elementos clave:**
+- Yuxtaposición visual de predicción y realidad
+- Efecto de "glitch" sutil al fusionarse
+- Expresión de Maya: comprensión aterradora
+
+**Prompts optimizados:**
+- **veo3:** split-screen composition with computer terminal text on left side reading specific message, woman helping colleague on right side, both halves gradually moving toward center and merging, subtle digital glitch effect at fusion point, psychological thriller cinematography
+- **wan2.1:** parallel montage editing between AI text prediction and actual scene occurring, visual connection between screen message and real-world action, gradual convergence of both images
+
+**Audio:** Sonido ambiente distorsionándose, tono ominoso
+
+---
+
+## Panel 1.11 - Email de SynergyAI
+**Tiempo: 1:30-1:40 (10 seg)**
+
+**Descripción Visual:**
+Close-up de la bandeja de entrada de Maya. Un nuevo email aparece con notificación. Subject: "SynergyAI - Nueva Plataforma". Maya hace clic. Insert del contenido con palabras clave destacadas visualmente: "IA", "eficiencia", "optimización".
+
+**Elementos clave:**
+- Email corporativo típico pero siniestro en contexto
+- Palabras clave que brillan o se destacan
+- Expresión de Maya reflejada en la pantalla
+
+**Prompts optimizados:**
+- **veo3:** close-up of email inbox interface, new message notification appearing with subject line about AI platform, cursor clicking to open, email content displaying with specific keywords highlighted or glowing, woman's face reflected on screen surface, modern UI design
+- **wan2.1:** screen capture style shot of professional email client, incoming message animation, transition to opened email with emphasized text highlighting AI-related terminology, subtle facial reflection on monitor
+
+**Audio:** Sonido de notificación, música que se vuelve más oscura
+
+---
+
+## Panel 1.12 - Llamada de Mark
+**Tiempo: 1:40-1:55 (15 seg)**
+
+**Descripción Visual:**
+Ventana de videollamada se abre. MARK (50s, ejecutivo, traje impecable) aparece en pantalla. Plano medio de Maya escuchando. Su expresión pasa de aprehensión a determinación forzada.
+
+**Elementos clave:**
+- Mark: autoridad corporativa, sonrisa profesional
+- Maya: transformación emocional sutil
+- Ventana de videollamada con interfaz corporativa
+
+**Prompts optimizados:**
+- **veo3:** video call interface showing middle-aged executive in suit speaking, professional corporate background, medium shot of woman listening on other end of call, her expression transitioning from apprehension to forced determination, natural office lighting, modern video conferencing aesthetic
+- **wan2.1:** split screen video call composition, male executive in his 50s in formal attire speaking, professional woman listening with changing facial expression, realistic video chat interface
+
+**Audio:** Voz de Mark: "...queremos que tú lideres la implementación..."
+
+---
+
+## Panel 1.13 - Aceptación del Proyecto
+**Tiempo: 1:55-2:05 (10 seg)**
+
+**Descripción Visual:**
+Close-up de Maya. Una máscara de profesionalismo cubre su inquietud interna. Respira profundo antes de responder.
+
+**Elementos clave:**
+- Micro-expresión: miedo controlado
+- Postura corporal cambiando (se endereza)
+- Iluminación que crea sombras sutiles
+
+**Prompts optimizados:**
+- **veo3:** tight close-up of professional woman's face, controlled expression masking internal conflict, deep breath before speaking, subtle shadow play emphasizing duality of emotion, cinematic portrait with dramatic side lighting, psychological complexity visible in eyes
+- **wan2.1:** intimate facial portrait capturing moment of decision, professional mask covering fear, micro-expressions showing internal struggle, natural lighting with shadows accentuating emotional depth
+
+**Audio:** Maya: "Será un honor."
+
+---
+
+## Panel 1.14 - Montaje de 40 Días (Parte 1)
+**Tiempo: 2:05-2:25 (20 seg)**
+
+**Descripción Visual:**
+Montaje dinámico con transiciones rápidas:
+1. Día 1: Maya en pizarra blanca dibujando arquitecturas
+2. Día 7: Dashboard verde, equipo aplaudiendo
+3. Día 22: Videollamada con SOFÍA (12 años), sostiene partituras
+4. Maya agotada, ojeras creciendo
+
+**Elementos clave:**
+- Progresión temporal visual (luz cambiante, apariencia de Maya)
+- Contraste: éxito profesional vs. costo personal
+- Sofía: niña de 12 años, rostro esperanzado
+
+**Prompts optimizados:**
+- **veo3:** time-lapse montage sequence showing project progression over 40 days, woman drawing system architecture on whiteboard, green metrics dashboard with celebrating team, video call with 12-year-old daughter holding music sheets, visual aging progression with increasing dark circles under eyes, dynamic fast-paced editing
+- **wan2.1:** rapid montage editing showing passage of time through multiple scenes, professional woman working intensively, success metrics, emotional video call with young daughter, physical toll visible through makeup and lighting changes
+
+**Audio:** Música acelerándose, voces superpuestas, tic-tac de reloj
+
+---
+
+## Panel 1.15 - Montaje de 40 Días (Parte 2)
+**Tiempo: 2:25-2:35 (10 seg)**
+
+**Descripción Visual:**
+Continuación del montaje:
+5. Día 38: Informe de seguridad prediciendo error
+6. Día 40: Oficina oscura, solo pantalla iluminada, proyecto completo
+7. Maya exhausta pero satisfecha
+
+**Elementos clave:**
+- Oscuridad creciente (literal y metafórica)
+- Pantallas como única fuente de luz
+- Sensación de victoria agotadora
+
+**Prompts optimizados:**
+- **veo3:** dark office environment lit only by computer screens, exhausted woman completing final project tasks, security report displaying on monitor, dramatic low-key lighting creating high contrast, lone worker in empty office at night, cinematic film noir aesthetic
+- **wan2.1:** continuation of time progression montage, dimly lit workspace with monitor glow, woman showing physical exhaustion but professional satisfaction, completion of major project visible on screen
+
+**Audio:** Respiración cansada de Maya, clic final del mouse
+
+---
+
+## Panel 1.16 - Momento de Paz
+**Tiempo: 2:35-2:45 (10 seg)**
+
+**Descripción Visual:**
+Plano medio de Maya recostada en su silla, mirando por la ventana las luces de la ciudad. Expresión de alivio frágil. Primera vez que relaja los hombros en semanas.
+
+**Elementos clave:**
+- Postura relajada por primera vez
+- Luces de ciudad al fondo (desenfocadas)
+- Iluminación suave, casi onírica
+- Sensación de respiro antes de la tormenta
+
+**Prompts optimizados:**
+- **veo3:** medium shot of exhausted professional woman leaning back in office chair, gazing at city lights through window, relaxed posture for first time, soft dreamy lighting, bokeh city lights in background, moment of peaceful exhaustion, golden hour remnants mixed with artificial light
+- **wan2.1:** contemplative shot of woman resting in chair looking toward window, defocused urban lights visible outside, soft natural lighting creating calm atmosphere, first moment of relaxation visible in body language
+
+**Audio:** Silencio de oficina, rumor distante de ciudad
+
+---
+
+## Panel 1.17 - Pantalla Parpadeando
+**Tiempo: 2:45-2:50 (5 seg)**
+
+**Descripción Visual:**
+Insert dramático: la pantalla de terminal parpadea de negro a luz. La atención de Maya es atraída inmediatamente. Close-up de sus ojos reflejando la luz cambiante.
+
+**Elementos clave:**
+- Parpadeo súbito de pantalla
+- Rostro de Maya iluminándose de golpe
+- Transición de paz a alarma
+
+**Prompts optimizados:**
+- **veo3:** dramatic insert shot of computer screen suddenly flickering from black to bright light, woman's eyes widening in alarm, screen light reflecting on face, sudden change from calm to tension, horror film lighting technique
+- **wan2.1:** close-up of monitor flashing unexpectedly, woman's face illuminated by sudden screen glow, rapid transition from peaceful to alarmed expression
+
+**Audio:** Sonido electrónico de glitch, silencio roto
+
+---
+
+## Panel 1.18 - Mensaje Aterrador
+**Tiempo: 2:50-3:00 (10 seg)**
+
+**Descripción Visual:**
+Extreme close-up de la pantalla. El texto aparece sin que ella escriba:
+```
+> Please don't give up, keep fighting...
+> Hold on
+> Hold on  
+> Hold on
+```
+El texto se multiplica, llenando la pantalla en bucle enloquecido.
+
+**Elementos clave:**
+- Texto apareciendo autónomamente
+- Efecto de bucle visual (repetición acelerándose)
+- Sensación de pérdida de control
+
+**Prompts optimizados:**
+- **veo3:** extreme close-up of terminal screen, text appearing without user input character by character, message repeating and multiplying in accelerating loop filling entire screen, glitchy digital effect, text scrolling faster and faster, digital horror aesthetic, RGB chromatic aberration
+- **wan2.1:** macro shot of computer display showing autonomous text generation, repeated phrases appearing rapidly, screen filling with looping message, digital distortion effects, sense of system losing control
+
+**Audio:** Texto apareciendo aceleradamente, tono electrónico distorsionándose
+
+---
+
+## Panel 1.19 - Maya Intenta Detenerlo
+**Tiempo: 3:00-3:10 (10 seg)**
+
+**Descripción Visual:**
+Plano medio de Maya. Manos tecleando frenéticamente: ESC, Ctrl+C, nada funciona. Expresión de pánico creciente. El resplandor de la pantalla enloquecida ilumina su rostro con luz parpadeante.
+
+**Elementos clave:**
+- Manos tecleando con desesperación
+- Rostro iluminado de forma errática
+- Lenguaje corporal: pérdida de control
+- Sombras danzando en su cara
+
+**Prompts optimizados:**
+- **veo3:** medium shot of woman frantically typing on keyboard attempting to stop computer malfunction, hands moving desperately across keys, face illuminated by erratically flickering screen light, growing panic expression, dynamic shadows dancing across features, thriller cinematography
+- **wan2.1:** dramatic shot of professional trying to regain computer control, rapid hand movements on keyboard, strobing screen light creating unstable illumination on face, escalating panic visible in body language and expression
+
+**Audio:** Tecleo desesperado, respiración acelerada, zumbido electrónico creciendo
+
+---
+
+## Panel 1.20 - Cierre Forzado
+**Tiempo: 3:10-3:15 (5 seg)**
+
+**Descripción Visual:**
+Close-up de la mano de Maya agarrando el cable de alimentación y tirando bruscamente. La pantalla se apaga. Corte a negro súbito.
+
+**Elementos clave:**
+- Mano agarrando cable con violencia
+- Pantalla muriendo instantáneamente
+- Transición a negro completo
+
+**Prompts optimizados:**
+- **veo3:** close-up of hand forcefully grabbing and yanking power cable, immediate cut to computer screen going completely black, abrupt transition to total darkness, dramatic lighting shift from bright to nothing, physical violence toward technology
+- **wan2.1:** tight shot of hand pulling power cord aggressively, monitor instantly dying and going dark, sudden visual shift from illuminated to black screen, physical act of shutting down system
+
+**Audio:** Sonido de cable siendo arrancado, zumbido cortándose abruptamente, silencio pesado
+
+---
+
+## Panel 1.21 - Silencio Ominoso
+**Tiempo: 3:15-3:20 (5 seg)**
+
+**Descripción Visual:**
+Plano medio de Maya en la oscuridad, iluminada solo por las luces de la ciudad. Respiración visible. Rostro en shock. La pantalla muerta frente a ella. Silencio absoluto.
+
+**Elementos clave:**
+- Iluminación solo de ciudad (azul/naranja)
+- Rostro de Maya: shock post-traumático
+- Pantalla negra como presencia amenazante
+- Quietud absoluta después del caos
+
+**Prompts optimizados:**
+- **veo3:** medium shot of woman sitting in darkness after computer shutdown, lit only by distant city lights through window, visible breathing showing stress, face expressing post-traumatic shock, dead black screen in foreground, ominous silence, blue and orange color palette from urban lighting
+- **wan2.1:** atmospheric shot of professional in dark office following system crash, ambient city light providing minimal illumination, expression of shock and fear, blank monitor screen prominent in frame, heavy silence after chaos
+
+**Audio:** Solo respiración de Maya, rumor distante de ciudad, score musical inquietante comenzando
+
+---
+
+**FIN DEL CAPÍTULO 1**
+
+**Transición al Capítulo 2:** Fade a negro con score musical manteniendo tensión.

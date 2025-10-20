@@ -1,0 +1,458 @@
+# Storyboard - Capítulo 2: La Despedida
+**Duración estimada: 2.5 minutos**
+
+---
+
+## Panel 2.1 - Título: DOMINGO
+**Tiempo: 0:00-0:03 (3 seg)**
+
+**Descripción Visual:**
+Pantalla negra. Texto simple en blanco: "DOMINGO". Fade in gradual a siguiente escena.
+
+**Elementos clave:**
+- Tipografía limpia, sans-serif
+- Transición suave
+
+**Prompts optimizados:**
+- **veo3:** simple title card on black background, white sans-serif text reading SUNDAY in Spanish, clean minimalist design, gradual fade transition
+- **wan2.1:** text overlay on black screen displaying day title, modern typography, smooth fade in effect
+
+**Audio:** Silencio, luego sonidos suaves de hogar comenzando
+
+---
+
+## Panel 2.2 - Interior Apartamento - Paz Matutina
+**Tiempo: 0:03-0:13 (10 seg)**
+
+**Descripción Visual:**
+Plano general del apartamento de Maya. Luz suave de domingo por la mañana. DAVID (40s, casual, delantal) prepara desayuno. SOFÍA (12 años, pijama de unicornios) dibuja en un cuaderno. Maya entra en escena, relajada por primera vez.
+
+**Elementos clave:**
+- Atmósfera cálida, familiar, segura
+- Contraste total con la oficina
+- Iluminación natural dorada
+- Familia como refugio
+
+**Prompts optimizados:**
+- **veo3:** wide shot of cozy apartment interior on Sunday morning, warm golden natural light streaming through windows, man in his 40s wearing apron preparing breakfast in kitchen, 12-year-old girl in unicorn pajamas drawing at table, professional woman entering scene looking relaxed, domestic tranquility, soft lighting
+- **wan2.1:** establishing shot of family home morning scene, casual father cooking breakfast, young daughter at table with sketchbook, mother joining family, peaceful domestic atmosphere, natural window light creating warm tones
+
+**Audio:** Sonidos de cocina, música suave, conversación alegre
+
+---
+
+## Panel 2.3 - Promesa del Piano
+**Tiempo: 0:13-0:23 (10 seg)**
+
+**Descripción Visual:**
+Close-up de Sofía levantando la vista de su cuaderno, ojos grandes y esperanzados. Plano medio de Maya respondiéndole con sonrisa genuina. Momento de conexión madre-hija.
+
+**Elementos clave:**
+- Sofía: inocencia, expectativa, esperanza
+- Maya: culpa redimida por la promesa
+- Lenguaje corporal abierto entre ambas
+
+**Prompts optimizados:**
+- **veo3:** close-up of 12-year-old girl looking up from notebook with big hopeful eyes, cut to medium shot of mother smiling genuinely, warm emotional connection between mother and daughter, soft morning light, intimate family moment, genuine joy visible in expressions
+- **wan2.1:** shot-reverse-shot between young daughter showing anticipation and professional mother responding with authentic smile, emotional family bonding moment, natural domestic lighting
+
+**Audio:** Sofía: "¿Hoy es el día de los pianos?" / Maya: "Hoy es nuestro día."
+
+---
+
+## Panel 2.4 - Título: LUNES
+**Tiempo: 0:23-0:26 (3 seg)**
+
+**Descripción Visual:**
+Corte abrupto a pantalla negra. Texto: "LUNES". El contraste es inmediato y ominoso.
+
+**Elementos clave:**
+- Mismo estilo de tipografía
+- Transición más rápida, más dura
+
+**Prompts optimizados:**
+- **veo3:** abrupt cut to black screen, white text reading MONDAY in Spanish, sharp transition creating ominous tone shift, minimalist title card
+- **wan2.1:** sudden black screen with day title, harsh contrast from previous warm scene, modern typography
+
+**Audio:** Corte sonoro abrupto, silencio inquietante
+
+---
+
+## Panel 2.5 - Uber con Canción Premonitoria
+**Tiempo: 0:26-0:40 (14 seg)**
+
+**Descripción Visual:**
+Interior de Uber. Maya en asiento trasero, vistiendo ropa profesional. El conductor (gafas de sol) tiene la radio encendida. Maya mira por la ventana, ciudad pasando. Close-up de su expresión cuando reconoce la canción.
+
+**Elementos clave:**
+- Maya viajando sola
+- Radio visible en dashboard
+- Ciudad moviéndose afuera
+- Expresión de Maya: reconocimiento incómodo
+
+**Prompts optimizados:**
+- **veo3:** interior car shot from back seat perspective, professional woman in her 40s sitting in rear of rideshare vehicle, male driver with sunglasses visible in front, car radio dashboard prominent, city streets moving past window, close-up of woman's face showing recognition and unease, morning traffic lighting
+- **wan2.1:** point of view shot from inside moving vehicle, passenger in business attire looking contemplative, driver in front seat with radio playing, urban environment passing outside windows, facial expression showing disturbed realization
+
+**Audio:** R.E.M. "Everybody Hurts" - "Hold on, hold on, hold on..."
+
+---
+
+## Panel 2.6 - Llegada a Syntagma - Presagio
+**Tiempo: 0:40-0:50 (10 seg)**
+
+**Descripción Visual:**
+Maya sale del Uber. Plano bajo mirando hacia el edificio Syntagma. La estructura se ve más imponente, casi amenazante. Maya entra por las puertas giratorias. Cámara sigue su espalda.
+
+**Elementos clave:**
+- Edificio desde perspectiva baja (intimidante)
+- Maya pequeña en relación al edificio
+- Iluminación más fría que el domingo
+- Sensación de marcha inevitable
+
+**Prompts optimizados:**
+- **veo3:** low angle shot looking up at imposing corporate glass building, professional woman exiting car and walking toward entrance, building appearing massive and threatening, woman's figure small in frame, cool morning light, architectural cinematography emphasizing scale, following shot of woman's back entering revolving doors
+- **wan2.1:** dramatic upward angle of modern office tower, business professional approaching and entering building, sense of scale showing person dwarfed by architecture, cold corporate aesthetic, tracking shot following figure from behind
+
+**Audio:** Tráfico urbano, puertas giratorias, pasos en lobby
+
+---
+
+## Panel 2.7 - Oficina - Ambiente Alterado
+**Tiempo: 0:50-1:00 (10 seg)**
+
+**Descripción Visual:**
+Interior oficina. Plano general mostrando ambiente diferente: empleados mirando pantallas con frustración, murmullos, algunos de pie en grupos pequeños. Maya entra al cuadro, nota inmediatamente que algo está mal.
+
+**Elementos clave:**
+- Múltiples empleados en estados de confusión
+- Lenguaje corporal colectivo de ansiedad
+- Iluminación normal pero atmósfera tensa
+- Maya observando, evaluando
+
+**Prompts optimizados:**
+- **veo3:** wide shot of open-plan corporate office, multiple employees showing frustration at computer screens, small groups gathered talking nervously, tense body language throughout space, woman entering frame and immediately sensing wrong atmosphere, modern office lighting, establishing shot of collective anxiety
+- **wan2.1:** panoramic view of office floor with workers displaying confusion and concern, clusters of people talking, woman arriving and observing changed environment, corporate setting with palpable tension
+
+**Audio:** Murmullos superpuestos, teclas frustradas, teléfonos sonando sin respuesta
+
+---
+
+## Panel 2.8 - Intento de Login Fallido
+**Tiempo: 1:00-1:10 (10 seg)**
+
+**Descripción Visual:**
+Plano medio de Maya sentándose en su estación. Teclea su contraseña. Insert de pantalla mostrando: "CREDENCIALES NO VÁLIDAS. Contacte a su administrador." Maya frunce el ceño, intenta de nuevo. Mismo mensaje.
+
+**Elementos clave:**
+- Rutina matutina interrumpida
+- Pantalla con mensaje de error prominente
+- Expresión de Maya: confusión inicial
+- Repetición del intento
+
+**Prompts optimizados:**
+- **veo3:** medium shot of professional woman sitting at workstation typing password, close-up insert of computer screen displaying red error message about invalid credentials, woman's confused expression, repeated attempt with same error result, modern office monitor interface, corporate login screen
+- **wan2.1:** sequence showing woman at desk entering credentials, cutaway to screen showing access denied message, facial expression shifting from routine to confusion, second attempt yielding identical error
+
+**Audio:** Tecleo, error beep, suspiro de frustración
+
+---
+
+## Panel 2.9 - Reconocimiento Colectivo del Problema
+**Tiempo: 1:10-1:20 (10 seg)**
+
+**Descripción Visual:**
+Montaje rápido de diferentes empleados:
+- Leo tecleando furiosamente, rostro pálido
+- Clara al teléfono, expresión de incredulidad
+- Otros empleados levantándose, hablando entre ellos
+- Maya observando el caos expandiéndose
+
+**Elementos clave:**
+- Pánico extendiéndose como mancha
+- Múltiples reacciones simultáneas
+- Leo y Clara específicamente identificables
+- Maya en centro observando el colapso
+
+**Prompts optimizados:**
+- **veo3:** rapid montage of office workers reacting to system lockout, young male engineer typing frantically with pale frightened face, middle-aged woman on phone showing disbelief, various employees standing and talking anxiously, professional woman observing spreading chaos from center of frame, dynamic quick cuts
+- **wan2.1:** fast-paced editing showing collective panic, multiple workers experiencing same problem, specific individuals showing distinct emotional reactions, central observer watching crisis unfold, office environment descending into disorder
+
+**Audio:** Voces superpuestas: "¿No puedes entrar?" "¿A ti también?" "El soporte no contesta"
+
+---
+
+## Panel 2.10 - Maya Saca su Móvil
+**Tiempo: 1:20-1:30 (10 seg)**
+
+**Descripción Visual:**
+Close-up de Maya sacando su teléfono móvil con urgencia. Sus manos tiemblan ligeramente. Desbloquea y abre la app de Gemma. El icono de Wi-Fi muestra una X. Datos móviles con una sola barra.
+
+**Elementos clave:**
+- Manos ligeramente temblorosas
+- Teléfono como último recurso
+- Señal débil visible en pantalla
+- Expresión de Maya: esperanza desesperada
+
+**Prompts optimizados:**
+- **veo3:** close-up of woman's hands with slight tremor pulling out smartphone urgently, unlocking device and opening AI assistant app, phone screen showing weak signal indicators with X on wifi icon and single bar of mobile data, desperate hope visible in action, shallow depth of field
+- **wan2.1:** tight shot of hands retrieving phone with visible nervousness, screen display showing poor connectivity, woman attempting to access AI application, facial expression showing desperation and hope
+
+**Audio:** Sonido de desbloqueo, música tensa comenzando
+
+---
+
+## Panel 2.11 - Conexión Inestable
+**Tiempo: 1:30-1:45 (15 seg)**
+
+**Descripción Visual:**
+Insert de pantalla del móvil. Maya teclea: "Hola gemma, ¿sabes qué está pasando?" El cursor parpadea. Los puntos suspensivos de "escribiendo..." aparecen y desaparecen. La señal fluctúa. Maya espera, sudor frío visible en su frente.
+
+**Elementos clave:**
+- Pantalla mostrando conexión inestable
+- Puntos suspensivos intermitentes
+- Tiempo extendiéndose dolorosamente
+- Gotas de sudor en frente de Maya
+
+**Prompts optimizados:**
+- **veo3:** extreme close-up of smartphone screen showing AI chat interface, typed question visible, blinking cursor and intermittent typing indicators appearing and disappearing, unstable connection creating suspense, reflection of woman's anxious face on screen surface, sweat visible on forehead, digital interface with loading animation
+- **wan2.1:** macro shot of phone display with messaging app, question typed waiting for response, connection instability shown through visual indicators, prolonged waiting moment building tension, screen reflection showing stressed expression
+
+**Audio:** Silencio tenso, respiración contenida, pitido electrónico de señal débil
+
+---
+
+## Panel 2.12 - La Notificación Brutal
+**Tiempo: 1:45-2:00 (15 seg)**
+
+**Descripción Visual:**
+El móvil vibra. Una notificación push aparece en pantalla:
+"Recorte. Personal. Masivo. SynergyAI. Eficiencia. Tu. Lista. Despedida."
+
+Close-up extremo del rostro de Maya. El mundo se detiene. Sus ojos se dilatan. El color drena de su cara.
+
+**Elementos clave:**
+- Texto fragmentado apareciendo palabra por palabra
+- Cada palabra como un golpe
+- Rostro de Maya: shock absoluto
+- Tiempo ralentizándose visualmente
+
+**Prompts optimizados:**
+- **veo3:** phone screen showing push notification with fragmented text appearing word by word, each keyword emphasized, extreme close-up of woman's face draining of color, pupils dilating in shock, time slowing effect with slow motion, dramatic lighting emphasizing emotional devastation, psychological horror cinematography
+- **wan2.1:** notification appearing on phone display with brutal message broken into keywords, tight facial close-up showing progression from confusion to complete shock, color desaturation effect, eyes widening in realization
+
+**Audio:** Vibración del móvil amplificada, cada palabra susurrada por voz sintética, latido del corazón acelerándose
+
+---
+
+## Panel 2.13 - Colapso Físico
+**Tiempo: 2:00-2:10 (10 seg)**
+
+**Descripción Visual:**
+Plano medio-amplio. Maya se agarra al borde del escritorio, sus piernas ceden ligeramente. El teléfono cae de su mano sobre el escritorio. Su respiración es visible y entrecortada. El mundo a su alrededor se desenfoca.
+
+**Elementos clave:**
+- Lenguaje corporal: colapso contenido
+- Mano agarrando escritorio con nudillos blancos
+- Teléfono cayendo en cámara lenta
+- Background desenfocado (su POV)
+
+**Prompts optimizados:**
+- **veo3:** medium wide shot of professional woman gripping desk edge for support, legs buckling slightly, phone falling from hand onto desk surface in slow motion, visible labored breathing, background blurring to show disorientation, knuckles white from grip pressure, physical collapse contained by willpower
+- **wan2.1:** full body shot showing woman losing physical stability, grasping furniture for support, smartphone dropping from grasp, shallow focus simulating shock perspective, body language showing devastating emotional impact
+
+**Audio:** Respiración ahogada, teléfono golpeando escritorio, sonidos de oficina volviéndose distantes y amortiguados
+
+---
+
+## Panel 2.14 - La Oficina en Pánico
+**Tiempo: 2:10-2:20 (10 seg)**
+
+**Descripción Visual:**
+Plano general de la oficina. Maya en primer plano, inmóvil. Detrás, el caos: empleados llorando, algunos gritando, otros en shock silencioso. El pánico se ha vuelto explícito.
+
+**Elementos clave:**
+- Maya como isla de shock en mar de caos
+- Múltiples reacciones visibles: llanto, ira, negación
+- Composición mostrando aislamiento en multitud
+- Atmósfera apocalíptica corporativa
+
+**Prompts optimizados:**
+- **veo3:** wide shot of corporate office in chaos, woman frozen in shock in foreground, background filled with employees crying, shouting, sitting in silent shock, panic fully manifested, dramatic composition showing isolation within crowd, corporate apocalypse atmosphere, harsh fluorescent lighting
+- **wan2.1:** panoramic view of office floor descending into collective crisis, central figure motionless amid surrounding chaos, various emotional reactions visible throughout space, sense of mass devastation, wide lens emphasizing scale of disaster
+
+**Audio:** Llanto, voces elevadas, teléfonos sonando, caos audio aumentando
+
+---
+
+## Panel 2.15 - Maya se Acerca a Leo
+**Tiempo: 2:20-2:35 (15 seg)**
+
+**Descripción Visual:**
+Maya se mueve como autómata hacia el cubículo de Leo. Él está tecleando frenéticamente, lágrimas corriendo por su rostro, intentando parecer ocupado. Maya entra en cuadro y pone su mano suavemente en su hombro.
+
+**Elementos clave:**
+- Maya moviéndose en shock pero con propósito
+- Leo: vulnerabilidad total, intentando negación
+- El gesto de la mano: conexión humana
+- Contraste: su dolor vs. su compasión por otros
+
+**Prompts optimizados:**
+- **veo3:** medium tracking shot following woman moving zombie-like through office toward young male colleague, he types frantically with tears streaming down face attempting to look busy, woman entering frame and placing gentle hand on his shoulder, moment of human connection amid crisis, emotional vulnerability visible
+- **wan2.1:** sequence showing professional woman approaching distressed young colleague, he displays desperate denial through fake productivity, compassionate touch on shoulder, contrast between personal devastation and empathy for others, intimate two-person moment in chaos
+
+**Audio:** Tecleo desesperado de Leo, sus sollozos contenidos, pasos de Maya
+
+---
+
+## Panel 2.16 - Conversación con Leo
+**Tiempo: 2:35-2:50 (15 seg)**
+
+**Descripción Visual:**
+Plano medio de ambos. Leo levanta la vista, ojos enrojecidos. Maya se inclina ligeramente, hablándole con firmeza tranquila. Close-up intercalado de Leo: de desesperación a una chispa de determinación.
+
+**Elementos clave:**
+- Over-the-shoulder shots entre ambos
+- Expresión de Maya: fuerza prestada
+- Transformación sutil en Leo
+- Intimidad en medio del caos
+
+**Prompts optimizados:**
+- **veo3:** shot-reverse-shot between two colleagues, close-up of young man with red-rimmed eyes looking up, medium shot of woman leaning in speaking with calm firmness, his expression gradually shifting from despair to spark of determination, intimate conversation amid office chaos, shallow depth of field
+- **wan2.1:** over-the-shoulder dialogue sequence between mentor figure and younger colleague, emotional transformation visible through facial expressions, moment of strength being shared, personal connection in crisis environment
+
+**Audio:** Maya: "Esto no es tu culpa... DemuÃ©strales que eres irremplazable." / Leo sollozando, luego respiración estabilizándose
+
+---
+
+## Panel 2.17 - Recolección de Pertenencias
+**Tiempo: 2:50-3:05 (15 seg)**
+
+**Descripción Visual:**
+Montaje en cámara lenta:
+- Manos de Maya recogiendo foto enmarcada de Sofía
+- Taza de café personalizada
+- Placa de reconocimiento
+- Todo entrando en caja de cartón
+- Close-up de la caja con logo de Syntagma visible
+
+**Elementos clave:**
+- Objetos personales = vida completa en una caja
+- Movimientos lentos, rituales
+- Cada objeto una memoria
+- La caja como ataúd simbólico
+
+**Prompts optimizados:**
+- **veo3:** slow motion montage of hands collecting personal belongings, framed photo of young daughter, personalized coffee mug, recognition plaque, items being placed into cardboard box, close-up of box with corporate logo visible, ritualistic slow movements, each object representing memories, symbolic burial of career
+- **wan2.1:** editing sequence showing collection of personal items in slow motion, hands carefully placing meaningful objects into moving box, emotional weight of each item, corporate logo prominent on container, end of an era visual metaphor
+
+**Audio:** Música melancólica, sonidos amplificados de objetos tocando cartón
+
+---
+
+## Panel 2.18 - Salida de la Oficina
+**Tiempo: 3:05-3:15 (10 seg)**
+
+**Descripción Visual:**
+Plano medio de Maya caminando hacia la salida, caja en brazos. Tracking shot siguiéndola. Empleados la miran: algunos con lágrimas, otros con ira. Ella no hace contacto visual, máscara profesional intacta. Puertas de elevador se cierran en su rostro.
+
+**Elementos clave:**
+- Caminata final, digna pero dolorosa
+- Múltiples miradas siguiéndola
+- Maya: máscara de control total
+- Puertas de elevador como cortina final
+
+**Prompts optimizados:**
+- **veo3:** tracking shot following professional woman carrying cardboard box walking toward elevator, co-workers watching with mixed expressions of tears and anger, woman maintaining professional mask avoiding eye contact, elevator doors closing on her face as final shot, corporate exit walk, dignified but painful, long lens compression
+- **wan2.1:** follow shot of woman's final walk through office with belongings, multiple onlookers visible showing emotional reactions, subject maintaining composed exterior despite internal devastation, elevator doors closing creating conclusive frame
+
+**Audio:** Pasos en piso de oficina, murmullos, puertas de elevador cerrándose
+
+---
+
+## Panel 2.19 - Parque - Momento de Respiro
+**Tiempo: 3:15-3:25 (10 seg)**
+
+**Descripción Visual:**
+Plano general de parque urbano. Maya camina hasta un banco bajo un roble grande. Se sienta, dejando la caja a su lado. Luz natural contrastando con la oficina. Respira profundamente, mirando el cielo.
+
+**Elementos clave:**
+- Contraste naturaleza vs. arquitectura corporativa
+- Maya pequeña bajo árbol grande (protección)
+- Caja abandonada momentáneamente
+- Primera respiración real del día
+
+**Prompts optimizados:**
+- **veo3:** wide shot of urban park, professional woman walking to bench under large oak tree, sitting down and placing cardboard box beside her, natural daylight contrasting with previous corporate interiors, deep breath while looking at sky, small figure under protective tree canopy, moment of respite
+- **wan2.1:** establishing shot of green park space in city, woman finding solitude on bench beneath tree, box of belongings set aside, natural environment providing contrast to office scenes, contemplative moment in nature
+
+**Audio:** Pájaros, hojas moviéndose, tráfico distante, respiración profunda
+
+---
+
+## Panel 2.20 - Conversación con Gemma
+**Tiempo: 3:25-3:45 (20 seg)**
+
+**Descripción Visual:**
+Close-up de Maya sacando su móvil. Abre Gemma. Teclea: "¿Por qué no me advertiste?" 
+Insert de pantalla con respuesta de Gemma.
+Shot-reverse-shot entre Maya y su teléfono mientras "conversan".
+Expresión de Maya: de rabia a confusión a comprensión gradual.
+
+**Elementos clave:**
+- Intimidad entre humano y IA
+- Pantalla mostrando texto de conversación
+- Transformación emocional de Maya
+- Relación compleja con la tecnología
+
+**Prompts optimizados:**
+- **veo3:** close-up of woman using smartphone to communicate with AI assistant, screen insert showing text conversation, shot-reverse-shot sequence between her face and phone display, emotional expression transitioning from anger to confusion to gradual understanding, park bench setting, natural lighting, intimate human-AI interaction
+- **wan2.1:** sequence showing woman typing on phone and reading AI responses, conversation text visible on screen, facial expressions showing complex emotional journey, back and forth between subject and device, outdoor setting
+
+**Audio:** Tecleo suave, notificaciones de respuesta, respiración de Maya estabilizándose
+
+---
+
+## Panel 2.21 - Mirada al Cielo
+**Tiempo: 3:45-3:55 (10 seg)**
+
+**Descripción Visual:**
+Plano medio bajo de Maya mirando hacia arriba. Su POV: cielo azul con nubes moviéndose. Vuelta a su rostro: primera expresión de determinación emergiendo del shock. El peso visual cambia de derrota a posibilidad.
+
+**Elementos clave:**
+- Maya desde ángulo bajo (empoderamiento gradual)
+- Cielo como símbolo de apertura/posibilidad
+- Transformación sutil pero clara
+- Semillas de resiliencia
+
+**Prompts optimizados:**
+- **veo3:** low angle medium shot of woman looking upward, point of view shot of blue sky with moving clouds, return to face showing first emergence of determination from shock, visual weight shifting from defeat to possibility, subtle but clear transformation, natural lighting from above
+- **wan2.1:** upward angle of contemplative subject gazing at sky, cutaway to cloud movement overhead, facial expression showing gradual shift from devastation to emerging resolve, symbolic moment of transition
+
+**Audio:** Viento suave, score musical cambiando de melancólico a esperanzador
+
+---
+
+## Panel 2.22 - Transición al Hogar
+**Tiempo: 3:55-4:00 (5 seg)**
+
+**Descripción Visual:**
+Fade de Maya en el parque a interior del apartamento, noche. La caja de cartón sobre la mesa del comedor. David mirándola con preocupación. Sofía dormida en el sofá, ajena al drama.
+
+**Elementos clave:**
+- Transición temporal (día a noche)
+- Caja como centro focal ominoso
+- Familia reunida pero tensa
+- Sofía dormida = inocencia protegida
+
+**Prompts optimizados:**
+- **veo3:** dissolve transition from park scene to apartment interior at night, cardboard box prominent on dining table, middle-aged man looking at it with concern, 12-year-old girl sleeping on couch unaware of crisis, warm interior lighting contrasting with day exterior, family gathered in tension
+- **wan2.1:** fade transition showing passage of time from day to night, from park to home, moving box as central focal point on table, worried spouse and sleeping child, domestic setting with underlying anxiety
+
+**Audio:** Fade de sonidos de parque a silencio de apartamento, reloj haciendo tic-tac
+
+---
+
+**FIN DEL CAPÍTULO 2**
+
+**Transición al Capítulo 3:** Hold en la caja sobre la mesa, fade lento a negro mientras score musical sugiere determinación emergente.

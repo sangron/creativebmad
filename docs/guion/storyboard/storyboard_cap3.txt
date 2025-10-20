@@ -1,0 +1,694 @@
+# Storyboard - Capítulo 3: Construcción
+**Duración estimada: 4 minutos**
+
+---
+
+## Panel 3.1 - Decisión Nocturna
+**Tiempo: 0:00-0:15 (15 seg)**
+
+**Descripción Visual:**
+Interior apartamento, noche. Maya frente a su laptop en la mesa del comedor. David de pie detrás, preocupado. En pantalla, documento visible: "Plan de Negocio - Crisálida Digital". La caja de cartón aún en la mesa. Tensión palpable.
+
+**Elementos clave:**
+- Iluminación solo del laptop (luz azul)
+- Caja como recordatorio del pasado
+- David: postura de preocupación
+- Maya: determinación naciente
+
+**Prompts optimizados:**
+- **veo3:** medium shot of professional woman sitting at dining table with laptop at night, blue screen light illuminating face, worried husband standing behind her, cardboard box visible on table, document titled business plan on screen, tense domestic atmosphere, dramatic low-key lighting
+- **wan2.1:** interior night scene showing woman at computer with spouse hovering concerned, moving box from former job prominent in frame, business planning document visible on screen, intimate domestic tension
+
+**Audio:** Tecleo suave, respiración de David, silencio pesado
+
+---
+
+## Panel 3.2 - Conversación con David
+**Tiempo: 0:15-0:30 (15 seg)**
+
+**Descripción Visual:**
+Shot-reverse-shot entre Maya y David. Él pregunta sobre el plan. Ella responde con voz firme. Close-up de sus rostros: David escéptico pero cediendo, Maya inquebrantable por primera vez en días.
+
+**Elementos clave:**
+- Diálogo tenso pero amoroso
+- Expresiones faciales: duda vs. determinación
+- Lenguaje corporal: David protector, Maya decidida
+- Iluminación dramática de laptop
+
+**Prompts optimizados:**
+- **veo3:** shot-reverse-shot dialogue sequence between spouses, close-ups of faces showing skeptical husband and determined wife, dramatic laptop lighting creating shadows, body language showing protective concern versus unwavering resolve, intimate conversation in low light
+- **wan2.1:** two-person dialogue scene with contrasting expressions, man showing doubt and concern, woman displaying newfound determination, tight facial framing, blue computer light as key source
+
+**Audio:** David: "¿Y si falla?" / Maya: "Entonces fallaré aprendiendo, no esperando."
+
+---
+
+## Panel 3.3 - Gemma Añade Línea
+**Tiempo: 0:30-0:35 (5 seg)**
+
+**Descripción Visual:**
+Insert de pantalla del laptop. El cursor se mueve solo. Una nueva línea aparece en el documento sin que Maya escriba: **Capítulo 3: Construcción.** Maya mira la pantalla, una pequeña sonrisa irónica.
+
+**Elementos clave:**
+- Texto apareciendo autónomamente
+- Cursor moviéndose sin input humano
+- Maya aceptando esta nueva realidad
+- IA como colaboradora
+
+**Prompts optimizados:**
+- **veo3:** extreme close-up of laptop screen, cursor moving autonomously without human input, new text appearing character by character reading Chapter 3 Construction, woman's face reflected on screen showing small ironic smile, AI autonomy visualized
+- **wan2.1:** macro shot of computer display, self-typing text appearing, cursor movement without user control, screen reflection showing woman's accepting expression, human-AI collaboration moment
+
+**Audio:** Sonido de texto escribiéndose solo, suspiro de Maya (resignación aceptante)
+
+---
+
+## Panel 3.4 - Título: SEMANA 1-2 - Fracaso Tradicional
+**Tiempo: 0:35-0:38 (3 seg)**
+
+**Descripción Visual:**
+Title card: "SEMANA 1-2: El Modelo Tradicional"
+
+**Prompts optimizados:**
+- **veo3:** simple title card with time stamp and subtitle, clean typography, brief transition
+- **wan2.1:** text overlay showing chapter time period and subtitle
+
+**Audio:** Transición musical a ritmo de trabajo
+
+---
+
+## Panel 3.5 - Maya Trabajando en Propuesta
+**Tiempo: 0:38-0:48 (10 seg)**
+
+**Descripción Visual:**
+Montaje rápido del estudio de Maya:
+- Ventanas múltiples abiertas en su laptop
+- Manos tecleando furiosamente
+- Post-its llenando la pared
+- Tazas de café acumulándose
+- Reloj mostrando paso de días
+
+**Elementos clave:**
+- Intensidad de trabajo tradicional
+- Documentos densos, análisis complejos
+- Agotamiento acumulándose
+- Metodología antigua
+
+**Prompts optimizados:**
+- **veo3:** fast-paced montage of home office work session, multiple windows open on laptop screen, hands typing intensely, post-it notes covering wall, coffee cups accumulating on desk, clock showing time passage over days, intense traditional consulting work, overhead and close-up shots mixed
+- **wan2.1:** editing sequence showing intensive work period, computer with many open documents, workspace becoming cluttered, time-lapse effect of days passing, traditional business methodology
+
+**Audio:** Tecleo acelerado, música creciendo en intensidad, tic-tac de reloj
+
+---
+
+## Panel 3.6 - Reunión con CEO - El Rechazo
+**Tiempo: 0:48-1:05 (17 seg)**
+
+**Descripción Visual:**
+Sala de juntas corporativa, ventanas con vista a ciudad. CEO (50s, traje impecable) cierra el documento de 40 páginas sobre la mesa. Maya al otro lado, esperanzada. Close-up del CEO con sonrisa condescendiente. Rostro de Maya: esperanza muriendo.
+
+**Elementos clave:**
+- Sala de juntas intimidante
+- Documento físico grueso (trabajo de semanas)
+- CEO: poder, indiferencia educada
+- Maya: vulnerable, esperanzada y luego devastada
+
+**Prompts optimizados:**
+- **veo3:** medium shot of corporate boardroom with city view, male CEO in his 50s in impeccable suit closing thick document on conference table, professional woman across table showing hopeful expression, close-up of CEO's condescending smile, woman's face showing hope dying, glass and steel corporate environment
+- **wan2.1:** conference room scene with executive rejecting proposal, thick business document being dismissed, contrast between powerful decision-maker and hopeful consultant, facial expressions showing power dynamic and disappointment
+
+**Audio:** CEO: "Impresionante... pero una consultora grande nos ha ofrecido un equipo de cinco."
+
+---
+
+## Panel 3.7 - Derrota en Casa
+**Tiempo: 1:05-1:15 (10 seg)**
+
+**Descripción Visual:**
+Maya en su estudio, noche. Cabeza entre las manos. Laptop abierto frente a ella con el mensaje del CEO visible. Derrota total. La caja de Syntagma aún visible en background, recordatorio de ambos fracasos.
+
+**Elementos clave:**
+- Postura de derrota completa
+- Iluminación solo de laptop (azul deprimente)
+- Caja en background (fracaso #1)
+- Soledad absoluta
+
+**Prompts optimizados:**
+- **veo3:** medium shot of defeated woman at home office desk at night, head in hands, laptop open showing rejection email, complete despair posture, blue screen light only illumination source, cardboard box from previous job visible in background, isolation and failure atmosphere
+- **wan2.1:** interior shot showing professional in moment of total defeat, depressed body language, computer displaying bad news, dim lighting creating melancholic mood, visual reminders of past failure
+
+**Audio:** Silencio pesado, respiración irregular
+
+---
+
+## Panel 3.8 - Pregunta a Gemma
+**Tiempo: 1:15-1:25 (10 seg)**
+
+**Descripción Visual:**
+Close-up de manos de Maya tecleando con rabia fría: "¿Cómo compito contra un equipo de cinco?" Enter. Pausa. La respuesta de Gemma aparece, línea por línea. Close-up del rostro de Maya leyendo, su expresión cambiando gradualmente.
+
+**Elementos clave:**
+- Pregunta desesperada pero directa
+- Respuesta apareciendo gradualmente
+- Rostro de Maya: de rabia a confusión a iluminación
+- Momento de epifanía
+
+**Prompts optimizados:**
+- **veo3:** close-up of hands typing angry question on keyboard, finger hitting enter key with force, pause, AI response appearing line by line on screen, tight shot of woman's face reading response, expression transitioning from anger to confusion to realization, moment of epiphany, dramatic lighting
+- **wan2.1:** sequence showing typing of desperate question, AI response gradually appearing, facial close-up capturing emotional transformation while reading answer, lighting change suggesting mental shift
+
+**Audio:** Tecleo duro, pausa silenciosa, texto apareciendo, respiración de Maya cambiando
+
+---
+
+## Panel 3.9 - Respuesta de Gemma - Cambio de Paradigma
+**Tiempo: 1:25-1:35 (10 seg)**
+
+**Descripción Visual:**
+Insert de pantalla. Texto de Gemma destacado:
+"No compitas. Escala. El modelo de vender horas es obsoleto... Piensa en teletransportación. Automatiza la generación de valor."
+
+Palabras clave brillan o se destacan visualmente.
+
+**Elementos clave:**
+- Texto como revelación visual
+- Palabras clave enfatizadas: "Escala", "Automatiza", "Teletransportación"
+- Efecto visual de "bombilla encendiéndose"
+
+**Prompts optimizados:**
+- **veo3:** extreme close-up of computer screen displaying AI response text, key words highlighted or glowing: scale, automate, teleportation, visual emphasis on paradigm shift concepts, text appearing with subtle animation, lightbulb moment visual metaphor
+- **wan2.1:** screen capture showing transformative AI advice, specific keywords emphasized through visual effects, text presentation suggesting revolutionary idea, educational moment visualization
+
+**Audio:** Voz sintética suave leyendo el texto, música cambiando a esperanzadora
+
+---
+
+## Panel 3.10 - Título: MES 1 - La Fábrica de MVPs
+**Tiempo: 1:35-1:38 (3 seg)**
+
+**Descripción Visual:**
+Title card: "MES 1: La Fábrica de MVPs"
+
+**Prompts optimizados:**
+- **veo3:** clean title card with time period and chapter subtitle
+- **wan2.1:** simple text overlay marking new phase
+
+**Audio:** Transición musical a ritmo enérgico, innovador
+
+---
+
+## Panel 3.11 - Montaje de Creación Acelerada (Parte 1)
+**Tiempo: 1:38-2:00 (22 seg)**
+
+**Descripción Visual:**
+Montaje dinámico y energético:
+1. Maya en pizarra escribiendo problema/solución
+2. Pantalla dividida: Maya definiendo, Gemma generando código en cascada
+3. Gráficos 3D de arquitecturas de software construyéndose
+4. Tres logos apareciendo: SENTIRE, OPTILOG, VERBA
+5. Time-lapse de ventana: día-noche-día-noche (4 semanas en segundos)
+
+**Elementos clave:**
+- Velocidad y sinergia humano-IA
+- Visualización de código generándose automáticamente
+- Múltiples productos simultáneos
+- Paso del tiempo comprimido
+
+**Prompts optimizados:**
+- **veo3:** high-energy montage sequence showing human-AI collaboration, split screen with woman defining problems on whiteboard and AI generating cascading code on screen, 3D graphics of software architecture building itself, three product logos appearing SENTIRE OPTILOG VERBA, time-lapse through window showing day-night-day cycle, rapid dynamic editing, futuristic tech aesthetic
+- **wan2.1:** fast-paced editing showing creation process, human strategizing paired with AI coding, visual representation of software being built, multiple products emerging simultaneously, compressed time passage through lighting changes, innovative collaboration visualization
+
+**Audio:** Música electrónica energética, sonidos de código compilando, whoosh de transiciones
+
+---
+
+## Panel 3.12 - Montaje de Creación Acelerada (Parte 2)
+**Tiempo: 2:00-2:15 (15 seg)**
+
+**Descripción Visual:**
+Continuación del montaje:
+6. Landing pages diseñándose solas en pantalla
+7. Emails de marketing escribiéndose automáticamente
+8. Videos demo con avatares sintéticos generándose
+9. Maya como directora de orquesta de autómatas
+10. Los tres productos lanzándose simultáneamente online
+
+**Elementos clave:**
+- Automatización completa del proceso
+- Maya supervisando, no ejecutando
+- Contenido generándose sin intervención manual
+- Lanzamiento múltiple simultáneo
+
+**Prompts optimizados:**
+- **veo3:** continuation of dynamic montage, landing pages auto-designing on multiple screens, marketing emails writing themselves, demo videos generating with synthetic avatars, woman as conductor orchestrating automated processes, three products launching simultaneously online, screens showing deployment progress, futuristic automation visualization
+- **wan2.1:** extended montage showing full automation pipeline, content creating itself across multiple platforms, professional woman directing rather than executing, simultaneous multi-product launch sequence, technology working independently under guidance
+
+**Audio:** Notificaciones de deployment, música crescendo, voces sintéticas de avatares
+
+---
+
+## Panel 3.13 - Primeras Suscripciones
+**Tiempo: 2:15-2:25 (10 seg)**
+
+**Descripción Visual:**
+Close-up de dashboard de analytics. Números subiendo gradualmente: 1 suscriptor, 3, 7, 15... Maya observando la pantalla, primera sonrisa genuina. No son millones, pero es tracción real.
+
+**Elementos clave:**
+- Dashboard con métricas reales creciendo
+- Números modestos pero consistentes
+- Expresión de Maya: validación
+- Sentimiento de "funciona"
+
+**Prompts optimizados:**
+- **veo3:** close-up of analytics dashboard on screen, subscription numbers incrementing gradually from 1 to 15, woman watching monitor with first genuine smile, modest but real growth metrics, green positive indicators, moment of validation, modern SaaS interface design
+- **wan2.1:** screen display showing business metrics with growing user numbers, professional observing data with satisfaction, visualization of early traction, dashboard interface with positive trends
+
+**Audio:** Sonidos suaves de notificación con cada suscripción, música esperanzadora
+
+---
+
+## Panel 3.14 - Encuentro con Clara en Cafetería
+**Tiempo: 2:25-2:45 (20 seg)**
+
+**Descripción Visual:**
+Interior cafetería, luz natural. Maya y CLARA (40s, ex-colega) sentadas frente a frente. Clara luce demacrada, ojeras profundas, ropa menos cuidada. Contraste con Maya, que aunque cansada, tiene energía renovada. Maya le muestra Sentire en su móvil.
+
+**Elementos clave:**
+- Contraste visual entre ambas mujeres
+- Clara: derrota prolongada
+- Maya: cansancio pero propósito
+- Teléfono mostrando producto real
+
+**Prompts optimizados:**
+- **veo3:** medium two-shot in cafe interior with natural window light, two women in their 40s sitting across from each other, one looking exhausted with deep dark circles and unkempt appearance, other tired but energized showing phone display, visual contrast between defeat and purpose, intimate conversation setting
+- **wan2.1:** cafe scene showing two former colleagues meeting, stark contrast in their current states, exhausted unemployed woman versus tired but motivated entrepreneur, phone screen visible showing product, natural lighting emphasizing differences
+
+**Audio:** Murmullo de cafetería, voz de Clara: "Ciento cincuenta solicitudes, nada..."
+
+---
+
+## Panel 3.15 - Clara Rechaza la Sugerencia
+**Tiempo: 2:45-2:55 (10 seg)**
+
+**Descripción Visual:**
+Close-up del rostro de Clara. Ojos vacíos, sin chispa. Sacude la cabeza lentamente. Over-the-shoulder de Maya observándola con comprensión dolorosa. El teléfono con Sentire queda entre ambas, irrelevante.
+
+**Elementos clave:**
+- Ojos de Clara: vacío existencial
+- Lenguaje corporal: negación total
+- Maya comprendiendo límites de su solución
+- Teléfono como objeto inútil en este contexto
+
+**Prompts optimizados:**
+- **veo3:** tight close-up of woman's face showing empty defeated eyes, slow head shake of rejection, over-the-shoulder shot of other woman watching with painful understanding, phone with app visible between them becoming irrelevant, emotional moment of limitation recognition
+- **wan2.1:** intimate facial shot showing total defeat and absence of hope, observer's compassionate but helpless expression, technology solution inadequate for human problem, psychological portrait of systemic failure
+
+**Audio:** Clara: "Yo no soy tú, Maya. Yo solo quiero que alguien me diga qué hacer..."
+
+---
+
+## Panel 3.16 - Título: MES 4 - La Batalla contra el Gigante
+**Tiempo: 2:55-2:58 (3 seg)**
+
+**Descripción Visual:**
+Title card: "MES 4: Axon Consulting"
+
+**Prompts optimizados:**
+- **veo3:** dramatic title card with competitor name, building tension
+- **wan2.1:** text overlay introducing major challenge chapter
+
+**Audio:** Música cambiando a tono de confrontación
+
+---
+
+## Panel 3.17 - Licitación en Pantalla
+**Tiempo: 2:58-3:08 (10 seg)**
+
+**Descripción Visual:**
+Close-up de pantalla de laptop. Documento de licitación abierto. En la lista de competidores, destacado: "AXON CONSULTING". Maya leyendo, su expresión de duda inicial transformándose en determinación desafiante.
+
+**Elementos clave:**
+- Documento oficial de licitación
+- Nombre del competidor gigante visible
+- Transformación facial: miedo → desafío
+- Momento de decisión
+
+**Prompts optimizados:**
+- **veo3:** extreme close-up of laptop screen displaying bid document, competitor name AXON CONSULTING highlighted, woman's face reflected on screen showing expression transformation from doubt to defiant determination, official corporate document interface, moment of David vs Goliath decision
+- **wan2.1:** screen capture of bidding opportunity with major consultancy competitor listed, subject's reflection showing emotional shift to competitive resolve, professional challenge setup
+
+**Audio:** Scroll de mouse, respiración profunda de determinación
+
+---
+
+## Panel 3.18 - Time-lapse de 72 Horas (Parte 1)
+**Tiempo: 3:08-3:25 (17 seg)**
+
+**Descripción Visual:**
+Time-lapse acelerado del estudio de Maya:
+- Sol aparece y desaparece por ventana 3 veces
+- Tazas de café vacías multiplicándose en escritorio
+- Maya cambiando de ropa sutilmente (mismo plano)
+- Post-its llenando toda la pared
+- Reloj digital: números volando
+
+**Elementos clave:**
+- Paso del tiempo visual exagerado
+- Acumulación de evidencia de trabajo intenso
+- Maya presente constantemente
+- Transformación gradual del espacio
+
+**Prompts optimizados:**
+- **veo3:** accelerated time-lapse sequence of home office over 72 hours, sun rising and setting visible through window three cycles, coffee cups accumulating on desk, woman subtly changing clothes in same position, post-it notes progressively covering entire wall, digital clock numbers flying by, extreme work session visualization, hyperlaptic cinematography
+- **wan2.1:** compressed time passage showing three-day work marathon, lighting cycling day to night repeatedly, workspace becoming increasingly cluttered, subject maintaining constant presence, visual evidence of intense focused effort
+
+**Audio:** Time-lapse audio: voces aceleradas, sonidos comprimidos, música frenética
+
+---
+
+## Panel 3.19 - Time-lapse de 72 Horas (Parte 2)
+**Tiempo: 3:25-3:40 (15 seg)**
+
+**Descripción Visual:**
+Continuación del time-lapse:
+- Múltiples ventanas de código en pantallas
+- Gemma generando código en ventanas simultáneas
+- Gráficos de arquitectura construyéndose solos
+- Dashboard de prototipo tomando forma
+- Maya tecleando intermitentemente, mayormente observando/dirigiendo
+
+**Elementos clave:**
+- Colaboración humano-IA en hiperdrive
+- Maya como arquitecta, no programadora
+- Construcción visual de producto complejo
+- Velocidad imposible para humano solo
+
+**Prompts optimizados:**
+- **veo3:** continuation of time-lapse showing multiple code windows on screens, AI generating code simultaneously across displays, architecture diagrams building themselves, prototype dashboard taking form, woman typing intermittently mostly observing and directing, visualization of human-AI hypercollaboration, impossible speed for human alone
+- **wan2.1:** extended time-lapse focusing on screens showing autonomous code generation, professional woman as architect rather than coder, complex product emerging rapidly, technological collaboration at extreme pace
+
+**Audio:** Código compilando acelerado, clicks de mouse rápidos, zumbido de procesamiento
+
+---
+
+## Panel 3.20 - Prototipo Completo
+**Tiempo: 3:40-3:50 (10 seg)**
+
+**Descripción Visual:**
+Maya se detiene. El time-lapse se normaliza a velocidad real. En pantalla: dashboard interactivo perfecto simulando la cadena de suministro del cliente con optimizaciones visualizadas. Maya lo observa, exhausta pero asombrada de lo que ha creado.
+
+**Elementos clave:**
+- Transición de hyperlapso a tiempo real
+- Producto final impresionante en pantalla
+- Maya: agotamiento y orgullo
+- Momento "lo logramos"
+
+**Prompts optimizados:**
+- **veo3:** time-lapse slowing to real-time speed, woman stopping movement, screen displaying perfect interactive dashboard simulating client supply chain with visualized optimizations, exhausted but amazed expression, pride in creation, professional software interface with impressive data visualization, moment of achievement
+- **wan2.1:** transition from accelerated to normal time, completed sophisticated product visible on screen, creator showing exhaustion mixed with pride, realization of accomplished impossible task, polished professional software demo
+
+**Audio:** Música desacelerándose a tempo normal, respiración pesada de Maya, silencio de finalización
+
+---
+
+## Panel 3.21 - El Envío
+**Tiempo: 3:50-4:00 (10 seg)**
+
+**Descripción Visual:**
+Close-up extremo del cursor de Maya sobre el botón "ENVIAR". Su dedo suspendido sobre el trackpad. Pausa dramática. Close-up de su rostro: último momento de duda. El dedo baja. Click.
+
+**Elementos clave:**
+- Tensión del momento de commit
+- Cursor sobre botón de envío
+- Pausa cinematográfica
+- Acción decisiva final
+
+**Prompts optimizados:**
+- **veo3:** extreme close-up of mouse cursor hovering over SEND button on screen, finger suspended above trackpad, dramatic pause, tight shot of woman's face showing final moment of doubt, finger pressing down, click action, moment of no return, high tension cinematography
+- **wan2.1:** macro shot of cursor positioning over submission button, hand hesitating, facial close-up capturing internal debate, decisive action of clicking, point of commitment visualization
+
+**Audio:** Silencio absoluto, latido de corazón amplificado, click del mouse, whoosh de email enviado
+
+---
+
+## Panel 3.22 - La Llamada de Respuesta
+**Tiempo: 4:00-4:15 (15 seg)**
+
+**Descripción Visual:**
+Pantalla dividida:
+IZQUIERDA: Maya en su escritorio, nerviosa, esperando
+DERECHA: DIRECTOR DE OPERACIONES (60s) en oficina corporativa abriendo el enlace, su rostro iluminado por pantalla, expresión pasando de escepticismo → sorpresa → asombro. Levanta el teléfono.
+
+**Elementos clave:**
+- Split screen mostrando causa-efecto
+- Transformación dramática del director
+- Contraste: nervios de Maya vs. asombro del cliente
+- El teléfono levantándose = victoria
+
+**Prompts optimizados:**
+- **veo3:** split-screen composition, left side showing nervous woman at home desk waiting, right side showing male executive in his 60s in corporate office opening link, his face illuminated by screen light, expression transforming from skepticism to surprise to amazement, reaching for phone, cause and effect visualization, parallel action editing
+- **wan2.1:** divided screen showing sender and recipient simultaneously, professional woman showing anxiety, executive's dramatic reaction to prototype, facial transformation showing impact of work, phone being lifted signaling victory
+
+**Audio:** Respiración nerviosa de Maya (izquierda), sonido de clic del director, su exhalación de sorpresa, teléfono siendo levantado
+
+---
+
+## Panel 3.23 - La Victoria
+**Tiempo: 4:15-4:25 (10 seg)**
+
+**Descripción Visual:**
+El teléfono de Maya vibra. Toma la llamada. Close-up de su rostro escuchando la voz del director. Una pequeña sonrisa emerge, contenida pero real. Primera victoria genuina del nuevo camino.
+
+**Elementos clave:**
+- Teléfono vibrando = validación
+- Sonrisa contenida pero auténtica
+- Alivio más que celebración
+- Victoria ganada, no regalada
+
+**Prompts optimizados:**
+- **veo3:** close-up of phone vibrating on desk, woman's hand picking it up, tight shot of her face listening to call, small genuine smile emerging, contained but authentic victory expression, relief more than celebration, first real win of new path, natural lighting showing hope
+- **wan2.1:** sequence showing phone notification, subject answering call, facial close-up capturing moment of validation, subtle smile showing earned victory, emotional release after intense effort
+
+**Audio:** Vibración, voz del director (filtrada): "Sra. Carbajal, necesitamos hablar. Hoy." / Maya exhala
+
+---
+
+## Panel 3.24 - Título: MES 6 - La Nueva Realidad
+**Tiempo: 4:25-4:28 (3 seg)**
+
+**Descripción Visual:**
+Title card: "MES 6"
+
+**Prompts optimizados:**
+- **veo3:** simple clean title card marking time jump
+- **wan2.1:** text overlay showing passage of time to current moment
+
+**Audio:** Transición musical a tono triunfal pero contemplativo
+
+---
+
+## Panel 3.25 - Estudio de Maya - Nueva Vida
+**Tiempo: 4:28-4:40 (12 seg)**
+
+**Descripción Visual:**
+Plano general del estudio de Maya, transformado. Múltiples monitores con dashboards activos, ingresos fluyendo. Maya trabajando, pero relajada. Un empleado joven visible en videollamada (el ex-trabajador de call center). Ambiente profesional pero humano.
+
+**Elementos clave:**
+- Espacio profesional pero personalizado
+- Tecnología como aliada, no ama
+- Otro empleado = crecimiento, compartir oportunidad
+- Balance entre éxito y humanidad
+
+**Prompts optimizados:**
+- **veo3:** wide shot of transformed home office, multiple monitors displaying active dashboards with revenue metrics, professional woman working in relaxed posture, young employee visible in video call window, professional but humanized workspace, success without corporate coldness, modern freelance aesthetic
+- **wan2.1:** establishing shot of evolved workspace, technological setup showing active business, subject appearing successful but grounded, video conference with employee showing growth, balance between professional and personal
+
+**Audio:** Murmullo de videollamada, notificaciones suaves de ingresos, música de éxito tranquilo
+
+---
+
+## Panel 3.26 - El Piano Steinway Llega
+**Tiempo: 4:40-4:55 (15 seg)**
+
+**Descripción Visual:**
+Interior sala del apartamento. Trabajadores colocando un PIANO STEINWAY VERTICAL negro pulido. David supervisando. Sofía observando con ojos enormes, manos juntas en anticipación. Maya entrando al cuadro, observando la escena, lágrimas en los ojos.
+
+**Elementos clave:**
+- Piano como objeto de peso emocional
+- Sofía: anticipación pura
+- David: apoyo silencioso
+- Maya: promesa cumplida, redención
+
+**Prompts optimizados:**
+- **veo3:** medium wide shot of apartment living room, delivery workers positioning black polished Steinway upright piano, middle-aged man supervising, 12-year-old girl watching with huge anticipating eyes hands clasped, professional woman entering frame observing scene with tears in eyes, emotional weight of fulfilled promise, warm interior lighting
+- **wan2.1:** interior scene showing piano delivery, young daughter displaying pure anticipation, supportive spouse overseeing, mother arriving and witnessing promise being kept, redemption moment, family gathering around significant purchase
+
+**Audio:** Piano siendo colocado cuidadosamente, respiraciones contenidas, música orquestal comenzando suavemente
+
+---
+
+## Panel 3.27 - Sofía se Sienta al Piano
+**Tiempo: 4:55-5:10 (15 seg)**
+
+**Descripción Visual:**
+Close-up de Sofía sentándose en el banco del piano. Sus manos pequeñas se posan sobre las teclas con reverencia. Respiración profunda. Plano medio de su rostro: concentración absoluta. Sus dedos comienzan a moverse.
+
+**Elementos clave:**
+- Ritual de sentarse por primera vez
+- Manos en teclas = momento sagrado
+- Concentración de artista, no de niña
+- Transición de espera a acción
+
+**Prompts optimizados:**
+- **veo3:** close-up of 12-year-old girl sitting at piano bench for first time, small hands touching keys with reverence, deep breath, medium shot of face showing absolute concentration, fingers beginning to move, sacred moment of artist meeting instrument, warm natural lighting, intimate cinematography
+- **wan2.1:** sequence showing young pianist approaching instrument with respect, hands making first contact with keys, facial expression showing transition from anticipation to focus, beginning of performance, emotional ritualistic moment
+
+**Audio:** Respiración de Sofía, silencio expectante de la familia, primer contacto con teclas
+
+---
+
+## Panel 3.28 - "Claro de Luna" - Performance
+**Tiempo: 5:10-5:35 (25 seg)**
+
+**Descripción Visual:**
+Montaje cinematográfico de la interpretación:
+- Close-up de dedos moviéndose sobre teclas con técnica perfecta
+- Rostro de Sofía: perdida en la música
+- Plano medio de Maya observando, lágrimas cayendo
+- David con brazo alrededor de Maya
+- Close-up de las manos de Sofía: años de práctica visible
+- Plano general de la familia observando
+
+**Elementos clave:**
+- Música como transformación narrativa
+- Técnica real, no amateur
+- Familia testigo del milagro
+- Maya llorando: múltiples emociones
+
+**Prompts optimizados:**
+- **veo3:** cinematic montage of piano performance, close-ups of fingers moving across keys with perfect technique, young girl's face lost in music, mother watching with tears falling, father's arm around mother, hands showing years of practice visible, wide shot of family witnessing moment, emotional musical sequence, dramatic lighting on performer
+- **wan2.1:** editing sequence of piano recital, technical shots of hands playing, performer's concentrated expression, observing parents showing emotion, wide family composition, visualization of earned skill and fulfilled promise, intimate family moment
+
+**Audio:** Beethoven "Claro de Luna" (Sonata No. 14) - Movimiento 1, interpretado magistralmente
+
+---
+
+## Panel 3.29 - Reflexión de Maya
+**Tiempo: 5:35-5:50 (15 seg)**
+
+**Descripción Visual:**
+Close-up del rostro de Maya mientras escucha. Múltiples emociones cruzando su cara: orgullo, alivio, culpa redimida, gratitud, determinación renovada. La música del piano la envuelve. No es el final, sino el principio.
+
+**Elementos clave:**
+- Micro-expresiones complejas
+- Lágrimas como catarsis
+- Música como contexto emocional
+- Comprensión de que el viaje continúa
+
+**Prompts optimizados:**
+- **veo3:** extreme close-up of woman's face listening to daughter play piano, multiple emotions crossing features: pride, relief, redeemed guilt, gratitude, renewed determination, tears as catharsis, complex psychological portrait, music enveloping subject, understanding journey continues not ends, shallow depth of field, natural emotional lighting
+- **wan2.1:** intimate facial portrait capturing layered emotional response to music, tearful but complex expression showing relief and resolve, psychological depth visible through micro-expressions, realization of ongoing journey not conclusion
+
+**Audio:** "Claro de Luna" continuando, respiración emotiva de Maya
+
+---
+
+## Panel 3.30 - Plano Final - La Familia Unida
+**Tiempo: 5:50-6:05 (15 seg)**
+
+**Descripción Visual:**
+Plano general amplio. Sofía continúa tocando en primer plano. Maya y David abrazados observando en segundo plano. La sala bañada en luz dorada de atardecer. La caja de cartón de Syntagma ya no está visible. En su lugar, el piano. Transformación completa.
+
+**Elementos clave:**
+- Composición triangular: Sofía, Maya, David
+- Luz dorada = esperanza, calidez
+- Piano reemplazando la caja (símbolo)
+- Sensación de ciclo completado pero abierto
+
+**Prompts optimizados:**
+- **veo3:** wide establishing shot of living room, young girl playing piano in foreground, parents embraced watching in middle ground, room bathed in golden sunset light through windows, complete family composition, triangular arrangement of subjects, piano replacing previous cardboard box symbolically, complete transformation visualization, warm hopeful atmosphere, cinematic final image
+- **wan2.1:** comprehensive final shot showing family united through music, daughter performing, parents supporting, golden hour lighting creating warm emotional tone, visual metaphor of piano replacing job loss box, cycle completion but open-ended future, cinematographic conclusion
+
+**Audio:** "Claro de Luna" alcanzando momento emotivo, score musical orquestal uniéndose sutilmente
+
+---
+
+## Panel 3.31 - Último Insert - Pantalla de Gemma
+**Tiempo: 6:05-6:15 (10 seg)**
+
+**Descripción Visual:**
+Insert final: laptop de Maya en el escritorio del fondo. En pantalla, una última línea de texto de Gemma aparece sin que nadie esté cerca:
+
+"No es el fin. Es el principio."
+
+La pantalla se oscurece gradualmente.
+
+**Elementos clave:**
+- IA teniendo última palabra
+- Mensaje ambiguo: esperanzador y ominoso
+- Tecnología como presencia constante
+- Pregunta abierta sobre el futuro
+
+**Prompts optimizados:**
+- **veo3:** insert shot of laptop on desk in background, screen displaying AI text appearing autonomously without user present, message reading it's not the end it's the beginning in Spanish, screen gradually darkening, AI having final word, ambiguous message both hopeful and ominous, technology as constant presence, open-ended question about future
+- **wan2.1:** cutaway to unattended computer showing self-generated AI message, philosophical closing statement, screen dimming creating transition, technological presence acknowledged, ambiguous conclusion suggesting ongoing story
+
+**Audio:** Texto escribiéndose solo, "Claro de Luna" desvaneciendo, silencio emergiendo
+
+---
+
+## Panel 3.32 - Fade Out Final
+**Tiempo: 6:15-6:20 (5 seg)**
+
+**Descripción Visual:**
+Lento fade a negro desde la escena familiar. La música del piano se desvanece gradualmente. Oscuridad completa. Los créditos comienzan.
+
+**Elementos clave:**
+- Fade lento, no abrupto
+- Sensación de conclusión pero no clausura
+- Música desapareciendo orgánicamente
+- Respeto por el momento emotivo
+
+**Prompts optimizados:**
+- **veo3:** slow fade to black from family scene, piano music gradually diminishing, complete darkness, gentle conclusion respecting emotional moment, cinematic ending technique
+- **wan2.1:** gradual transition to black screen, audio fading naturally, respectful conclusion to emotional narrative, traditional cinematic fade out
+
+**Audio:** Últimas notas de "Claro de Luna", silencio, fade a negro en audio
+
+---
+
+**FIN DEL CORTOMETRAJE**
+
+**Duración total aproximada: 9-10 minutos**
+
+---
+
+## Notas de Producción
+
+**Temas Visuales Consistentes:**
+- Iluminación azul/fría para escenas de oficina y tecnología
+- Iluminación dorada/cálida para escenas familiares
+- Contraste entre espacios corporativos (fríos, grandes) y espacios personales (cálidos, íntimos)
+
+**Motivos Recurrentes:**
+- La caja de cartón como símbolo de pérdida transformándose en el piano como símbolo de victoria
+- Pantallas como ventanas a predicciones/posibilidades
+- Hands-on-keyboard como ritual de trabajo y control
+
+**Paleta de Color:**
+- Capítulo 1: Azules corporativos, verdes de pantalla, negros
+- Capítulo 2: Grises, azules fríos, luz natural dura
+- Capítulo 3: Dorados, naranjas cálidos, luz natural suave
+
+**Score Musical Sugerido:**
+- Electrónico minimalista para escenas de IA/tecnología
+- Orquestal emotivo para momentos familiares
+- Hybrid electrónico-orquestal para montajes de creación
+- Piano solo para conclusión
+
+**Casting Consideraciones:**
+- Maya: Latina, 47 años, capaz de mostrar vulnerabilidad y fortaleza simultáneamente
+- Sofía: 12 años, genuina habilidad pianística requerida
+- David: 40s, presencia tranquila pero fuerte
+- Leo: 20s, capacidad para mostrar fragilidad sin caer en caricatura
