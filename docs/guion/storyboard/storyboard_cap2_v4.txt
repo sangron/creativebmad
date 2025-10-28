@@ -1,0 +1,276 @@
+# Storyboard - Capítulo 2: La Despedida
+**Duración estimada: 2 minutos**
+**Estilo de Dirección: Alfonso Cuarón | Cinematografía: Greig Fraser**
+
+---
+
+## Título y Transición
+**Tiempo: 0:00-0:03 (3 seg)**
+
+### Panel 2.0.1
+**Tiempo: 0:00-0:03 (3 seg)**
+
+**Descripción Visual:**
+Fade in desde negro. Texto simple en tipografía Helvetica: "DOMINGO". Letras blancas sobre fondo negro. Fade out gradual mientras comienzan sonidos de hogar.
+
+**Prompt Veo3:**
+simple title card on pure black background, white sans-serif text Helvetica reading "DOMINGO", clean minimalist design, gradual fade in and fade out transition, professional film title aesthetic, centered composition, high contrast white on black, Cuarón minimalist title design, Fraser pure contrast approach
+
+**Audio:** Silencio transitando a sonidos suaves de hogar: platos, conversación lejana, risa de niña
+
+---
+
+## Secuencia 2.1 - Refugio Familiar (PLANO SECUENCIA)
+**Duración total: 0:03-0:40 (37 seg)**
+
+### Panel 2.1.1
+**Tiempo: 0:03-0:11 (8 seg)**
+
+**Descripción Visual:**
+PLANO SECUENCIA CONTINUO inicio: La cámara flota entrando por la ventana del apartamento de Maya. Luz dorada de domingo por la mañana baña el espacio. David (40s, casual, delantal) prepara desayuno en la cocina del fondo. La cámara avanza suavemente revelando a Sofía (12 años, pijama colorida) dibujando en cuaderno en la mesa del comedor. Atmósfera cálida contrastando totalmente con la oficina del capítulo anterior.
+
+**Prompt Veo3:**
+single unbroken shot opening floating through apartment window, warm golden Sunday morning light bathing interior space, casual man in his 40s wearing apron preparing breakfast in background kitchen, camera gliding forward smoothly revealing 12-year-old girl in colorful pajamas drawing in notebook at dining table, cozy domestic tranquility, complete contrast to corporate office, Greig Fraser naturalistic warm lighting, Cuarón fluid domestic choreography, desaturated but warmer palette than office scenes, shallow focus tracking with subject, film grain, atmospheric家庭 warmth, wooden furniture visible, plants, family photographs on walls
+
+**Ingredients:**
+1. **Personajes**: David en cocina preparando desayuno, postura relajada, delantal casual, camisa manga corta, movimientos tranquilos cocinando | Sofía sentada en mesa, pijama de colores vivos, inclinada sobre cuaderno dibujando concentrada, cabello suelto, expresión alegre concentrada
+2. **Escenario**: Apartamento familiar acogedor, sala-comedor integrada, ventanas grandes con luz natural dorada matutina, cocina abierta al fondo, decoración cálida con plantas, fotos familiares en paredes, muebles de madera | Cámara: Arri Alexa Mini LF | Lente: 35mm anamórfico | Apertura: T2.0 | Obturador: 180° | Composición: Plano secuencia flotante entrando por ventana, profundidad con cocina fondo y mesa primer plano, regla de tercios | Esquema color: Dorado cálido dominante, desaturado pero más cálido que oficina, tonos madera y textiles suaves | Balance blancos: 3200K interior mezclado con 5500K luz natural ventana
+3. **Utilería**: Mesa de comedor con cuaderno de dibujo abierto, lápices de colores dispersos, vaso de jugo de naranja, cocina con sartén humeante, platos, tazas de café, plantas de interior en ventanas, marcos de fotos familiares
+
+**Audio:** Sonidos de cocina, aceite en sartén, conversación alegre amortiguada, música suave de radio, risa de Sofía
+
+---
+
+### Panel 2.1.2
+**Tiempo: 0:11-0:19 (8 seg)**
+
+**Descripción Visual:**
+CONTINUACIÓN PLANO SECUENCIA: La cámara continúa su movimiento llegando a la mesa donde está Sofía. Pasa junto a ella (mostrando su dibujo brevemente: un piano con notas musicales). Maya entra al cuadro desde la izquierda, vistiendo ropa casual de fin de semana, primera vez que la vemos relajada. Se sienta junto a Sofía. La niña levanta la vista con ojos esperanzados.
+
+**Prompt Veo3:**
+continuation of unbroken shot, camera continuing fluid movement reaching table where girl sits, passing by her showing drawing briefly: piano with musical notes, professional woman entering frame from left wearing casual weekend clothes, first time seeing her relaxed, sitting down next to daughter, girl looking up with hopeful big eyes, reference previous floating entrance shot now focusing on family interaction, warm natural morning light from windows, Fraser golden hour domestic lighting, Cuarón observational family choreography, mother-daughter connection visible, desaturated warm palette, shallow focus on faces, girl's drawing visible in mid-ground, film grain, intimate family moment
+
+**Audio:** Silla moviéndose, ropa rozando, Sofía: "¡Mami!" (alegre), sonidos de cocina continuando
+
+---
+
+### Panel 2.1.3
+**Tiempo: 0:19-0:27 (8 seg)**
+
+**Descripción Visual:**
+CONTINUACIÓN PLANO SECUENCIA: Close-up de ambos rostros, Maya y Sofía. La niña pregunta con emoción contenida. Maya sonríe genuinamente por primera vez en todo el cortometraje - una sonrisa que llega a sus ojos. Responde con voz cálida. La cámara hace un lento push-in hacia sus rostros capturando la conexión madre-hija. Momento de promesa y amor.
+
+**Prompt Veo3:**
+continuation unbroken shot, close-up of both faces mother and daughter, girl asking with contained emotion, woman smiling genuinely for first time in entire short film - smile reaching her eyes, responding with warm voice implied through expression, slow push-in camera movement toward their faces capturing mother-daughter connection, moment of promise and love, reference previous medium shot of them sitting now pushing intimately close, golden window light from side creating warm skin tones, Fraser textured emotional authenticity, Cuarón intimate family observation, both faces visible in frame sharing moment, desaturated warm palette, shallow depth of field, film grain, genuine joy visible
+
+**Audio:** Sofía: "¿Hoy vamos a ver los pianos?" | Maya: "Hoy es nuestro día, mi amor."
+
+---
+
+### Panel 2.1.4
+**Tiempo: 0:27-0:35 (8 seg)**
+
+**Descripción Visual:**
+CONTINUACIÓN PLANO SECUENCIA: La cámara se retira suavemente revelando la mesa completa. David se acerca desde la cocina con platos de desayuno, colocándolos. Plano general de la familia: David de pie sirviendo, Maya y Sofía sentadas mirándose, luz dorada envolviendo la escena. Cuadro de familia perfecta. La cámara sostiene este encuadre.
+
+**Prompt Veo3:**
+continuation unbroken shot, camera gently pulling back revealing full dining table, man approaching from kitchen carrying breakfast plates placing them down, wide shot of family: father standing serving, mother and daughter seated looking at each other, golden light enveloping entire scene, perfect family tableau, camera holding this framing, reference previous close-up of mother daughter now expanding to include father completing family unit, warm natural lighting from multiple windows, Fraser golden domestic cinematography, Cuarón spatial family composition, three family members in balanced triangle composition, desaturated warm palette with golden accents, medium depth of field all three in focus, film grain, peaceful domestic ideal
+
+**Audio:** Platos siendo colocados, David: "El desayuno está servido", música de radio suave, ambiente familiar perfecto
+
+---
+
+### Panel 2.1.5
+**Tiempo: 0:35-0:40 (5 seg)**
+
+**Descripción Visual:**
+FINAL PLANO SECUENCIA: La cámara flota alejándose lentamente de la familia desayunando. Ellos comienzan a comer y conversar. La luz dorada sostiene la calidez. La cámara alcanza la ventana por donde entró y la escena comienza a fade out gradual hacia negro mientras mantiene el audio de risas familiares.
+
+**Prompt Veo3:**
+final segment of unbroken sequence, camera floating slowly away from family having breakfast, they begin eating and conversing, golden light sustaining warmth, camera reaching window it entered through, scene beginning gradual fade to black while maintaining audio of family laughter, closing the domestic sanctuary moment, reference previous family tableau now distancing with camera retreat, warm morning light backlit from windows, Fraser poetic naturalism, Cuarón observational distance and intimacy balance, full family visible becoming smaller in frame, desaturated warm palette fading to black, atmospheric depth, film grain, peaceful domestic conclusion before storm
+
+**Audio:** Conversación familiar superpuesta, risas, sonidos de cubiertos, fade out gradual mientras imagen oscurece
+
+---
+
+## Título Transición
+**Tiempo: 0:40-0:43 (3 seg)**
+
+### Panel 2.0.2
+**Tiempo: 0:40-0:43 (3 seg)**
+
+**Descripción Visual:**
+Corte abrupto a pantalla negra. Texto: "LUNES". Mismo estilo tipográfico pero transición más rápida y dura. Contraste ominoso inmediato.
+
+**Prompt Veo3:**
+abrupt hard cut to black screen, white Helvetica text reading "LUNES", same typographic style but faster harsher transition creating ominous tone shift, sharp contrast from previous warmth, minimalist title card, centered composition, high contrast, Cuarón jarring temporal shift, Fraser stark contrast approach
+
+**Audio:** Corte sonoro abrupto de calidez familiar a silencio inquietante, tono bajo ominoso comenzando
+
+---
+
+## Secuencia 2.2 - Llegada al Desastre
+**Duración total: 0:43-1:15 (32 seg)**
+
+### Panel 2.2.1
+**Tiempo: 0:43-0:51 (8 seg)**
+
+**Descripción Visual:**
+Exterior edificio Syntagma. Plano bajo mirando hacia arriba. El edificio se ve imponente, casi amenazante contra el cielo gris de lunes. Maya entra al cuadro desde abajo, caminando hacia las puertas giratorias. Viste su ropa corporativa nuevamente. Contraste total con el domingo familiar. La cámara la sigue desde atrás entrando al edificio.
+
+**Prompt Veo3:**
+low angle shot looking upward at imposing Syntagma corporate glass building, threatening against gray Monday sky, professional woman entering frame from bottom walking toward revolving doors, wearing corporate attire again, total contrast to family Sunday, camera following from behind entering building, her figure small against massive architecture, cold morning light, Fraser intimidating architectural scale, Cuarón spatial oppression through framing, desaturated cold blue-gray palette, woman's back to camera showing determination in walk, glass and steel reflections, film grain, sense of inevitable march toward fate
+
+**Ingredients:**
+1. **Personajes**: Maya vista desde atrás caminando hacia entrada, postura erguida profesional pero tensa en hombros, blusa corporativa oscura, pantalones formales, bolso al hombro, cabello recogido profesionalmente, pasos decididos
+2. **Escenario**: Exterior edificio corporativo moderno, torre de cristal y acero, puertas giratorias en entrada, cielo gris nublado matutino, perspectiva baja mirando hacia arriba magnificando altura del edificio | Cámara: Arri Alexa 65 | Lente: 21mm wide anamórfico | Apertura: T4.0 | Obturador: 180° | Composición: Low angle con edificio dominando cuadro, persona pequeña en tercio inferior, líneas verticales del edificio creando tensión | Esquema color: Azul-gris frío desaturado, cristal reflejando cielo gris, sin calidez | Balance blancos: 6500K frío exterior nublado
+3. **Utilería**: Puertas giratorias de cristal, señalización corporativa "SYNTAGMA" visible, bolso profesional de mujer, insignia de seguridad en bolso
+
+**Audio:** Tráfico urbano matutino, pasos sobre concreto, puertas giratorias girando, transición a lobby con eco
+
+---
+
+### Panel 2.2.2
+**Tiempo: 0:51-0:59 (8 seg)**
+
+**Descripción Visual:**
+Interior oficina piso 32. Plano general panorámico. Atmósfera completamente alterada: empleados mirando pantallas con frustración visible, algunos de pie en grupos pequeños hablando nerviosamente, lenguaje corporal colectivo de ansiedad. Maya entra al cuadro desde la derecha, deteniéndose al notar inmediatamente que algo está profundamente mal. Cámara sosteniendo plano para mostrar el caos contenido.
+
+**Prompt Veo3:**
+interior office floor 32 wide panoramic shot, completely altered atmosphere: employees looking at screens with visible frustration, some standing in small nervous groups talking, collective body language showing anxiety, professional woman entering frame from right stopping immediately sensing something deeply wrong, camera holding shot to show contained chaos, multiple workers visible throughout depth of frame showing distress, reference previous exterior entrance now interior revealing crisis, harsh fluorescent lighting mixed with cold window light, Fraser observational realism of workplace crisis, Cuarón wide spatial framing showing collective experience, desaturated cold corporate palette, deep focus showing multiple layers of distressed workers, film grain, palpable tension in space
+
+**Audio:** Murmullos superpuestos ansiosos, teclas frustradas, teléfonos sonando sin respuesta, voces tensas: "¿A ti también?" "No puedo entrar..."
+
+---
+
+### Panel 2.2.3
+**Tiempo: 0:59-1:07 (8 seg)**
+
+**Descripción Visual:**
+Plano medio de Maya caminando hacia su estación de trabajo, cámara tracking lateral. Ve empleados afectados mientras pasa: Leo tecleando furiosamente pálido, otra colega al teléfono con expresión de incredulidad. Maya llega a su escritorio, deja su bolso, se sienta. Movimiento fluido siguiéndola hasta que se establece frente a su computadora.
+
+**Prompt Veo3:**
+medium tracking shot following professional woman walking to her workstation, camera moving laterally with her, seeing affected employees as she passes: young male engineer typing frantically looking pale, another female colleague on phone with expression of disbelief, woman reaching her desk dropping bag sitting down, fluid movement following her until establishing in front of her computer, single continuous motion, reference previous wide chaos shot now following individual through collective crisis, mixed office lighting creating uneven illumination, Fraser handheld realism, Cuarón spatial navigation through crisis environment, desaturated cold tones, selective focus on subject with background showing distressed workers, film grain, building dread through observation
+
+**Audio:** Pasos de Maya sobre piso corporativo, tecleo frenético de Leo audible al pasar, voz de colega al teléfono: "¿Cómo que bloqueados?", silla de Maya al sentarse
+
+---
+
+### Panel 2.2.4
+**Tiempo: 1:07-1:15 (8 seg)**
+
+**Descripción Visual:**
+Close-up de Maya tecleando su contraseña. Insert de pantalla mostrando: "CREDENCIALES NO VÁLIDAS. Contacte a su administrador." en texto rojo. Back to Maya frunciendo ceño, intenta de nuevo tecleando. Insert pantalla: mismo mensaje rojo. Close-up de su rostro: confusión inicial transformándose en aprehensión.
+
+**Prompt Veo3:**
+close-up of woman typing password on keyboard, insert of computer screen displaying red text message "CREDENCIALES NO VÁLIDAS Contacte a su administrador", back to woman frowning trying again typing, insert screen showing same red error message, close-up of her face: initial confusion transforming to apprehension, shot-reverse-shot between action and screen result, reference previous sitting down at desk now showing login failure, screen red error light reflecting on face, Fraser practical screen lighting creating alarm, Cuarón precise editing rhythm showing repeated failure, desaturated except red error message, shallow focus alternating between hands keyboard face and screen, film grain, mounting concern visible in micro-expressions
+
+**Audio:** Tecleo, error beep, pausa, tecleo nuevamente, error beep más fuerte, suspiro frustrado de Maya
+
+---
+
+## Secuencia 2.3 - Revelación Brutal
+**Duración total: 1:15-1:50 (35 seg)**
+
+### Panel 2.3.1
+**Tiempo: 1:15-1:23 (8 seg)**
+
+**Descripción Visual:**
+Plano medio de Maya sacando su teléfono móvil con urgencia. Manos temblando ligeramente. Desbloquea y abre la app de Gemma. La pantalla muestra: Wi-Fi con X roja, datos móviles con una sola barra. Ella teclea en el móvil: "Hola gemma, ¿sabes qué está pasando?" Expresión de esperanza desesperada.
+
+**Prompt Veo3:**
+medium shot of woman urgently pulling out smartphone, hands trembling slightly, unlocking and opening AI assistant app Gemma, screen showing wifi with red X, mobile data with single bar, she types on phone: "Hola gemma ¿sabes qué está pasando?", expression of desperate hope, phone screen visible showing poor connectivity, reference previous computer login failure now turning to phone as last resort, blue phone screen light illuminating anxious face, Fraser practical phone screen lighting, Cuarón capturing desperate action, desaturated with bright phone screen contrast, shallow focus on phone and hands, visible tremor in fingers, film grain, mounting panic
+
+**Ingredients:**
+1. **Personajes**: Maya sosteniendo smartphone, manos ligeramente temblorosas visibles, postura tensa inclinada sobre teléfono, expresión de esperanza desesperada, blusa corporativa oscura, cabello profesional comenzando a deshacerse levemente de tensión
+2. **Escenario**: Escritorio de oficina corporativa, monitor apagado o con error visible de fondo desenfocado, ambiente de oficina en crisis sugerido por iluminación tensa | Cámara: Arri Alexa Mini | Lente: 50mm | Apertura: T2.0 | Obturador: 180° | Composición: Plano medio centrado en manos y teléfono, rostro visible arriba, regla de tercios | Esquema color: Desaturado frío con pantalla de teléfono azul brillante creando contraste | Balance blancos: 5000K oficina con 7000K pantalla teléfono
+3. **Utilería**: Smartphone moderno con app Gemma visible (interface de chat AI), iconos de conectividad (wifi, datos móviles) mostrando señal débil, texto siendo tecleado visible en pantalla, bolso en escritorio de fondo
+
+**Audio:** Sonido de desbloqueo de teléfono, tecleo en pantalla táctil, murmullo ansioso de oficina de fondo
+
+---
+
+### Panel 2.3.2
+**Tiempo: 1:23-1:31 (8 seg)**
+
+**Descripción Visual:**
+Insert extreme close-up de pantalla del móvil. Cursor parpadeando. Los puntos suspensivos de "escribiendo..." aparecen y desaparecen intermitentemente. Señal fluctúa entre 1 y 0 barras. Maya espera. Close-up intercalado de su rostro: sudor frío formándose en su frente. Tiempo extendiéndose dolorosamente.
+
+**Prompt Veo3:**
+insert extreme close-up of smartphone screen, cursor blinking, typing indicators "escribiendo..." appearing and disappearing intermittently, signal fluctuating between 1 and 0 bars visible on status bar, prolonged waiting, intercutcut close-up of woman's face: cold sweat forming on forehead, time extending painfully, alternating between screen and face, reference previous typing on phone now showing agonizing wait for response, blue screen glow and reflected screen light on anxious face, Fraser macro screen detail, Cuarón extended temporal tension, desaturated except bright phone screen, sharp focus on screen pixels and sweat droplets, film grain, suspense building through extended duration
+
+**Audio:** Silencio tenso, respiración contenida de Maya audible, pitido electrónico débil de señal inestable, oficina caótica amortiguada de fondo
+
+---
+
+### Panel 2.3.3
+**Tiempo: 1:31-1:39 (8 seg)**
+
+**Descripción Visual:**
+El móvil vibra violentamente. Notificación push aparece en pantalla, no de Gemma sino del sistema. Texto fragmentado apareciendo palabra por palabra en pantalla: "Recorte. Personal. Masivo. SynergyAI. Eficiencia. Tu. Lista. Despedida." Cada palabra aparece como un golpe visual. La pantalla se llena con este mensaje.
+
+**Prompt Veo3:**
+smartphone vibrating violently, push notification appearing on screen not from Gemma but from system, fragmented text appearing word by word on display: "Recorte Personal Masivo SynergyAI Eficiencia Tu Lista Despedida", each word appearing as visual blow, screen filling with this brutal message, staccato rhythm of word appearance, reference previous waiting for AI response now receiving system notification instead, bright notification banner on dark phone screen, Fraser high contrast practical notification design, Cuarón brutal information delivery timing, each keyword emphasized through isolated appearance, desaturated except notification banner, macro focus on screen text, film grain with digital notification aesthetic, horror of bureaucratic brutality
+
+**Audio:** Vibración del móvil amplificada dramáticamente, cada palabra acompañada de susurro sintético, latido de corazón comenzando a acelerar
+
+---
+
+### Panel 2.3.4
+**Tiempo: 1:39-1:47 (8 seg)**
+
+**Descripción Visual:**
+Extreme close-up del rostro de Maya. El color drena literalmente de su cara (efecto sutil de desaturación progresiva). Sus ojos se dilatan. Mundo deteniéndose. Boca entreabierta ligeramente. Micro-expresiones de shock absoluto: realización → devastación → vacío. Todo en tiempo ralentizado ligeramente.
+
+**Prompt Veo3:**
+extreme close-up of woman's face, color literally draining from her face subtle progressive desaturation effect, eyes dilating, world stopping, mouth slightly opening, micro-expressions of absolute shock: realization to devastation to emptiness, everything in slightly slowed time, reference previous phone notification now showing human impact, phone screen light below casting upward illumination creating dramatic shadows, Fraser textured psychological devastation, Cuarón intimate observation of emotional destruction, color desaturating from face showing life draining, shallow focus on eyes and facial muscles, slow motion 60fps to 24fps, film grain, horror cinematography of human moment
+
+**Audio:** Mundo exterior silenciándose, solo latido de corazón amplificado dominando, respiración de Maya cortándose
+
+---
+
+### Panel 2.3.5
+**Tiempo: 1:47-1:50 (3 seg)**
+
+**Descripción Visual:**
+Plano medio-amplio. Maya se agarra al borde del escritorio con nudillos blancos. Sus piernas ceden ligeramente. El teléfono cae de su mano en cámara lenta sobre el escritorio. El mundo a su alrededor desenfocado completamente. Colapso físico contenido por pura fuerza de voluntad.
+
+**Prompt Veo3:**
+medium-wide shot of woman gripping desk edge with white knuckles, legs buckling slightly, phone falling from hand in slow motion onto desk surface, world around her completely blurred, physical collapse contained by sheer willpower, full body showing loss of stability, reference previous extreme close-up of shock now showing physical impact, harsh fluorescent office lighting creating high contrast, Fraser observational realism of breakdown, Cuarón spatial framing of isolation, phone drop in 120fps slow motion, background chaos completely out of focus, desaturated cold tones, film grain, body language showing complete devastation
+
+**Audio:** Teléfono golpeando escritorio en cámara lenta (sonido grave y amplificado), respiración ahogada, sonidos de oficina distantes como bajo agua
+
+---
+
+## Secuencia 2.4 - Empatía en la Crisis
+**Duración total: 1:50-2:00 (10 seg)**
+
+### Panel 2.4.1
+**Tiempo: 1:50-1:58 (8 seg)**
+
+**Descripción Visual:**
+Maya se mueve como autómata hacia el cubículo de Leo. Plano secuencia siguiéndola desde atrás. Pasa empleados llorando, otros en shock silencioso. Llega a Leo: él teclea frenéticamente con lágrimas en su rostro, negación desesperada. Maya entra en cuadro y pone su mano suavemente en su hombro. Él se detiene. Momento de conexión humana en el apocalipsis corporativo.
+
+**Prompt Veo3:**
+woman moving zombie-like toward colleague's cubicle, tracking shot following from behind, passing crying employees and others in silent shock, arriving at young man typing frantically with tears streaming down face in desperate denial, woman entering frame placing gentle hand on his shoulder, he stops, moment of human connection in corporate apocalypse, single fluid camera movement, reference previous desk collapse now showing compassionate action despite own devastation, mixed harsh fluorescent and window light creating uneven shadows, Fraser documentary realism of collective trauma, Cuarón spatial navigation through crisis showing individual empathy, desaturated cold palette, selective focus following subject through chaos, crying workers visible in background, film grain, humanity amid catastrophe
+
+**Audio:** Pasos de Maya lentos, llanto de empleados audible, tecleo desesperado de Leo, sollozos contenidos, su tecleo deteniéndose cuando ella toca su hombro
+
+---
+
+### Panel 2.4.2
+**Tiempo: 1:58-2:00 (2 seg)**
+
+**Descripción Visual:**
+Close-up del rostro de Leo levantando vista hacia Maya. Ojos enrojecidos, lágrimas frescas. Expresión de niño perdido buscando consuelo. Fade a negro comenzando mientras sostiene este encuadre.
+
+**Prompt Veo3:**
+close-up of young man's face looking up toward woman, red-rimmed eyes, fresh tears, expression of lost child seeking comfort, fade to black beginning while holding this framing, vulnerable masculine emotion, reference previous shoulder touch now showing his devastated face, soft lighting from above creating shadows under eyes emphasizing exhaustion, Fraser intimate emotional texture, Cuarón holding on human vulnerability, desaturated with emphasis on red eyes, shallow focus on face, film grain, scene fading to black while maintaining emotional weight
+
+**Audio:** Respiración entrecortada de Leo, Maya (off-screen): "No estás solo...", fade out de sonido con imagen
+
+---
+
+**DURACIÓN TOTAL CAPÍTULO 2: 2:00 minutos**
+
+**Transición al Capítulo 3:** Negro total por 2 segundos, luego fade in a título o primera escena del Capítulo 3 con música transicionando de melancolía a determinación emergente.

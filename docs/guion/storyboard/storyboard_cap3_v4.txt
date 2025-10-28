@@ -1,0 +1,511 @@
+# Storyboard - Capítulo 3: Construcción
+**Duración estimada: 4.5 minutos**
+**Estilo de Dirección: Alfonso Cuarón | Cinematografía: Greig Fraser**
+
+---
+
+## Secuencia 3.1 - Decisión Nocturna
+**Duración total: 0:00-0:25 (25 seg)**
+
+### Panel 3.1.1
+**Tiempo: 0:00-0:08 (8 seg)**
+
+**Descripción Visual:**
+Interior apartamento, noche. Plano medio de Maya frente a su laptop en la mesa del comedor. David de pie detrás, brazos cruzados, postura de preocupación. En pantalla visible: "Plan de Negocio - Crisálida Digital". La caja de cartón de Syntagma aún en la mesa como testigo del pasado. Iluminación solo del laptop (azul) mezclada con lámpara cálida. Tensión palpable.
+
+**Prompt Veo3:**
+medium shot of professional woman sitting at dining table with laptop at night, blue screen light illuminating concentrated face, worried husband standing behind her arms crossed, cardboard box from former job visible on table, document titled "Plan de Negocio - Crisálida Digital" on screen, tense domestic atmosphere, dramatic low-key lighting, only laptop and warm table lamp as light sources, Greig Fraser naturalistic night interior lighting with high contrast, Cuarón intimate domestic tension observation, desaturated palette with blue screen and warm lamp creating color temperature contrast, shallow focus on woman's face, film grain, atmospheric heavy silence
+
+**Ingredients:**
+1. **Personajes**: Maya sentada frente a laptop, postura inclinada concentrada tecleando, expresión determinada pero tensa, ropa casual de casa, cabello suelto | David de pie detrás, brazos cruzados, postura protectora preocupada, camisa casual, expresión escéptica pero amorosa
+2. **Escenario**: Comedor de apartamento de noche, mesa de madera con laptop abierta, lámpara de mesa encendida proyectando luz cálida, ventanas oscuras de fondo, ambiente íntimo nocturno | Cámara: Arri Alexa Mini | Lente: 50mm anamórfico | Apertura: T1.4 | Obturador: 180° | Composición: Plano medio centrado en Maya, David en segundo plano ligeramente desenfocado, regla de tercios | Esquema color: Azul frío de laptop vs ámbar cálido de lámpara, desaturado, sombras profundas | Balance blancos: 6500K laptop mezclado con 2800K lámpara tungsteno
+3. **Utilería**: Laptop moderno con documento de negocio visible en pantalla, caja de cartón con logo Syntagma, lámpara de mesa con pantalla cálida, tazas de café vacías, notebook y bolígrafo sobre mesa
+
+**Audio:** Tecleo suave, respiración de David, silencio pesado, reloj de pared distante
+
+---
+
+### Panel 3.1.2 (r3.1.3)
+**Tiempo: 0:08-0:16 (8 seg)**
+
+**Descripción Visual:**
+Shot-reverse-shot entre Maya y David. Él pregunta con voz tensa. Ella responde sin levantar vista del laptop, voz firme. Close-up intercalado de sus rostros: David escéptico cediendo gradualmente, Maya inquebrantable. Diálogo tenso pero amoroso. La luz de laptop ilumina a Maya desde abajo creando sombras dramáticas.
+
+**Prompt Veo3:**
+shot-reverse-shot dialogue sequence between spouses, close-ups showing skeptical husband gradually yielding and unwavering determined wife, tense but loving conversation, dramatic laptop lighting from below creating shadows on woman's face upward illumination, reference previous medium two-shot now in intimate close-ups, Fraser high contrast practical lighting, Cuarón observational couple dynamics, desaturated with blue key light on her warm backlight on him, shallow focus on speaking face, film grain, body language showing protective concern versus newfound determination
+
+**Audio:** David: "¿Y si no funciona? ¿Y los ahorros?" | Maya: "Entonces aprenderé. Pero no voy a quedarme esperando."
+
+---
+
+### Panel 3.1.3 (r3.1.2)
+**Tiempo: 0:16-0:25 (9 seg)**
+
+**Descripción Visual:**
+Insert extreme close-up de pantalla del laptop. El cursor se mueve autónomamente. Una nueva línea aparece en el documento sin que Maya escriba: **"Capítulo 3: Construcción"** en negritas. Rack focus de texto a reflejo de Maya en pantalla mostrando pequeña sonrisa irónica de aceptación. Ella ha aceptado a Gemma como colaboradora.
+
+**Prompt Veo3:**
+extreme close-up of laptop screen, cursor moving autonomously without human input, new text line appearing character by character reading "Capítulo 3: Construcción" in bold, slow rack focus from text to woman's reflection on screen surface showing small ironic accepting smile, AI autonomy visualized, reference previous dialogue now showing AI intervention, blue-white screen glow, Fraser practical screen lighting macro detail, Cuarón focused observation of human-AI collaboration acceptance, text appearing with subtle typing sound, woman's reflected face layered over document, desaturated UI with bold text emphasized, shallow depth transitioning focus points, film grain with digital screen texture
+
+**Audio:** Sonido de texto escribiéndose solo (teclas fantasma), suspiro de Maya (resignación aceptante), David off-screen: "¿Qué fue eso?"
+
+---
+
+## Secuencia 3.2 - Fracaso Tradicional
+**Duración total: 0:25-1:10 (45 seg)**
+
+### Panel 3.2.1
+**Tiempo: 0:25-0:28 (3 seg)**
+
+**Descripción Visual:**
+Title card simple: "SEMANA 1-2: El Modelo Tradicional" sobre fondo oscuro.
+
+**Prompt Veo3:**
+simple title card on dark background, white text reading "SEMANA 1-2: El Modelo Tradicional", clean Helvetica typography, brief transition marker, Cuarón minimalist chapter design, high contrast white on near-black
+
+**Audio:** Transición musical a ritmo de trabajo intenso
+
+---
+
+### Panel 3.2.2
+**Tiempo: 0:28-0:36 (8 seg)**
+
+**Descripción Visual:**
+Montaje rápido del estudio de Maya en casa: ventanas múltiples en laptop, manos tecleando furiosamente, post-its llenando pared progresivamente, tazas de café acumulándose, reloj digital mostrando paso de días. Intensidad de trabajo tradicional. Maya agotándose visiblemente.
+
+**Prompt Veo3:**
+fast-paced montage of home office intensive work: multiple windows open on laptop screen, hands typing furiously on keyboard, post-it notes progressively filling wall background, coffee cups accumulating on desk surface, digital clock showing days passing, traditional consulting work intensity, woman visibly exhausting, quick cuts showing workflow, reference previous night decision now showing execution, natural daylight changing to artificial night lighting across cuts, Fraser documentary realism of labor, Cuarón observational work process, desaturated showing fatigue, overhead shots mixed with close-ups of hands and screen, film grain, chaotic workspace accumulation, energetic editing pace
+
+**Audio:** Tecleo acelerado, música creciendo en intensidad, tic-tac de reloj, suspiros de frustración
+
+---
+
+### Panel 3.2.3
+**Tiempo: 0:36-0:44 (8 seg)**
+
+**Descripción Visual:**
+Sala de juntas corporativa elegante, ventanas con vista urbana. CEO (50s, traje impecable) cierra documento físico grueso (40 páginas) sobre mesa de conferencias. Maya al otro lado esperanzada. Plano medio de ambos. CEO con sonrisa condescendiente. Rostro de Maya: esperanza muriendo lentamente.
+
+**Prompt Veo3:**
+medium shot in elegant corporate boardroom with urban view windows, male CEO in his 50s in impeccable suit closing thick physical document 40 pages on conference table, professional woman across table showing hopeful expression dying slowly, CEO's condescending smile, power dynamic visible in spatial positioning and body language, glass and steel corporate environment, reference previous intense work montage now showing rejection, natural window light mixed with recessed corporate lighting, Fraser hierarchical framing, Cuarón spatial class dynamics, desaturated corporate cold palette, both subjects in focus showing status difference, polished conference table reflection, film grain, hope crumbling visibly
+
+**Ingredients:**
+1. **Personajes**: CEO ejecutivo en traje impecable gris oscuro, postura de autoridad reclinado en silla, sonrisa condescendiente profesional, cerrando documento grueso con gesto definitivo | Maya sentada erguida al otro lado, ropa profesional pero menos costosa, expresión de esperanza transformándose a decepción, manos en regazo tensas
+2. **Escenario**: Sala de juntas corporativa moderna, mesa larga de conferencias con superficie reflectante, sillas ejecutivas de cuero, ventanas piso-techo con vista a ciudad, iluminación empotrada en techo | Cámara: Arri Alexa Mini LF | Lente: 35mm | Apertura: T2.8 | Obturador: 180° | Composición: Medium two-shot, mesa creando línea horizontal dividiendo cuadro, CEO en tercio derecho Maya en tercio izquierdo | Esquema color: Azul-gris corporativo desaturado, luz natural fría de ventanas | Balance blancos: 5500K mezclado con fluorescentes corporativos 4500K
+3. **Utilería**: Documento impreso grueso de 40 páginas con portada profesional, mesa de conferencias brillante reflejando documentos, vasos de agua, laptop cerrado del CEO, block de notas de Maya
+
+**Audio:** CEO: "Impresionante trabajo, Maya... pero una consultora grande nos ofreció un equipo completo por el mismo presupuesto."
+
+---
+
+### Panel 3.2.4
+**Tiempo: 0:44-0:52 (8 seg)**
+
+**Descripción Visual:**
+Maya en su estudio casa, noche. Cabeza entre manos, postura de derrota total. Laptop abierto con email de rechazo visible. La caja de Syntagma en background, recordatorio de fracaso anterior. Iluminación solo de pantalla (azul deprimente). Soledad absoluta.
+
+**Prompt Veo3:**
+medium shot of defeated woman at home office desk at night, head in hands complete despair posture, laptop open showing rejection email visible on screen, cardboard box from Syntagma in background reminder of previous failure, blue screen light only illumination creating depressing atmosphere, absolute solitude, reference previous boardroom rejection now showing private aftermath, Fraser low-key naturalistic depression lighting, Cuarón intimate observation of isolation, desaturated blue-dominant palette, shallow focus on defeated figure, empty room suggesting abandonment, film grain, physical manifestation of dual failure
+
+**Audio:** Silencio pesado, respiración irregular, ventilador de laptop zumbando
+
+---
+
+### Panel 3.2.5
+**Tiempo: 0:52-1:00 (8 seg)**
+
+**Descripción Visual:**
+Close-up de manos de Maya tecleando con rabia controlada: "¿Cómo compito contra un equipo de cinco?" Enter con fuerza. Pausa. Respuesta de Gemma apareciendo línea por línea. Rack focus de pantalla a rostro de Maya leyendo, su expresión transformándose: rabia → confusión → iluminación progresiva.
+
+**Prompt Veo3:**
+close-up of woman's hands typing with controlled anger on keyboard: "¿Cómo compito contra un equipo de cinco?", finger hitting Enter key forcefully, pause, AI response appearing line by line on screen, rack focus from screen text to woman's face reading response, expression transforming progressively from anger to confusion to dawning realization, moment of epiphany building, reference previous defeat now showing turning point question, blue screen light illuminating face from below, Fraser practical screen lighting creating dramatic shadows, Cuarón precise timing of emotional transformation, desaturated with screen glow as key light, shallow depth transitioning focus, text appearing with rhythm, film grain, intellectual breakthrough visible in micro-expressions
+
+**Audio:** Tecleo duro, Enter key hit enfático, pausa silenciosa, texto apareciendo con sonido suave, respiración de Maya cambiando
+
+---
+
+### Panel 3.2.6
+**Tiempo: 1:00-1:10 (10 seg)**
+
+**Descripción Visual:**
+Insert de pantalla. Texto de Gemma destacado visualmente, palabras clave brillando sutilmente: "No compitas. **Escala**. El modelo de vender horas es obsoleto... Piensa en **teletransportación**. **Automatiza** la generación de valor." Close-up intercalado del rostro de Maya, ojos moviéndose leyendo, comprensión iluminando su expresión como bombilla encendiéndose.
+
+**Prompt Veo3:**
+insert of computer screen displaying AI response text, keywords subtly glowing emphasized: "No compitas ESCALA modelo obsoleto TELETRANSPORTACIÓN AUTOMATIZA generación de valor", visual emphasis on paradigm shift concepts, intercut close-up of woman's face eyes moving reading, comprehension illuminating expression like lightbulb moment, transformative idea visualization, reference previous question now showing revolutionary answer, blue-white screen with highlighted keywords in warmer yellow glow, Fraser screen capture with emphasis lighting, Cuarón educational revelation moment, text animated with subtle highlighting, woman's face reflecting screen light showing mental shift, desaturated except emphasized keywords, film grain with digital interface texture, intellectual awakening
+
+**Audio:** Voz sintética suave leyendo texto key phrases, música cambiando a esperanzadora, "aha" breath de Maya
+
+---
+
+## Secuencia 3.3 - La Fábrica de MVPs (MONTAJE ACELERADO)
+**Duración total: 1:10-2:05 (55 seg)**
+
+### Panel 3.3.1
+**Tiempo: 1:10-1:13 (3 seg)**
+
+**Descripción Visual:**
+Title card: "MES 1: La Fábrica de MVPs"
+
+**Prompt Veo3:**
+clean title card dark background, white text "MES 1: La Fábrica de MVPs", Helvetica typography, chapter transition, Cuarón minimalist design
+
+**Audio:** Transición musical a ritmo enérgico innovador, sonidos electrónicos
+
+---
+
+### Panel 3.3.2
+**Tiempo: 1:13-1:21 (8 seg)**
+
+**Descripción Visual:**
+MONTAJE DINÁMICO inicio: Maya en pizarra blanca dibujando problema/solución con marcadores. Pantalla dividida: Maya definiendo en un lado, código generándose en cascada en el otro. Gráficos 3D de arquitectura software construyéndose solos. Tres logos apareciendo: SENTIRE, OPTILOG, VERBA. Sinergia humano-IA visualizada.
+
+**Prompt Veo3:**
+high-energy dynamic montage sequence: woman drawing problem-solution diagrams on whiteboard with colored markers, split screen composition showing woman defining on left side and cascading code auto-generating on right side, 3D graphics of software architecture building itself, three product logos appearing SENTIRE OPTILOG VERBA, human-AI synergy visualized, reference previous epiphany now showing execution, natural light on whiteboard side artificial glow on code side, Fraser energetic work documentation, Cuarón innovative collaboration visualization, split composition showing parallel creation, desaturated with code green accents and logo colors, rapid dynamic editing, film grain with digital elements, futuristic tech aesthetic, woman as conductor of automation
+
+**Ingredients:**
+1. **Personajes**: Maya en acción dibujando en pizarra, postura dinámica con marcador en mano extendida, mirando diagrama, ropa casual de trabajo en casa, cabello recogido prácticamente, expresión concentrada energizada
+2. **Escenario**: Split screen: Lado izquierdo - pizarra blanca con diagramas de flujo y arquitectura | Lado derecho - pantallas de computadora con código scrolling, terminal verde, interfaces de desarrollo | Cámara: Arri Alexa Mini | Lente: 35mm | Apertura: T2.0 | Obturador: 90° para efecto frenético | Composición: Split vertical 50/50, actividad sincronizada en ambos lados | Esquema color: Desaturado con acentos en marcadores de colores y código verde, logos en colores corporativos vibrantes | Balance blancos: 5000K lado pizarra, 6500K lado pantallas
+3. **Utilería**: Pizarra blanca con diagramas de bloques y flechas, marcadores de colores (rojo, azul, verde, negro), múltiples pantallas con código, logos de productos SENTIRE OPTILOG VERBA diseñados profesionalmente
+
+**Audio:** Música electrónica energética, marcador sobre pizarra, sonidos de código compilando, whoosh de transiciones, voces sintéticas
+
+---
+
+### Panel 3.3.3
+**Tiempo: 1:21-1:29 (8 seg)**
+
+**Descripción Visual:**
+CONTINUACIÓN MONTAJE: Landing pages diseñándose automáticamente en pantalla, emails de marketing escribiéndose solos, videos demo con avatares sintéticos generándose, múltiples pantallas mostrando contenido creándose simultáneamente. Maya como directora de orquesta digital, apuntando y dirigiendo sin ejecutar manualmente.
+
+**Prompt Veo3:**
+montage continuation: landing pages auto-designing on multiple screens, marketing emails writing themselves visible text appearing, demo videos generating with synthetic avatars, multiple monitors showing simultaneous content creation, woman as digital orchestra conductor pointing and directing without manual execution, automation pipeline complete, reference previous split-screen creation now showing full automation, screens glowing illuminating workspace, Fraser practical multi-screen lighting, Cuarón spatial orchestration of technology, woman centered directing outward to surrounding screens, desaturated with bright screen content in color, rapid cuts between automated processes, film grain, futuristic content generation visualization, AI working under human direction
+
+**Audio:** Notificaciones de generación completada, avatares sintéticos hablando superpuestos, clicks de deployment, música crescendo
+
+---
+
+### Panel 3.3.4
+**Tiempo: 1:29-1:37 (8 seg)**
+
+**Descripción Visual:**
+Time-lapse comprimido: ventana mostrando ciclos día-noche-día-noche rápidos, Maya apareciendo y desapareciendo trabajando, tres productos lanzándose simultáneamente online (visualizado en pantallas), progress bars completándose, "DEPLOY SUCCESS" apareciendo en las tres pantallas.
+
+**Prompt Veo3:**
+compressed time-lapse: window showing rapid day-night-day-night cycles, woman appearing and disappearing in frame working, three products launching simultaneously online visualized on screens, progress bars completing, "DEPLOY SUCCESS" appearing on three monitors, time passage and multi-product launch, reference previous automation now showing deployment, lighting cycling natural daylight to artificial night rapidly, Fraser time compression through practical lighting changes, Cuarón spatial consistency through temporal change, motion blur on figure appearing/disappearing, screens sharp showing deployment progress, desaturated with green success indicators, film grain, accelerated work visualization, simultaneous achievement
+
+**Audio:** Time-lapse audio comprimido, deployment sounds, success chimes triplicados, música ritmo acelerado
+
+---
+
+### Panel 3.3.5
+**Tiempo: 1:37-1:45 (8 seg)**
+
+**Descripción Visual:**
+Close-up de dashboard analytics. Números incrementando gradualmente: 1 suscriptor, 3, 7, 15, 23... Maya observando monitor, primera sonrisa genuina desde el despido. Números modestos pero tracción real. Validación.
+
+**Prompt Veo3:**
+close-up of analytics dashboard on screen, subscription numbers incrementing gradually from 1 to 3 to 7 to 15 to 23, woman watching monitor with first genuine smile since firing, modest but real growth metrics visible, green positive trend indicators, moment of validation, reference previous deployment success now showing user adoption, blue dashboard interface light illuminating satisfied face, Fraser practical screen glow creating hope lighting, Cuarón observational moment of small victory, modern SaaS analytics interface design, numbers animating upward, woman's smile reflected on screen, desaturated except green growth metrics, film grain, quiet triumph
+
+**Audio:** Sonidos suaves de notificación con cada nueva suscripción, música esperanzadora, exhalación de alivio de Maya
+
+---
+
+### Panel 3.3.6
+**Tiempo: 1:45-1:53 (8 seg)**
+
+**Descripción Visual:**
+Cafetería, luz natural. Maya y Clara (40s, ex-colega demacrada) sentadas frente a frente. Contraste brutal: Clara ojeras profundas, ropa descuidada, derrota prolongada; Maya cansada pero con energía renovada, propósito visible. Maya muestra Sentire en su móvil. Clara mira pero ojos vacíos.
+
+**Prompt Veo3:**
+medium two-shot in cafe interior natural window light, two women in their 40s sitting across cafe table, brutal visual contrast: one exhausted with deep dark circles unkempt appearance prolonged defeat versus other tired but renewed energy visible purpose, woman showing product on phone screen to defeated colleague, intimate conversation setting, reference previous validation now showing attempt to help former colleague, Fraser naturalistic cafe lighting through windows creating soft shadows, Cuarón observational social dynamics, desaturated emphasizing contrast in vitality, both in focus showing divergent paths, phone screen bright spot in frame, film grain, empathy meeting resignation
+
+**Ingredients:**
+1. **Personajes**: Clara (ex-colega) postura derrotada encorvada, ropa profesional pero arrugada y descuidada, ojeras profundas, cabello menos cuidado, ojos vacíos sin chispa, expresión de agotamiento existencial | Maya postura erguida pero relajada, ropa casual profesional limpia, cansancio visible pero energía en ojos, sosteniendo teléfono mostrando app, expresión de empatía preocupada
+2. **Escenario**: Cafetería moderna con ventanas grandes, luz natural difusa entrando, mesa de madera entre ellas, ambiente de café urbano tranquilo | Cámara: Arri Alexa Mini | Lente: 50mm | Apertura: T2.0 | Obturador: 180° | Composición: Medium two-shot, mujeres en tercios izquierdo y derecho, mesa en medio, ventana de fondo desenfocada | Esquema color: Desaturado cálido, luz natural suave, contraste en vitalidad más que color | Balance blancos: 5000K luz natural de ventana
+3. **Utilería**: Tazas de café (una llena, una vacía sugeriendo diferencia), smartphone mostrando app Sentire, servilletas, mesa de café de madera, ventana con exterior urbano desenfocado
+
+**Audio:** Murmullo de cafetería, voz de Clara apagada: "Ciento cincuenta aplicaciones... nada.", tazas sobre mesa
+
+---
+
+### Panel 3.3.7
+**Tiempo: 1:53-2:01 (8 seg)**
+
+**Descripción Visual:**
+Close-up rostro de Clara. Ojos completamente vacíos, sacude cabeza lentamente negando. Over-shoulder de Maya observando con comprensión dolorosa. El teléfono con Sentire queda irrelevante entre ambas. Límites de solución tecnológica ante problema humano sistémico.
+
+**Prompt Veo3:**
+tight close-up of woman's defeated face, completely empty eyes, slowly shaking head in rejection, over-shoulder shot of other woman watching with painful understanding, phone with app visible between them becoming irrelevant, limits of technological solution facing systemic human problem, reference previous showing product now showing its inadequacy for some, Fraser intimate psychological portrait lighting, Cuarón observational moment of limitation recognition, desaturated emphasizing emotional void, shallow focus on defeated face, phone in mid-ground out of focus symbolizing irrelevance, film grain, technology insufficient for broken spirit
+
+**Audio:** Clara: "No soy como tú, Maya. Yo solo necesito que alguien me diga qué hacer... estoy cansada de decidir.", silencio pesado
+
+---
+
+### Panel 3.3.8
+**Tiempo: 2:01-2:05 (4 seg)**
+
+**Descripción Visual:**
+Plano medio de Maya saliendo de cafetería, caminando hacia cámara. Expresión pensativa, carga emocional de no poder ayudar a todos. Luz natural exterior, ciudad de fondo. Transición a siguiente secuencia.
+
+**Prompt Veo3:**
+medium shot of woman exiting cafe walking toward camera, thoughtful expression carrying emotional weight of inability to help everyone, natural exterior daylight, city background, transition to next sequence, reference previous cafe conversation now showing departure, Fraser naturalistic urban exterior lighting, Cuarón observational exit moment, desaturated urban palette, shallow focus on walking figure, film grain, weight of systemic problems visible in posture
+
+**Audio:** Puerta de café cerrando, pasos sobre acera, sonido urbano
+
+---
+
+## Secuencia 3.4 - La Batalla Contra el Gigante
+**Duración total: 2:05-3:05 (60 seg)**
+
+### Panel 3.4.1
+**Tiempo: 2:05-2:08 (3 seg)**
+
+**Descripción Visual:**
+Title card: "MES 4: Axon Consulting"
+
+**Prompt Veo3:**
+dramatic title card dark background, white text "MES 4: Axon Consulting", building competitive tension, Cuarón chapter marker, Helvetica bold
+
+**Audio:** Música cambiando a tono de confrontación
+
+---
+
+### Panel 3.4.2
+**Tiempo: 2:08-2:16 (8 seg)**
+
+**Descripción Visual:**
+Close-up pantalla laptop. Documento de licitación oficial abierto. En lista de competidores, nombre destacado: "AXON CONSULTING - Equipo 15 consultores". Maya leyendo, expresión de duda inicial transformándose en determinación desafiante. David vs Goliath visualizado.
+
+**Prompt Veo3:**
+extreme close-up of laptop screen displaying official bid document, competitor list visible with name highlighted "AXON CONSULTING - Equipo 15 consultores", woman's face reflected on screen showing expression transformation from initial doubt to defiant determination, David versus Goliath setup, reference previous small victories now facing major challenge, blue-white document screen light, Fraser macro screen detail, Cuarón moment of competitive decision, official corporate document interface, woman's reflected face showing resolve building, desaturated UI with highlighted competitor name, shallow focus on specific text, film grain with digital document texture
+
+**Audio:** Scroll de mouse, respiración profunda de determinación, click decidido
+
+---
+
+### Panel 3.4.3
+**Tiempo: 2:16-2:24 (8 seg)**
+
+**Descripción Visual:**
+TIME-LAPSE ACELERADO inicio (72 horas comprimidas): estudio de Maya, sol apareciendo y desapareciendo por ventana 3 ciclos completos, tazas de café multiplicándose exponencialmente en escritorio, post-its llenando toda la pared hasta saturación, reloj digital números volando.
+
+**Prompt Veo3:**
+accelerated time-lapse sequence home office over 72 hours, sun rising and setting visible through window three complete cycles, coffee cups exponentially multiplying on desk surface, post-it notes progressively filling entire wall to saturation, digital clock numbers flying by rapidly, extreme work session visualization, reference previous decision now showing intense preparation, lighting cycling natural daylight golden to artificial blue night three times, Fraser hyperlapse cinematography with practical lighting changes, Cuarón compressed time work documentation, motion blur on accumulating items, workspace transforming chaos, desaturated with warm/cool cycling, film grain, physical evidence of marathon work
+
+**Ingredients:**
+1. **Personajes**: Maya apareciendo intermitentemente en diferentes posiciones de trabajo, ropa cambiando sutilmente, agotamiento acumulándose visiblemente, postura de concentración extrema
+2. **Escenario**: Estudio en casa, escritorio con laptop, ventana mostrando ciclos día-noche visibles, pared detrás progresivamente llenándose de post-its, iluminación natural ciclando con artificial | Cámara: Arri Alexa Mini LF | Lente: 24mm wide | Apertura: T4.0 | Obturador: Frame-skipping para time-lapse (1 frame cada 5 segundos) | Composición: Fija en escritorio y ventana, acumulación visible de objetos y notas | Esquema color: Ciclando entre tonos dorados diurnos y azules nocturnos desaturados | Balance blancos: Ciclando 5500K día a 2800K lámpara noche
+3. **Utilería**: Tazas de café acumulándose (vacías multiplicándose), post-it notes de colores cubriendo pared, laptop, múltiples notebooks, bolígrafos dispersos, reloj digital, ventana mostrando cambio de luz exterior
+
+**Audio:** Time-lapse audio: voces aceleradas incomprensibles, sonidos comprimidos, música frenética
+
+---
+
+### Panel 3.4.4
+**Tiempo: 2:24-2:32 (8 seg)**
+
+**Descripción Visual:**
+CONTINUACIÓN TIME-LAPSE: múltiples ventanas de código en pantallas, Gemma generando código simultáneamente en terminales paralelas, gráficos de arquitectura construyéndose autónomamente, dashboard de prototipo tomando forma progresivamente. Maya tecleando intermitentemente, mayormente observando/dirigiendo.
+
+**Prompt Veo3:**
+time-lapse continuation: multiple code windows on screens, AI generating code simultaneously across parallel terminals visible, architecture diagrams building themselves autonomously, prototype dashboard progressively taking form on main screen, woman typing intermittently mostly observing and directing, visualization of human-AI hyper-collaboration, reference previous workspace time-lapse now focusing on screens, screens glowing in accelerated work, Fraser multi-screen practical lighting in time-lapse, Cuarón impossible speed for human alone, code scrolling rapidly across monitors, woman as architect not coder, desaturated with green code accents, motion blur on typing occasional sharp on directing gestures, film grain with digital interface elements, technological collaboration at extreme pace
+
+**Audio:** Código compilando acelerado, clicks de mouse rápidos, zumbido de procesamiento continuo
+
+---
+
+### Panel 3.4.5
+**Tiempo: 2:32-2:40 (8 seg)**
+
+**Descripción Visual:**
+Time-lapse desacelerándose a velocidad normal. Maya se detiene. En pantalla: dashboard interactivo perfecto simulando cadena de suministro del cliente con optimizaciones visualizadas en tiempo real. Maya lo observa, exhausta pero asombrada de lo creado. Momento "lo logramos".
+
+**Prompt Veo3:**
+time-lapse slowing to real-time normal speed, woman stopping all movement, screen displaying perfect interactive dashboard simulating client supply chain with real-time optimizations visualized, exhausted but amazed expression gazing at creation, pride in achievement moment "we did it", reference previous accelerated work now showing completion, transition from motion blur to sharp focus, Fraser transition from chaos to clarity lighting, Cuarón temporal deceleration emphasizing accomplishment, professional software interface with impressive data visualization flowing, woman's face reflecting complex dashboard, desaturated except colorful dashboard metrics, shallow focus on face and screen, film grain, awe at technological achievement
+
+**Audio:** Música desacelerándose a tempo normal, respiración pesada de Maya, silencio de finalización, mouse click final
+
+---
+
+### Panel 3.4.6
+**Tiempo: 2:40-2:48 (8 seg)**
+
+**Descripción Visual:**
+Sala de licitación formal. Maya presenta en pantalla grande, su dashboard interactivo impresionante. Panel de 5 evaluadores mirando, expresiones pasando de escépticas a impresionadas. Contraste: Maya sola vs representante de Axon (traje caro, equipo de 3 asistentes). Tensión competitiva palpable.
+
+**Prompt Veo3:**
+formal bidding room presentation, woman presenting on large screen displaying impressive interactive dashboard, panel of 5 evaluators watching expressions shifting from skeptical to impressed, visual contrast: lone woman versus Axon representative in expensive suit with team of 3 assistants, competitive tension palpable, reference previous prototype completion now showing presentation, mixed presentation screen light and overhead corporate lighting, Fraser formal presentation documentation, Cuarón David versus Goliath spatial composition, woman small but confident, large screen dominating, evaluators in middle ground, competitors visible in background, desaturated corporate palette with vibrant dashboard on screen, depth showing all participants, film grain, underdog moment
+
+**Ingredients:**
+1. **Personajes**: Maya de pie presentando, postura confiada pero sola, ropa profesional simple, control remoto en mano apuntando a pantalla, expresión de concentración profesional | Panel de 5 evaluadores sentados, expresiones transitando de escepticismo a interés | Representante Axon en traje caro con 3 asistentes de fondo, postura de superioridad disminuyendo
+2. **Escenario**: Sala de presentaciones corporativa formal, pantalla grande al frente mostrando dashboard, mesa larga de evaluadores, sillas adicionales para competidores | Cámara: Arri Alexa Mini | Lente: 35mm | Apertura: T2.8 | Obturador: 180° | Composición: Wide shot mostrando presentadora, pantalla, evaluadores y competidores en profundidad, capas de jerarquía | Esquema color: Azul corporativo desaturado con dashboard colorido en pantalla | Balance blancos: 5000K corporativo mezclado con pantalla 6500K
+3. **Utilería**: Pantalla de presentación grande con dashboard interactivo complejo, control remoto de presentación, mesa de evaluadores con laptops y documentos, agua, bloc de notas, proyector, logo de licitación visible
+
+**Audio:** Voz de Maya presentando profesionalmente, clicks de control remoto, murmullo de evaluadores impresionados, tensión en silencio
+
+---
+
+### Panel 3.4.7
+**Tiempo: 2:48-2:56 (8 seg)**
+
+**Descripción Visual:**
+Plano secuencia: cámara siguiendo a Maya saliendo de presentación, caminando por pasillo corporativo. Su teléfono suena. Detiene, contesta. Close-up de su rostro escuchando, ojos ampliándose gradualmente. Sonrisa contenida creciendo. "¿En serio? ... Sí, acepto." Victoria silenciosa.
+
+**Prompt Veo3:**
+sequence shot: camera following woman exiting presentation walking through corporate hallway, her smartphone ringing, she stops answering, close-up of face listening, eyes gradually widening, contained smile growing, "¿En serio? ... Sí acepto" implied through expression, silent victory moment, single continuous take, reference previous presentation now showing outcome call, transitioning hallway overhead fluorescent to close-up with phone screen light, Fraser naturalistic performance capture in motion, Cuarón spatial blocking showing private triumph in public space, desaturated hallway warming with emotional shift, camera pushing closer as realization hits, shallow focus on evolving expression, film grain, quiet professional victory
+
+**Audio:** Pasos resonando en pasillo, teléfono ringtone, voz al otro lado (muffled): "...seleccionada... contrato...", Maya: "¿En serio?... Gracias... Sí, acepto.", risa contenida
+
+---
+
+### Panel 3.4.8
+**Tiempo: 2:56-3:05 (9 seg)**
+
+**Descripción Visual:**
+Maya en parque urbano, sentada en banca bajo árbol grande. Atardecer dorado. Llama a David, luego a Sofía. Conversación alegre visible en su expresión y gestos. Primera vez desde despido que se ve completamente feliz. Promesa a Sofía siendo cumplida retrasada pero real. Luz cálida envolviendo esperanza renovada.
+
+**Prompt Veo3:**
+woman sitting on park bench under large tree canopy, golden sunset hour, making phone calls to husband then daughter, joyful conversation visible in expression and gestures, first time since firing appearing completely happy, warm light enveloping renewed hope, reference previous victory call now showing sharing joy with family, Fraser golden hour naturalistic cinematography, Cuarón quiet moment of earned happiness, desaturated but warmer than corporate scenes, dappled sunlight through leaves, shallow focus on subject with park background bokeh, genuine smile reaching eyes, film grain, peaceful triumph in nature versus corporate concrete, promise to daughter delayed but real
+
+**Audio:** Voz de Maya alegre: "¡Lo conseguí!... Sí, este fin de semana, lo prometo...", risa de Sofía por teléfono, sonido de parque, pájaros, brisa
+
+---
+
+## Secuencia 3.5 - Epílogo: El Recital
+**Duración total: 3:05-4:30 (85 seg)**
+
+### Panel 3.5.1
+**Tiempo: 3:05-3:13 (8 seg)**
+
+**Descripción Visual:**
+Interior auditorio pequeño, iluminación cálida de escenario. Sofía en piano en escenario, vestido elegante, tocando Chopin. Maya y David en audiencia primera fila, tomados de la mano. Expresión de Maya: orgullo, amor, paz. Promesa cumplida finalmente.
+
+**Prompt Veo3:**
+interior small auditorium warm stage lighting, 12-year-old girl at piano on stage in elegant dress playing Chopin, mother and father in audience front row holding hands, woman's expression showing pride love and peace, promise finally fulfilled, reference previous park call now showing promised moment realized, Fraser warm concert hall lighting with practical stage spots, Cuarón observational family culmination, desaturated audience with warm stage glow, depth showing performer and parents, shallow focus on parents' faces watching, film grain, emotional payoff of journey, classical recital intimacy
+
+**Ingredients:**
+1. **Personajes**: Sofía en escenario tocando piano, postura elegante concentrada, vestido de recital bonito, cabello peinado formalmente, manos sobre teclas | Maya y David sentados audiencia, tomados de mano, Maya con expresión de orgullo profundo, David sonriendo, ambos en ropa semi-formal
+2. **Escenario**: Auditorio pequeño íntimo, escenario con piano de cola negro, iluminación de escenario cálida, asientos de audiencia, ambiente de recital escolar | Cámara: Arri Alexa Mini LF | Lente: 50mm | Apertura: T2.0 | Obturador: 180° | Composición: Medium shot padres en primer plano, hija en escenario segundo plano desenfocada suavemente, conexión visual | Esquema color: Cálido dorado de escenario contrastando con audiencia más fría, desaturado pero emotivo | Balance blancos: 3200K tungsteno escenario, 4500K audiencia
+3. **Utilería**: Piano de cola negro brillante en escenario, partitura de Chopin en atril, banco de piano, cortinas de escenario, asientos de auditorio, programa de recital en regazo de padres
+
+**Audio:** Chopin Nocturne Op. 9 No. 2 tocado por Sofía (piano solo), respiraciones de audiencia, silencio reverente
+
+---
+
+### Panel 3.5.2
+**Tiempo: 3:13-3:21 (8 seg)**
+
+**Descripción Visual:**
+Close-up de manos de Sofía en teclas de piano, dedos moviéndose con gracia. Intercalado: rostro de Maya mirando, lágrima solitaria bajando por mejilla. David apretando suavemente su mano. Música de Chopin llenando el espacio emocional.
+
+**Prompt Veo3:**
+close-up of young girl's hands on piano keys, fingers moving gracefully, intercut: woman's face watching, single tear rolling down cheek, husband gently squeezing her hand, Chopin music filling emotional space, intimate performance observation, reference previous wide recital now in intimate details, warm practical piano lamp light on hands, soft key light on mother's face, Fraser textured emotional intimacy, Cuarón precise editing between action and reaction, desaturated except warm skin tones and piano wood, shallow focus on hands then face, film grain, cathartic emotional release through music and presence
+
+**Audio:** Chopin continuando, llaves de piano resonando, respiración emotiva contenida
+
+---
+
+### Panel 3.5.3
+**Tiempo: 3:21-3:29 (8 seg)**
+
+**Descripción Visual:**
+Smartphone de Maya sobre su regazo vibra silenciosamente. Pantalla ilumina: notificación de Gemma. Maya mira brevemente, sonríe pequeño, vuelve atención a Sofía. No es urgente, no ahora. Familia primero. Balance encontrado.
+
+**Prompt Veo3:**
+smartphone on woman's lap vibrating silently, screen illuminating showing notification from Gemma AI, woman glancing briefly down smiling small, returning attention to daughter on stage, not urgent not now, family first, balance found, reference previous constant AI dependence now showing healthy boundary, phone screen glow subtle on lap, Fraser practical phone light minimal intrusion, Cuarón observational priority shift, woman choosing presence over technology, desaturated with small phone screen glow, shallow focus phone blurred mom's face sharp looking back up, film grain, maturity of relationship with AI tool not master
+
+**Audio:** Vibración muy suave casi imperceptible, Chopin continuando dominante, Maya exhaling contentment
+
+---
+
+### Panel 3.5.4
+**Tiempo: 3:29-3:37 (8 seg)**
+
+**Descripción Visual:**
+Sofía terminando pieza musical, manos levantándose de teclas. Pausa reverente. Audiencia comenzando a aplaudir. Maya y David primeros en levantarse aplaudiendo. Sofía girando, viendo a sus padres, sonrisa radiante de orgullo y felicidad.
+
+**Prompt Veo3:**
+young girl finishing musical piece, hands lifting from piano keys, reverent pause, audience beginning to applaud, mother and father first standing applauding, girl turning seeing her parents, radiant smile of pride and happiness, performance completion and family validation, reference previous watching now showing completion and recognition, stage lighting on performer warm, Fraser golden moment capture, Cuarón spatial family connection across distance, daughter on stage parents in audience connected through pride, desaturated warming with emotional climax, focus on daughter's smile, film grain, earned joy visible, standing ovation beginning
+
+**Audio:** Acorde final de Chopin resonando, pausa silenciosa, aplauso comenzando y creciendo, voces de "Bravo!"
+
+---
+
+### Panel 3.5.5
+**Tiempo: 3:37-3:45 (8 seg)**
+
+**Descripción Visual:**
+Exterior auditorio, noche. Los tres saliendo, Sofía en medio tomada de manos de ambos padres. Caminan hacia cámara bajo luces urbanas nocturnas cálidas. Conversación animada, risas. Plano medio siguiéndolos, música de piano continuando suavemente.
+
+**Prompt Veo3:**
+exterior auditorium at night, family of three exiting, daughter in middle holding both parents' hands, walking toward camera under warm urban night lights, animated conversation and laughter, medium shot following them, piano music continuing softly, reference previous recital triumph now showing family unity, Fraser naturalistic night urban lighting with practical street lamps and building lights, Cuarón observational family walk, desaturated but warmer night palette with amber street lights, shallow focus on family trio, city background bokeh, film grain, journey complete showing family restored and strengthened, walking toward future together
+
+**Audio:** Risas, conversación alegre, Sofía: "¿Les gustó?", pasos sobre acera, Chopin fading suavemente, ambiente urbano nocturno
+
+---
+
+### Panel 3.5.6
+**Tiempo: 3:45-3:53 (8 seg)**
+
+**Descripción Visual:**
+Plano amplio elevándose lentamente (crane up). Familia caminando alejándose en calle iluminada nocturna, haciéndose más pequeños. Ciudad alrededor, luces, vida continuando. Cámara sube revelando más ciudad. Ellos desaparecen en la multitud urbana. Vida continúa, equilibrio encontrado.
+
+**Prompt Veo3:**
+wide shot slowly rising crane up movement, family walking away on illuminated night street becoming smaller, city around them lights and life continuing, camera ascending revealing more cityscape, they disappear into urban crowd, life continues balance found, reference previous close family walk now showing them as part of larger world, Fraser poetic urban night cinematography with practical city lights, Cuarón signature crane movement showing individual story within collective human experience, desaturated urban night with warm amber street lights scattered, deep focus showing layers of city depth, family becoming small part of larger tapestry, film grain, philosophical ending showing personal victory as small beautiful moment in vast continuation
+
+**Audio:** Ambiente urbano creciendo, tráfico distante, voces de ciudad, música de piano transicionando a score orquestal suave
+
+---
+
+### Panel 3.5.7
+**Tiempo: 3:53-4:05 (12 seg)**
+
+**Descripción Visual:**
+Montaje final rápido intercalado con crane up continuando: insert de laptop mostrando métricas creciendo (300 usuarios), insert de Gemma interface con mensaje "Buen trabajo, Maya", insert de foto de los tres en marco (nueva), back to crane revelando más ciudad. Equilibrio trabajo-familia-tecnología visualizado.
+
+**Prompt Veo3:**
+final rapid montage intercutting with continuing crane up: insert laptop screen showing growing metrics 300 users, insert Gemma AI interface displaying message "Buen trabajo Maya", insert framed photograph of three family members new, back to crane revealing more city, work-family-technology balance visualized, reference previous family disappearing now showing multiple life elements harmonizing, screens glowing with positive data, Fraser multi-element integration, Cuarón thematic resolution through visual layers, inserts in color against desaturated city crane, quick cuts between human and digital, film grain, holistic success showing all parts working, ending suggesting sustainable future
+
+**Audio:** Score orquestal emotivo creciendo, sonidos de notificación suave, ciudad continuando, música construyendo hacia resolución
+
+---
+
+### Panel 3.5.8
+**Tiempo: 4:05-4:15 (10 seg)**
+
+**Descripción Visual:**
+Crane alcanza altura máxima. Vista aérea de ciudad nocturna, millones de luces. La familia ya invisible en la multitud. Texto aparece sobre imagen: "Crisálida Digital - fundada por 1, escalada por muchos". Fade gradual a negro mientras música alcanza resolución.
+
+**Prompt Veo3:**
+crane reaching maximum height, aerial view of night city millions of lights, family already invisible in crowd, text appearing over image: "Crisálida Digital - fundada por 1 escalada por muchos", gradual fade to black as music reaches resolution, reference entire journey now showing its place in larger world, Fraser epic urban aerial cinematography at night, Cuarón philosophical distance showing individual achievement within collective humanity, city lights creating constellation pattern, desaturated with warm light points throughout, deep focus showing infinite depth of urban landscape, text simple white Helvetica, film grain, ending suggesting beginning of larger story, hope and continuity
+
+**Audio:** Score orquestal llegando a resolución emotiva, ciudad respirando, fade to silence gradual
+
+---
+
+### Panel 3.5.9
+**Tiempo: 4:15-4:30 (15 seg)**
+
+**Descripción Visual:**
+Negro total. Créditos simples rolling: "Escrito y Dirigido por..." "Basado en una historia real". Música de piano de Sofía (Chopin) regresando suave y solo, emotiva, cerrando círculo emocional. Fade final a negro absoluto.
+
+**Prompt Veo3:**
+total black screen, simple rolling credits white text: "Escrito y Dirigido por..." "Basado en una historia real", Chopin piano music from daughter returning soft and solo emotional, closing emotional circle, final fade to absolute black, minimalist credits design, Cuarón simple elegant credits, high contrast white on black, classical closing
+
+**Audio:** Chopin Nocturne solo piano emotivo, créditos en silencio excepto música, fade final a silencio absoluto
+
+---
+
+**DURACIÓN TOTAL CAPÍTULO 3: 4:30 minutos**
+
+---
+
+# RESUMEN DE DURACIONES
+
+- **Capítulo 1**: 3:00 minutos
+- **Capítulo 2**: 2:00 minutos  
+- **Capítulo 3**: 4:30 minutos
+
+**DURACIÓN TOTAL CORTOMETRAJE: 9:30 minutos**
+
+✓ Dentro del rango objetivo de 7-10 minutos

@@ -1,0 +1,373 @@
+# Storyboard - Capítulo 1: Crisálida Digital
+**Duración estimada: 3 minutos**
+**Estilo de Dirección: Alfonso Cuarón | Cinematografía: Greig Fraser**
+
+---
+
+## Secuencia 1.1 - Apertura: El Despertar de la Ciudad (PLANO SECUENCIA)
+**Duración total: 0:00-0:40 (40 seg)**
+
+### Panel 1.1.1
+**Tiempo: 0:00-0:08 (8 seg)**
+
+**Descripción Visual:**
+PLANO SECUENCIA CONTINUO inicio: La cámara comienza en el reflejo de Maya en la ventana del piso 32, su silueta superpuesta con el amanecer urbano desaturado. Lentamente, la cámara retrocede (dolly back) flotando, revelando que estamos dentro de la oficina Syntagma. Maya está ya sentada en su estación de trabajo, inmóvil, mirando las pantallas. Luz azul-gris pre-amanecer se filtra a través del cristal con partículas de polvo visibles en el aire.
+
+**Prompt Veo3:**
+single unbroken shot opening on window glass reflection showing woman's silhouette overlaid with desaturated dawn cityscape, slow steady dolly back camera movement revealing interior corporate office space, professional woman already seated at workstation looking at monitors, pre-dawn blue-gray natural light streaming through windows with visible dust particles in air, fingerprints on glass, Greig Fraser cinematography naturalistic high contrast lighting, 35mm film grain texture, desaturated color palette with warm skin tone accents, Cuarón-style floating camera movement, architectural depth, atmospheric haze
+
+**Ingredients:**
+1. **Personajes**: Maya sentada de espaldas 3/4, postura erguida pero cansada, mirando monitores, blusa corporativa oscura, cabello recogido profesionalmente, manos sobre teclado sin teclear, expresión concentrada pero exhausta visible en reflejo de ventana
+2. **Escenario**: Oficina corporativa minimalista piso 32, ventanas de piso a techo con vista urbana, escritorio moderno con setup de 3 monitores, ambiente pre-amanecer con niebla exterior visible, reflejos en superficies de cristal | Cámara: Arri Alexa 65 | Lente: 35mm anamórfico | Apertura: T2.8 | Obturador: 180° (1/48) | Composición: Regla de tercios, sujeto descentrado derecha, ventana ocupando tercio izquierdo | Esquema color: Teal/orange desaturado, dominante azul-gris con acentos ámbar cálidos | Balance blancos: 4500K mezclado con 6500K natural
+3. **Utilería**: Tres monitores Dell encendidos con código Python verde, taza de café humeante medio llena, mouse ergonómico, teclado mecánico, notebook cerrado, lapicero, teléfono móvil boca abajo sobre escritorio, lámpara de escritorio apagada (luz natural suficiente)
+
+**Audio:** Sonido diegético puro: zumbido eléctrico bajo de servidores, rumor urbano amortiguado por cristal, respiración suave de Maya
+
+---
+
+### Panel 1.1.2  
+**Tiempo: 0:08-0:16 (8 seg)**
+
+**Descripción Visual:**
+CONTINUACIÓN PLANO SECUENCIA: La cámara continúa su movimiento circular flotante alrededor de Maya, ahora acercándose lateralmente. Pasamos de ver su perfil a un plano medio sobre su hombro. Sus dedos comienzan a teclear lentamente. La luz cambia sutilmente conforme avanza el amanecer - más ámbar mezclándose con el azul. Vemos las líneas de código en sus monitores. La cámara se estabiliza en posición sobre-hombro-derecho.
+
+**Prompt Veo3:**
+continuation of unbroken shot, camera continuing smooth circular floating movement around professional woman at computer workstation, transitioning from profile view to medium over-right-shoulder shot, her fingers beginning slow typing on keyboard, subtle lighting shift as dawn progresses mixing more amber with blue-gray, visible code lines on three monitors, dust particles catching warm light, camera stabilizing in over-shoulder position, reference last frame of previous shot showing same woman same position same desaturated blue-gray office, steady cam fluid movement, natural light evolution, shallow focus on screens, Greig Fraser organic textures, film grain, atmospheric depth
+
+**Audio:** Tecleo suave comenzando, zumbido de servidores constante, respiración de Maya audible
+
+---
+
+### Panel 1.1.3
+**Tiempo: 0:16-0:24 (8 seg)**
+
+**Descripción Visual:**
+CONTINUACIÓN PLANO SECUENCIA: La cámara ahora hace un lento push-in hacia la pantalla principal del centro. El texto de Gemma aparece línea por línea en el terminal verde sobre negro: "Sigue así, lo estás haciendo muy bien. Ayuda a Leo." La cámara se detiene en close-up de la pantalla. Vemos el reflejo fantasmal de Maya en el monitor, su expresión neutral transformándose en confusión sutil.
+
+**Prompt Veo3:**
+continuation unbroken shot, slow push-in camera movement toward center computer monitor, terminal screen with green text on black background, AI message appearing character by character reading "Sigue así lo estás haciendo muy bien Ayuda a Leo", blinking cursor, woman's ghostly reflection visible on screen surface showing neutral expression shifting to subtle confusion, reference previous shot showing woman at workstation over shoulder view now pushing closer to screen, green terminal glow intensifying on reflected face, macro detail of screen pixels, Cuarón intimate observation style, Fraser practical screen lighting casting green tint, shallow depth of field, textured glass surface
+
+**Audio:** Texto apareciendo con sonido de caracteres, pausa en el tecleo, respiración de Maya contenida
+
+---
+
+### Panel 1.1.4
+**Tiempo: 0:24-0:32 (8 seg)**
+
+**Descripción Visual:**
+CONTINUACIÓN PLANO SECUENCIA: Rack focus manual de la pantalla hacia el rostro de Maya reflejado en el monitor, luego la cámara se retira suavemente revelando su expresión en persona. Frunce el ceño levemente, cabeza ladeándose 5 grados. Parpadea dos veces. Vuelve a teclear descartando el mensaje como glitch. La cámara flota hacia atrás estableciendo plano medio nuevamente.
+
+**Prompt Veo3:**
+continuation unbroken shot, manual rack focus pulling from screen to woman's face reflection then camera gently pulling back revealing her actual face, eyebrows furrowing slightly, head tilting 5 degrees, two deliberate blinks, resuming typing dismissing message as error, camera floating backward establishing medium shot again, reference previous close-up of green terminal screen now revealing woman's confused reaction, natural micro-expressions, subtle head movement, returning to typing motion, morning light now warmer with more amber tones mixing with blue, Fraser naturalistic performance capture, Cuarón real-time observation, skin texture detail visible, atmospheric office depth behind her
+
+**Audio:** Dos clics de mouse, tecleo resumiendo, suspiro casi imperceptible
+
+---
+
+### Panel 1.1.5
+**Tiempo: 0:32-0:40 (8 seg)**
+
+**Descripción Visual:**
+FINAL PLANO SECUENCIA: El teléfono móvil sobre el escritorio vibra rompiendo el silencio. La cámara desciende fluidamente hacia él mientras la mano de Maya entra en cuadro tomándolo. Desbloquea con huella. Close-up de la pantalla del móvil mostrando notificación bancaria idéntica: "Sigue así, lo estás haciendo muy bien..." La cámara sostiene este encuadre mientras vemos el reflejo de sus ojos ampliándose en la pantalla del teléfono.
+
+**Prompt Veo3:**
+final segment of unbroken sequence, smartphone on desk vibrating breaking silence, camera fluidly descending toward phone as woman's hand enters frame picking it up, thumb unlocking with fingerprint, close-up of phone screen displaying bank notification with identical text message "Sigue así lo estás haciendo muy bien", camera holding this framing while her eyes' reflection visible on phone screen widening in realization, reference previous medium shot of woman at desk now focusing down on phone action, practical phone screen illumination on hand and face, blue banking app interface, fingerprint animation, Fraser textured hand detail, Cuarón precise blocking and timing, shallow focus emphasizing phone screen, desaturated palette with bright phone screen contrast
+
+**Audio:** Vibración amplificada, sonido de desbloqueo biométrico, respiración de Maya acelerándose ligeramente
+
+---
+
+## Secuencia 1.2 - Leo y la Predicción
+**Duración total: 0:40-1:25 (45 seg)**
+
+### Panel 1.2.1 (r1.2.2)
+**Tiempo: 0:40-0:48 (8 seg)**
+
+**Descripción Visual:**
+Extreme close-up del rostro de Maya, ojos dilatándose lentamente en shock silencioso. El teléfono sostenido desenfocado en primer plano proyecta luz azul parpadeante sobre su cara. Sus pupilas capturan el reflejo del texto. Micro-expresiones: incredulidad → miedo → racionalización forzada. Todo en tiempo real sin cortes.
+
+**Prompt Veo3:**
+extreme close-up of woman's face, eyes slowly dilating in silent shock, smartphone held blurred in foreground casting flickering blue light on her features, text reflection visible in pupils, micro-expressions progressing from disbelief to fear to forced rationalization, real-time performance no cuts, shallow depth of field phone blurred foreground face sharp, blue screen glow as key light creating high contrast shadows, Fraser dramatic practical lighting, textured skin showing pores and stress, Cuarón intimate psychological observation, desaturated tones except blue screen light, film grain, atmospheric tension
+
+**Ingredients:**
+1. **Personajes**: Maya en extreme close-up, ojos ampliándose con pupilas dilatadas, sosteniendo teléfono frente a rostro fuera de foco, expresión transitando de shock a miedo controlado, blusa corporativa oscura visible en cuello, sin maquillaje evidente mostrando fatiga natural
+2. **Escenario**: Oficina corporativa de fondo completamente desenfocado en bokeh profundo, solo formas de luz azul-gris y ámbar sugeridas, profundidad de campo mínima centrando toda atención en rostro | Cámara: Arri Alexa Mini LF | Lente: 85mm anamórfico | Apertura: T1.4 | Obturador: 180° | Composición: Centrado facial, espacio negativo mínimo, rostro ocupando 70% del cuadro | Esquema color: Azul dominante de pantalla teléfono, tonos piel ligeramente desaturados, sombras profundas | Balance blancos: 5500K con fuente azul 7500K de teléfono
+3. **Utilería**: Smartphone moderno (iPhone o similar) sostenido en mano desenfocada en primer plano extremo, pantalla iluminada proyectando luz azul, notificación bancaria visible pero desenfocada en dispositivo
+
+**Audio:** Mundo exterior silenciándose gradualmente, latido de corazón amplificado comenzando bajo
+
+---
+
+### Panel 1.2.2 (r1.2.1)
+**Tiempo: 0:48-0:56 (8 seg)**
+
+**Descripción Visual:**
+Leo aparece entrando al cubículo de Maya desde el fondo. Plano medio-amplio capturando a ambos: Maya en primer plano aún procesando, girándose lentamente hacia él; Leo en segundo plano deteniéndose junto a su espacio de trabajo. Contraste brutal: él despeinado, ojeras, postura derrotada; ella aún en shock. Otros empleados trabajando desenfocados en el background profundo.
+
+**Prompt Veo3:**
+medium-wide two-shot capturing woman in foreground still processing shock slowly turning toward young male engineer entering frame from background, he stops at her cubicle workspace, brutal visual contrast: his disheveled hair dark under-eye circles defeated slouched posture versus her controlled shock professional appearance, other employees working visible out of focus in deep background, reference previous extreme close-up of woman's shocked face now pulling back to reveal young colleague arriving, natural office fluorescent and window light mixing, Fraser layered depth with foreground midground background elements, Cuarón blocking showing spatial relationships, desaturated corporate palette, atmospheric depth, practical lighting
+
+**Audio:** Pasos de Leo acercándose sobre piso corporativo, su respiración ansiosa audible, murmullo bajo de oficina
+
+---
+
+### Panel 1.2.3
+**Tiempo: 0:56-1:04 (8 seg)**
+
+**Descripción Visual:**
+Plano medio de Leo hablando, manos gesticulando con frustración contenida. Shot-reverse-shot implícito: vemos a Leo explicando su problema de código, su voz quebrándose. Su lenguaje corporal es de alguien al borde del colapso profesional. Luz natural lateral creando sombras que acentúan su agotamiento.
+
+**Prompt Veo3:**
+medium shot of young male engineer speaking, hands gesticulating with contained frustration, voice breaking explaining code problem, body language showing someone on edge of professional collapse, natural side lighting creating shadows accentuating exhaustion, disheveled appearance with wrinkled shirt, dark circles under eyes, defeated posture leaning slightly forward, office environment with computer monitors visible behind, Fraser naturalistic lighting with high contrast, textured realistic performance, desaturated color palette emphasizing fatigue, Cuarón observational framing, shallow focus on subject, film grain
+
+**Ingredients:**
+1. **Personajes**: Leo (joven ingeniero 20s) hablando con ansiedad, manos gesticulando frustración, postura inclinada hacia adelante derrotada, camisa arrugada, ojeras pronunciadas, cabello despeinado, expresión de desesperación, voz quebrándose (implícito en expresión facial)
+2. **Escenario**: Cubículo de oficina corporativa, monitores con código visible de fondo, iluminación lateral natural de ventana mezclada con fluorescentes, otros cubículos desenfocados al fondo | Cámara: Arri Alexa Mini | Lente: 50mm anamórfico | Apertura: T2.0 | Obturador: 180° | Composición: Plano medio centrado, espacio de cabeza mínimo sugiriendo presión, sujeto ligeramente descentrado izquierda | Esquema color: Desaturado con dominante azul-gris corporativo, tonos piel naturales sin calidez | Balance blancos: 5000K mezclado con 6200K de ventana
+3. **Utilería**: Monitor de computadora con líneas de código y errores rojos visible de fondo desenfocado, mouse, teclado, vasos de café vacíos acumulados, post-its en monitor
+
+**Audio:** Voz de Leo quebrada: "Maya... llevo ocho horas... no hay manera... el deployment es mañana..."
+
+---
+
+### Panel 1.2.4
+**Tiempo: 1:04-1:12 (8 seg)**
+
+**Descripción Visual:**
+Over-the-shoulder de Leo viendo a Maya. Ella teclea en el teclado de él con velocidad y precisión. Close-up de sus manos volando sobre las teclas. Insert rápido (2 seg) de la pantalla mostrando código scrolleando, errores rojos transformándose en validaciones verdes. Back to las manos de Maya. Leo observa con admiración creciente, su expresión pasando de desesperación a esperanza.
+
+**Prompt Veo3:**
+over-the-shoulder shot from behind young man watching professional woman typing rapidly on his keyboard with speed and precision, close-up of her hands flying across keys, quick insert showing screen with code scrolling errors changing from red to green validation, back to hands typing, his expression visible in shallow focus background shifting from desperation to growing hope, reference previous shot of desperate young engineer now watching solution emerge, natural office lighting, Fraser practical screen glow mixing with ambient light, Cuarón fluid blocking showing problem-solving action, hands in sharp focus keyboard letters visible, desaturated palette with green/red screen accents, film texture
+
+**Audio:** Tecleo rápido y rítmico, clicks de mouse, sonidos de código compilando, respiración de Leo estabilizándose
+
+---
+
+### Panel 1.2.5
+**Tiempo: 1:12-1:20 (8 seg)**
+
+**Descripción Visual:**
+Split-screen sutil o montaje paralelo visual: pantalla de terminal de Maya (matutina) mostrando "Ayuda a Leo" en un lado compositivo del cuadro, y la acción actual de Maya ayudando a Leo en el otro lado. Las dos imágenes se acercan visualmente mediante un lento push-in dual hasta casi fundirse en el centro. Efecto de glitch digital muy sutil al momento de convergencia. Maya comprende la conexión aterradora.
+
+**Prompt Veo3:**
+subtle split-screen composition or parallel montage, left side showing earlier terminal screen with green text message "Ayuda a Leo" right side showing current action of woman helping young colleague at computer, both images slowly pushing in converging toward center, very subtle digital glitch effect at convergence point, woman's expression showing terrifying realization of prediction coming true, reference previous typing hands scene now composed in dual frame showing past prediction and present reality, psychological thriller cinematography, Fraser desaturated palette, Cuarón temporal layering technique, screens and reality merging visually, film grain with digital artifact, ominous atmosphere
+
+**Audio:** Ambiente de oficina distorsionándose sutilmente, tono electrónico bajo y ominoso emergiendo, tecleo continuando
+
+---
+
+### Panel 1.2.6
+**Tiempo: 1:20-1:25 (5 seg)**
+
+**Descripción Visual:**
+Close-up del rostro de Maya volviendo a su propio escritorio. Expresión controlada pero internamente turbulenta. Se sienta. Su teléfono y monitor ambos presentes en el encuadre como testigos silenciosos. Ella respira profundo intentando racionalizar lo imposible.
+
+**Prompt Veo3:**
+close-up of woman's face returning to her own desk, controlled expression masking internal turmoil, sitting down movement, smartphone and computer monitor both present in frame as silent witnesses, deep breath attempting to rationalize impossible situation, three-point composition with face, phone, screen creating triangle, reference previous split-screen realization now showing aftermath, natural office lighting with practical screen glows, Fraser textured emotional complexity, Cuarón intimate psychological moment, desaturated color palette, shallow focus on face, atmospheric tension, film grain
+
+**Audio:** Silla ajustándose, respiración profunda controlada, notificación de email entrante (ding suave)
+
+---
+
+## Secuencia 1.3 - SynergyAI y la Aceptación
+**Duración total: 1:25-2:10 (45 seg)**
+
+### Panel 1.3.1
+**Tiempo: 1:25-1:33 (8 seg)**
+
+**Descripción Visual:**
+Close-up de la bandeja de entrada en el monitor de Maya. Un nuevo email aparece con animación de notificación. Subject: "SynergyAI - Nueva Plataforma de Optimización". Cursor moviéndose, clic. El email se abre. Palabras clave destacadas visualmente en el texto: "IA", "eficiencia", "optimización", "implementación inmediata". La cámara lenta hace rack focus del texto hacia el reflejo de Maya en la pantalla.
+
+**Prompt Veo3:**
+close-up of email inbox interface on computer monitor, new message appearing with notification animation, subject line reading "SynergyAI - Nueva Plataforma de Optimización", cursor moving and clicking, email opening revealing content, keywords visually emphasized in text: "IA" "eficiencia" "optimización" "implementación inmediata", slow rack focus from text to woman's reflection visible on screen surface showing apprehension, corporate email interface design, Fraser practical screen lighting, blue-white monitor glow, Cuarón focused observation of digital interface, shallow depth transitioning focus, desaturated UI colors, woman's concerned face reflection layered over text, film texture
+
+**Ingredients:**
+1. **Personajes**: Maya (reflejo en pantalla) expresión de aprehensión leyendo email, ceño ligeramente fruncido, ojos moviéndose leyendo texto, postura erguida pero tensa visible en reflejo, blusa corporativa oscura
+2. **Escenario**: Monitor de computadora close-up, interface de email corporativo (Outlook o similar), fondo de oficina desenfocado en reflejo de pantalla | Cámara: Arri Alexa Mini | Lente: 85mm macro | Apertura: T2.8 | Obturador: 180° | Composición: Pantalla ocupando 90% del cuadro, reflejo facial centrado sobre texto del email | Esquema color: Azul-blanco frío de monitor, desaturado, texto negro sobre blanco, keywords en rojo/amarillo corporativo | Balance blancos: 6500K pantalla LED
+3. **Utilería**: Email corporativo con logo SynergyAI visible, cursor de mouse animado, palabras clave destacadas en negritas o color, barra de scroll, iconos de interfaz de usuario (reply, forward, delete)
+
+**Audio:** Click de mouse, sonido de email abriéndose, música tensa comenzando bajo
+
+---
+
+### Panel 1.3.2
+**Tiempo: 1:33-1:41 (8 seg)**
+
+**Descripción Visual:**
+En la misma oficina, Maya levanta la vista de su monitor. Mark (ejecutivo 50s, traje impecable) se acerca caminando entre los cubículos directamente hacia ella. Plano medio siguiéndolo desde atrás (tracking shot) mientras camina con autoridad. Se detiene junto al escritorio de Maya. Ella se endereza instintivamente. Él sonríe profesionalmente pero la sonrisa no llega a los ojos.
+
+**Prompt Veo3:**
+medium tracking shot following from behind middle-aged male executive in impeccable suit walking through office cubicles with authority toward professional woman at desk, she looks up from monitor, he stops at her workspace, she straightens instinctively, his professional smile not reaching eyes, corporate power dynamic visible in body language and spatial positioning, reference previous email screen close-up now pulling back to reveal executive approaching, natural office fluorescent lighting mixed with window light, Fraser hierarchical framing showing status difference, Cuarón spatial choreography, desaturated corporate aesthetic, depth showing office environment, film grain, businessman's back to camera initially then revealing profile
+
+**Audio:** Pasos decididos sobre piso corporativo, murmullo de oficina, Maya cerrando laptop suavemente
+
+---
+
+### Panel 1.3.3
+**Tiempo: 1:41-1:49 (8 seg)**
+
+**Descripción Visual:**
+Plano medio de ambos. Mark habla con gestos corporativos ensayados. Maya escucha, su rostro una máscara de profesionalismo. Over-the-shoulder intercalado mostrando la perspectiva de cada uno. La luz natural lateral crea un contraste: Mark iluminado (confianza), Maya parcialmente en sombra (aprehensión oculta).
+
+**Prompt Veo3:**
+medium two-shot with over-the-shoulder angles, male executive speaking with rehearsed corporate gestures, professional woman listening face masked in professionalism, natural side lighting creating contrast: him illuminated showing confidence her partially in shadow hiding apprehension, shot-reverse-shot implied through composition, both visible in frame with depth separation, reference previous tracking shot of executive arriving now in conversation, Fraser high contrast naturalistic lighting, Cuarón observational framing of power dynamics, desaturated palette, office background soft focus, film texture, subtle body language showing hierarchy
+
+**Audio:** Voz de Mark: "Maya, tu trabajo en la migración cloud fue excepcional... SynergyAI necesita liderazgo técnico de tu calibre..."
+
+---
+
+### Panel 1.3.4
+**Tiempo: 1:49-1:57 (8 seg)**
+
+**Descripción Visual:**
+Close-up del rostro de Maya. Respiración profunda antes de responder. Micro-expresiones: miedo controlado, determinación forzada, aceptación de lo inevitable. Sus ojos muestran la turbulencia interna pero su voz (implícita en expresión facial) es firme. La cámara lenta hace un push-in casi imperceptible durante su respuesta, intensificando el momento de compromiso.
+
+**Prompt Veo3:**
+tight close-up of woman's face, deep breath before responding, micro-expressions showing controlled fear forced determination acceptance of inevitable, eyes revealing internal turmoil but facial expression suggesting firm voice, slow imperceptible push-in camera movement intensifying moment of commitment, natural office lighting with slight shadow play emphasizing duality of emotion, reference previous two-shot conversation now isolated on her response, Fraser textured psychological complexity visible in eyes and subtle facial muscles, Cuarón intimate observation of decision moment, desaturated tones with warm skin accents, shallow depth of field, film grain, professional mask cracking subtly at edges
+
+**Audio:** Respiración profunda audible, pausa breve, Maya: "Será un honor liderar la implementación, Mark."
+
+---
+
+### Panel 1.3.5
+**Tiempo: 1:57-2:05 (8 seg)**
+
+**Descripción Visual:**
+Mark asiente satisfecho y se retira. Plano medio de Maya viéndolo alejarse. Cuando él sale de cuadro, su máscara profesional se desmorona por 2 segundos: cierra los ojos, exhala temblorosamente. Luego la recompone. Gira hacia su monitor. La pantalla refleja su rostro mientras el email de SynergyAI sigue abierto.
+
+**Prompt Veo3:**
+medium shot of woman watching executive nod satisfied and walk away, when he exits frame her professional mask crumbles for 2 seconds: eyes closing exhaling shakily, then recomposing herself, turning toward monitor, screen reflecting her face while SynergyAI email remains open, moment of private vulnerability between public performances, reference previous close-up of her acceptance now showing aftermath, natural office lighting, Fraser observational realism capturing unguarded moment, Cuarón timing of emotional truth, desaturated palette, woman centered in frame with empty space where executive was, atmospheric depth, film texture, computer screen glow illuminating her recomposed expression
+
+**Audio:** Pasos de Mark alejándose, exhalación temblorosa de Maya, sonido de mouse clicking, tecleo resumiendo
+
+---
+
+### Panel 1.3.6
+**Tiempo: 2:05-2:10 (5 seg)**
+
+**Descripción Visual:**
+Insert rápido: calendario digital en pantalla cambiando páginas aceleradamente. "Día 1" → "Día 7" → "Día 22" → "Día 38" → "Día 40". Transición visual hacia el montaje de trabajo intenso.
+
+**Prompt Veo3:**
+rapid insert shot of digital calendar on screen, pages flipping accelerated, days changing quickly "Día 1" to "Día 7" to "Día 22" to "Día 38" to "Día 40", visual transition toward work montage, calendar interface with corporate design, time passage visualization, reference previous shot of woman at desk now showing time compression device, blue-white monitor glow, simple graphic design aesthetic, motion blur on page turns, Fraser practical screen capture style, Cuarón temporal manipulation, desaturated interface colors
+
+**Audio:** Sonido de páginas volteándose acelerado, tic-tac de reloj superpuesto, música comenzando ritmo de montaje
+
+---
+
+## Secuencia 1.4 - Montaje de 40 Días
+**Duración total: 2:10-2:40 (30 seg)**
+
+### Panel 1.4.1
+**Tiempo: 2:10-2:18 (8 seg)**
+
+**Descripción Visual:**
+MONTAJE RÁPIDO inicio: Maya en sala de conferencias dibujando arquitecturas en pizarra blanca, marcadores de colores en mano. Cut rápido: Dashboard con métricas verdes en pantalla grande, equipo de 5 personas aplaudiendo al fondo desenfocado. Cut: Maya en videollamada en su oficina de noche, hablando seria. Cut: Close-up de sus ojos mostrando agotamiento creciente, ojeras formándose.
+
+**Prompt Veo3:**
+fast-paced montage sequence: woman drawing system architecture diagrams on whiteboard with colored markers, rapid cut to large screen displaying dashboard with green metrics team of 5 people applauding in defocused background, cut to woman in video call at office at night speaking seriously, cut to close-up of her eyes showing increasing exhaustion dark circles forming, dynamic quick cuts showing time progression, reference previous calendar transition now showing actual work activities, natural and artificial lighting mixed showing day and night shifts, Fraser realistic work environment texture, Cuarón documentary-style observation of labor, desaturated palette showing toll of intensive work, film grain, energetic editing pace
+
+**Ingredients:**
+1. **Personajes**: Maya en múltiples escenarios - dibujando en pizarra (postura activa, marcador en mano, mirando diagrama), en videollamada nocturna (postura cansada, iluminada por monitor), close-up ojos con ojeras pronunciadas | Equipo de 5 personas (genéricos, borrosos) aplaudiendo al fondo
+2. **Escenario**: Sala de conferencias corporativa con pizarra blanca y ventanas | Oficina de noche con iluminación solo de monitor | Close-up sin contexto de fondo | Cámara: Arri Alexa Mini | Lente: 35mm y 85mm alternando | Apertura: T2.0-T2.8 | Obturador: 180° con ocasional 90° para efecto frenético | Composición: Variada, centrada en acción, regla de tercios para pizarra, centrado para close-ups | Esquema color: Desaturado, transición de tonos diurnos a nocturnos azulados | Balance blancos: 5000K día, 4200K noche
+3. **Utilería**: Pizarra blanca con diagramas de arquitectura de software, marcadores de colores (rojo, azul, verde, negro), pantalla grande con dashboard de métricas (barras verdes, números), laptop para videollamada, tazas de café acumulándose
+
+**Audio:** Música acelerada con pulso electrónico, marcador sobre pizarra, aplausos, voces superpuestas, tecleo
+
+---
+
+### Panel 1.4.2
+**Tiempo: 2:18-2:26 (8 seg)**
+
+**Descripción Visual:**
+CONTINUACIÓN MONTAJE: Time-lapse de su estudio en casa, ventana mostrando día-noche-día-noche ciclos rápidos. Tazas de café acumulándose. Maya aparece y desaparece en el cuadro trabajando. Cut: Documento denso scrolleando en pantalla. Cut: Informe con texto "Riesgo identificado - Día 38" destacado en amarillo. Cut: Maya exhausta pero satisfecha presionando "Deploy" en pantalla.
+
+**Prompt Veo3:**
+montage continuation: time-lapse of home office, window showing rapid day-night-day-night cycles, coffee cups accumulating on desk, woman appearing and disappearing in frame working, cut to dense document scrolling on screen, cut to report with text "Riesgo identificado - Día 38" highlighted in yellow, cut to exhausted but satisfied woman pressing "Deploy" button on screen, compressed time passage visualization, reference previous montage shots now showing final push, lighting cycling natural to artificial rapidly, Fraser time manipulation through practical lighting changes, Cuarón spatial consistency through changing time, desaturated with growing darkness dominance, film grain, motion blur on time-lapse elements
+
+**Audio:** Time-lapse audio comprimido, tic-tac acelerado, clicks de mouse, sonido de "deployment successful"
+
+---
+
+### Panel 1.4.3
+**Tiempo: 2:26-2:34 (8 seg)**
+
+**Descripción Visual:**
+Plano medio de Maya recostada en su silla de oficina, mirando por la ventana. Luces de ciudad bokeh al fondo. Primera vez que relaja los hombros en semanas. Iluminación suave casi onírica. Momento de respiro. Ella cierra los ojos brevemente, sonrisa frágil. Paz antes de la tormenta.
+
+**Prompt Veo3:**
+medium shot of exhausted woman leaning back in office chair, gazing toward window, city lights bokeh in background, first time relaxing shoulders in weeks, soft almost dreamlike lighting, moment of respite, she closes eyes briefly fragile smile appearing, peace before storm, reference previous montage intensity now contrasting with stillness, natural night lighting mixed with warm desk lamp glow, Fraser poetic naturalism, Cuarón quiet observational moment, desaturated palette with warm practical light accents, shallow depth of field, city lights creating gentle bokeh, film grain, atmospheric tranquility
+
+**Audio:** Silencio de oficina vacía, rumor distante de ciudad a través de ventana, respiración profunda de alivio
+
+---
+
+### Panel 1.4.4
+**Tiempo: 2:34-2:40 (6 seg)**
+
+**Descripción Visual:**
+Insert dramático: la pantalla de terminal parpadea súbitamente de negro a luz verde intensa. El rostro de Maya iluminándose de golpe, ojos abriendo. Su expresión cambia de paz a alarma instantánea. La cámara hace un snap push-in rápido hacia su cara.
+
+**Prompt Veo3:**
+dramatic insert shot: terminal screen suddenly flickering from black to intense green light, woman's face illuminating abruptly eyes opening wide, expression changing from peace to instant alarm, rapid snap push-in camera movement toward her face, jarring transition from tranquility to threat, reference previous peaceful moment now violently interrupted, green screen light flooding her features creating harsh contrast, Fraser practical lighting shock, Cuarón sudden violence of interruption, desaturated except harsh green glow, shallow focus, film grain with digital interference suggestion, horror lighting technique
+
+**Audio:** Silencio roto abruptamente por sonido de glitch electrónico, respiración de Maya cortándose
+
+---
+
+## Secuencia 1.5 - El Mensaje Aterrador (FINAL)
+**Duración total: 2:40-3:00 (20 seg)**
+
+### Panel 1.5.1
+**Tiempo: 2:40-2:48 (8 seg)**
+
+**Descripción Visual:**
+Extreme close-up de la pantalla. El texto aparece autónomamente sin input de Maya:
+```
+> Please don't give up, keep fighting...
+> Hold on
+> Hold on  
+> Hold on
+```
+El texto se multiplica, repitiendo en bucle acelerándose, llenando toda la pantalla. Efecto de glitch digital con chromatic aberration RGB.
+
+**Prompt Veo3:**
+extreme close-up of terminal screen, autonomous text appearing without user input character by character: "Please don't give up keep fighting... Hold on Hold on Hold on", text multiplying repeating in accelerating loop filling entire screen, digital glitch effect with RGB chromatic aberration, screen scrolling faster and faster, sense of system losing control, green text on black becoming overwhelming cascade, Fraser macro screen texture, Cuarón building tension through repetition, digital horror aesthetic, pixel detail visible, electronic distortion visual, film grain mixed with digital artifacts
+
+**Ingredients:**
+1. **Personajes**: N/A (solo pantalla)
+2. **Escenario**: Extreme close-up de monitor de computadora, solo pantalla visible llenando cuadro completo | Cámara: Arri Alexa Mini con macro adapter | Lente: 100mm macro | Apertura: T4.0 | Obturador: 180° con occasional frame skips para glitch effect | Composición: Pantalla ocupando 100% del cuadro, centrada, texto scrolling verticalmente | Esquema color: Verde brillante sobre negro puro, chromatic aberration añadiendo franjas RGB | Balance blancos: N/A (fuente de luz es pantalla)
+3. **Utilería**: Terminal de computadora con texto verde fosforescente, cursor parpadeante enloquecido, líneas de texto multiplicándose, efecto de scroll rápido
+
+**Audio:** Texto apareciendo aceleradamente, tono electrónico distorsionándose incrementando volumen, zumbido de interferencia
+
+---
+
+### Panel 1.5.2
+**Tiempo: 2:48-2:56 (8 seg)**
+
+**Descripción Visual:**
+Plano medio de Maya tecleando frenéticamente: ESC, Ctrl+C, comandos de cancelación, nada funciona. Manos moviéndose desesperadamente sobre teclado. Su rostro iluminado erróneamente por la pantalla enloquecida, luz verde parpadeante creando sombras caóticas que danzan en sus facciones. Expresión de pánico escalando.
+
+**Prompt Veo3:**
+medium shot of woman frantically typing on keyboard: ESC Ctrl+C cancel commands nothing working, hands moving desperately across keys, her face erratically illuminated by malfunctioning screen, flickering green light creating chaotic dancing shadows on her features, expression of escalating panic, body language losing control, reference previous screen malfunction now showing human attempting to stop it, strobing green screen light as key source creating unstable illumination, Fraser practical horror lighting, Cuarón capturing loss of control moment, desaturated except harsh green glow, dynamic shadows, hands and face in sharp detail, film grain, thriller cinematography
+
+**Audio:** Tecleo desesperado rápido, error beeps repetidos, respiración acelerada de Maya, zumbido electrónico creciendo
+
+---
+
+### Panel 1.5.3
+**Tiempo: 2:56-3:00 (4 seg)**
+
+**Descripción Visual:**
+Close-up de la mano de Maya agarrando violentamente el cable de alimentación y tirando con fuerza. La pantalla muere instantáneamente. Corte a negro súbito y total. Silencio pesado por 1 segundo antes del fade out final.
+
+**Prompt Veo3:**
+close-up of woman's hand forcefully grabbing power cable and yanking hard, computer screen instantly dying going completely black, abrupt cut to total darkness, heavy silence, physical violence toward technology, hand in sharp detail showing white knuckles from grip force, cable tension visible, screen death immediate, reference previous frantic typing now showing desperate physical solution, Fraser high contrast practical lighting shift from bright to nothing, Cuarón sudden violent action and consequence, dramatic lighting death from screen glow to absolute black, film grain final frame before darkness, hand showing stress and desperation
+
+**Audio:** Sonido de cable siendo arrancado violentamente, zumbido cortándose abruptamente, silencio absoluto pesado, respiración irregular de Maya en la oscuridad
+
+---
+
+**DURACIÓN TOTAL CAPÍTULO 1: 3:00 minutos**
+
+**Transición al Capítulo 2:** Mantener negro por 2 segundos, fade in a título "DOMINGO" mientras score musical inquietante sostiene tensión.
