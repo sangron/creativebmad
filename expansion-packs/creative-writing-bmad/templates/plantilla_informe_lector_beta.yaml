@@ -1,0 +1,37 @@
+template:
+  name: Informe de Lector Beta
+  description: Una plantilla para producir un documento con retroalimentación estructurada.
+  content: |
+    # Informe de Lector Beta
+
+    ## Información General
+    *   **Perfil del Lector:** (Ej. Lector casual, fan de la ciencia ficción dura)
+    *   **Fecha:**
+    *   **Título de la Obra Evaluada:**
+
+    ## Comentarios Cualitativos
+    *   **Reacción General y Primeras Impresiones:**
+
+    *   **Partes Favoritas y Por Qué:**
+
+    *   **Partes Confusas o que No Funcionaron (y Por Qué):**
+
+    *   **Análisis de Personajes:**
+
+    *   **Análisis de Trama y Ritmo:**
+
+    *   **Sugerencias Constructivas (mínimo 3):**
+
+    ## Puntuación Cuantificable
+    
+    **Instrucciones:** Asigna una puntuación de 1 (muy bajo) a 10 (excelente) en cada categoría. La puntuación final será la media.
+
+    *   **Trama y Conflicto:** /10
+    *   **Personajes y Desarrollo:** /10
+    *   **Ritmo y Enganche:** /10
+    *   **Diálogo y Voz:** /10
+    *   **Disfrute General (Según Perfil):** /10
+
+    --- 
+
+    **PUNTUACIÓN_FINAL:** /10   

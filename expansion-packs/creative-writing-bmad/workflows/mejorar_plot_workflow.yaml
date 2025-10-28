@@ -1,0 +1,105 @@
+workflow:
+  name: Mejorar Trama y Artefactos Asociados
+  description: Orquesta la mejora de la trama y los artefactos de mundo y personajes basándose en un informe de validación.
+  inputs:
+    - name: current_detailed_plot_path
+      description: Ruta al archivo de la trama detallada actual (ej. docs/plot/detailed_plot.md).
+      type: string
+      required: true
+    - name: validation_report_path
+      description: Ruta al informe de validación (ej. docs/plot/validation_report.md).
+      type: string
+      required: true
+    - name: agents_to_improve
+      description: Lista de agentes que deben mejorar sus artefactos (separados por comas: world-builder, character-psychologist, plot-architect).
+      type: string
+      required: true
+    - name: enable_git_backup
+      description: Si es true, inicializa Git y versiona los artefactos.
+      type: boolean
+      default: false
+    - name: iteration
+      description: El número de iteración actual del ciclo de mejora.
+      type: integer
+
+  steps:
+    - name: Leer Trama Detallada Actual
+      agent: bmad-master
+      task: read_file_content
+      inputs:
+        - file_path: "{{inputs.current_detailed_plot_path}}"
+      output_to: current_detailed_plot_content
+
+    - name: Leer Informe de Validación
+      agent: bmad-master
+      task: read_file_content
+      inputs:
+        - file_path: "{{inputs.validation_report_path}}"
+      output_to: validation_report_content
+
+    - name: Mejorar Elementos del Mundo (Condicional)
+      agent: world-builder
+      task: desarrollar_elementos_mundo # Reutilizamos la tarea, pero con lógica de mejora
+      input_from:
+        detailed_plot_content: "{{steps.Leer_Trama_Detallada_Actual.outputs.current_detailed_plot_content}}"
+        validation_report_content: "{{steps.Leer_Informe_de_Validación.outputs.validation_report_content}}"
+      output_to: improved_world_elements_output
+      knowledge_files:
+        - data/world-building/architecture.md
+        - data/world-building/geography.md
+        - data/world-building/history.md
+        - data/world-building/astronomy.md
+      if: "world-builder in inputs.agents_to_improve"
+      inputs:
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "mejorar-plot-workflow"
+        iteration: "{{inputs.iteration}}"
+
+    - name: Mejorar Perfil de Personaje (Condicional)
+      agent: character-psychologist
+      task: crear_perfil_personaje # Reutilizamos la tarea, pero con lógica de mejora
+      input_from:
+        detailed_plot_content: "{{steps.Leer_Trama_Detallada_Actual.outputs.current_detailed_plot_content}}"
+        validation_report_content: "{{steps.Leer_Informe_de_Validación.outputs.validation_report_content}}"
+      output_to: improved_character_profile_output
+      knowledge_files:
+        - data/arquetipos-personaje.md
+      if: "character-psychologist in inputs.agents_to_improve"
+      inputs:
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "mejorar-plot-workflow"
+        iteration: "{{inputs.iteration}}"
+
+    - name: Mejorar Estructura de Trama (Condicional)
+      agent: plot-architect
+      task: estructurar_trama_detallada # Reutilizamos la tarea, pero con lógica de mejora
+      input_from:
+        detailed_plot_content: "{{steps.Leer_Trama_Detallada_Actual.outputs.current_detailed_plot_content}}"
+        validation_report_content: "{{steps.Leer_Informe_de_Validación.outputs.validation_report_content}}"
+      output_to: improved_detailed_plot_output
+      knowledge_files:
+        - data/teorias-narrativas.md
+      inputs:
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "mejorar-plot-workflow"
+        iteration: "{{inputs.iteration}}"
+
+    - name: Re-validar Coherencia de la Trama
+      agent: story-director
+      task: validar_coherencia_trama
+      input_from: "{{steps.Mejorar_Estructura_de_Trama_Condicional.outputs.improved_detailed_plot_output | default: inputs.current_detailed_plot_path}}" # Usa la trama mejorada o la original si no se mejoró
+      output_to: re_validation_report_output
+      knowledge_files:
+        - data/generos-literarios.md
+      inputs:
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "mejorar-plot-workflow"
+        iteration: "{{inputs.iteration}}"
+
+  outputs:
+    - name: final_validation_report_path
+      value: "{{steps.Re_validar_Coherencia_de_la_Trama.outputs.re_validation_report_output.path}}"
+    - name: has_more_suggestions
+      value: "{{steps.Re_validar_Coherencia_de_la_Trama.outputs.re_validation_report_output.has_more_suggestions}}"
+    - name: final_detailed_plot_path
+      value: "{{steps.Mejorar_Estructura_de_Trama_Condicional.outputs.improved_detailed_plot_output.path | default: inputs.current_detailed_plot_path}}"

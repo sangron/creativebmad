@@ -1,0 +1,168 @@
+workflow:
+  name: Flujo Completo de Escritura y Revisión
+  description: Orquesta la generación del borrador, el ciclo de evaluación beta y el ciclo de edición.
+  inputs:
+    - name: detailed_plot_output
+      description: Ruta al archivo de la trama detallada generada por el plot-architect.
+      type: string
+      default: "docs/plot/detailed_plot.md"
+    - name: metadata_content
+      description: Contenido completo de la sección de metadatos del brief.
+      type: string
+      default: "METADATA"
+    - name: enable_git_backup
+      description: Si es true, habilita el versionado con Git para los artefactos generados.
+      type: boolean
+      default: true
+    - name: workflow_name
+      description: Nombre del workflow principal para el mensaje de commit.
+      type: string
+      default: "full-writing-and-revision-workflow"
+    - name: from
+      description: Define desde qué punto del workflow se inicia (writer, beta, editor, all).
+      type: string
+      default: "writer"
+
+  steps:
+    - name: Generar Borrador Inicial
+      if: "inputs.from == 'writer' or inputs.from == 'all'"
+      agent: nobel-literario
+      task: masterpiece_writing
+      inputs:
+        detailed_plot_output: "{{inputs.detailed_plot_output}}"
+        metadata_content: "{{inputs.metadata_content}}"
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "{{inputs.workflow_name}}"
+        iteration: 1
+      output_to: current_draft_path
+
+    - name: Ciclo de Evaluación Beta
+      if: "inputs.from == 'beta' or inputs.from == 'all'"
+      type: loop
+      max_iterations: 5
+      continue_if: "{{steps.Decidir_Continuar_Beta_Cycle.outputs.continue_loop}}"
+      steps:
+        - name: Evaluar Transcript por Panel Beta
+          type: parallel
+          steps:
+            - name: Beta Reader - Teen Fan
+              agent: beta-reader
+              task: evaluar_transcript
+              inputs:
+                transcript_file: "docs/obra/draft.md"
+                reader_profile_name: "teen-fan"
+                enable_git_backup: "{{inputs.enable_git_backup}}"
+                workflow_name: "{{inputs.workflow_name}}"
+                iteration: "{{loop.index}}"
+              knowledge_files:
+                - data/reader-profiles/teen-fan.md
+              output_to: teen_fan_report_path
+            - name: Beta Reader - Academic
+              agent: beta-reader
+              task: evaluar_transcript
+              inputs:
+                transcript_file: "docs/obra/draft.md"
+                reader_profile_name: "academic"
+                enable_git_backup: "{{inputs.enable_git_backup}}"
+                workflow_name: "{{inputs.workflow_name}}"
+                iteration: "{{loop.index}}"
+              knowledge_files:
+                - data/reader-profiles/academic.md
+              output_to: academic_report_path
+            - name: Beta Reader - Casual
+              agent: beta-reader
+              task: evaluar_transcript
+              inputs:
+                transcript_file: "docs/obra/draft.md"
+                reader_profile_name: "casual"
+                enable_git_backup: "{{inputs.enable_git_backup}}"
+                workflow_name: "{{inputs.workflow_name}}"
+                iteration: "{{loop.index}}"
+              knowledge_files:
+                - data/reader-profiles/casual.md
+              output_to: casual_report_path
+            - name: Beta Reader - Genre Expert
+              agent: beta-reader
+              task: evaluar_transcript
+              inputs:
+                transcript_file: "docs/obra/draft.md"
+                reader_profile_name: "genre-expert"
+                enable_git_backup: "{{inputs.enable_git_backup}}"
+                workflow_name: "{{inputs.workflow_name}}"
+                iteration: "{{loop.index}}"
+              knowledge_files:
+                - data/reader-profiles/genre-expert.md
+              output_to: genre_expert_report_path
+            - name: Beta Reader - Critic
+              agent: beta-reader
+              task: evaluar_transcript
+              inputs:
+                transcript_file: "docs/obra/draft.md"
+                reader_profile_name: "critic"
+                enable_git_backup: "{{inputs.enable_git_backup}}"
+                workflow_name: "{{inputs.workflow_name}}"
+                iteration: "{{loop.index}}"
+              knowledge_files:
+                - data/reader-profiles/critic.md
+              output_to: critic_report_path
+          output_to: beta_report_paths
+
+        - name: Consolidar Informes Beta
+          agent: story-director
+          task: consolidar_informes_beta
+          inputs:
+            reports:
+              - "{{steps.Evaluar_Transcript_por_Panel_Beta.outputs.teen_fan_report_path}}"
+              - "{{steps.Evaluar_Transcript_por_Panel_Beta.outputs.academic_report_path}}"
+              - "{{steps.Evaluar_Transcript_por_Panel_Beta.outputs.casual_report_path}}"
+              - "{{steps.Evaluar_Transcript_por_Panel_Beta.outputs.genre_expert_report_path}}"
+              - "{{steps.Evaluar_Transcript_por_Panel_Beta.outputs.critic_report_path}}"
+            enable_git_backup: "{{inputs.enable_git_backup}}"
+            workflow_name: "{{inputs.workflow_name}}"
+            iteration: "{{loop.index}}"
+          output_to: consolidated_beta_feedback
+
+        - name: Decidir Continuar Beta Cycle
+          agent: story-director
+          task: decidir_continuar_beta_cycle
+          inputs:
+            puntuacion_media: "{{steps.Consolidar_Informes_Beta.outputs.average_score}}"
+            numero_iteracion: "{{loop.index}}"
+            enable_git_backup: "{{inputs.enable_git_backup}}"
+            workflow_name: "{{inputs.workflow_name}}"
+            iteration: "{{loop.index}}"
+          output_to: continue_beta_loop_decision
+
+        - name: Regenerar Borrador (Condicional)
+          agent: writer
+          task: redactar_escena # Reutilizamos la tarea de redacción para regenerar
+          if: "{{steps.Decidir_Continuar_Beta_Cycle.outputs.continue_loop}}"
+          inputs:
+            detailed_plot_output: "{{inputs.detailed_plot_output}}" # Se mantiene la trama original
+            metadata_content: "{{inputs.metadata_content}}"
+            feedback_content: "{{steps.Consolidar_Informes_Beta.outputs.consolidated_report_path}}" # Se pasa el feedback consolidado
+            enable_git_backup: "{{inputs.enable_git_backup}}"
+            workflow_name: "{{inputs.workflow_name}}"
+            iteration: "{{loop.index + 1}}" # Incrementa la iteración para el nuevo borrador
+          output_to: current_draft_path # Actualiza la ruta del borrador actual para la siguiente iteración
+
+    - name: Ciclo de Edición Final
+      if: "inputs.from == 'editor' or inputs.from == 'all'"
+      workflow: writing-cycle-workflow.yaml
+      inputs:
+        initial_draft_path: "{{steps.Ciclo_de_Evaluación_Beta.last_output.current_draft_path | default: inputs.detailed_plot_output}}"
+        enable_git_backup: "{{inputs.enable_git_backup}}"
+        workflow_name: "{{inputs.workflow_name}}"
+        iteration: "final_edit"
+      output_to: final_edited_draft_path
+
+    - name: Finalizar Obra
+      agent: bmad-master
+      task: backup_artifact
+      inputs:
+        artifact_path: "{{steps.Ciclo_de_Edición_Final.outputs.final_edited_draft_path}}"
+        agent_name: "bmad-master"
+        workflow_name: "{{inputs.workflow_name}}"
+        iteration: "final"
+        commit_message: "Obra finalizada: {{inputs.workflow_name}}"
+      output_to: final_work_path

@@ -1,0 +1,29 @@
+template:
+  name: Estructura de Tres Actos
+  description: Una plantilla para estructurar una historia en tres actos.
+  content: |
+    # Estructura de Tres Actos
+
+    ## Acto I: Planteamiento
+
+    *   **Presentación:**
+        *   Introduce a los personajes principales, el escenario y el tono de la historia.
+
+    *   **Incidente Incitador:**
+        *   El evento que pone en marcha la trama y presenta el conflicto principal.
+
+    ## Acto II: Nudo
+
+    *   **Conflicto Creciente:**
+        *   Los obstáculos y desafíos que el protagonista debe superar se intensifican.
+
+    *   **Punto Medio (Crisis):**
+        *   Un momento de inflexión que cambia la dirección de la historia y eleva lo que está en juego.
+
+    ## Acto III: Desenlace
+
+    *   **Clímax:**
+        *   El punto de máxima tensión donde el protagonista se enfrenta al conflicto principal.
+
+    *   **Resolución:**
+        *   Las consecuencias del clímax y el establecimiento de una nueva normalidad para los personajes.

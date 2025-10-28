@@ -1,0 +1,23 @@
+template:
+  name: Plantilla de Arquetipos de Personaje
+  description: Una plantilla para definir personajes basándose en arquetipos (Héroe, Mentor, Sombra, etc.).
+  content: |
+    # Arquetipo de Personaje
+
+    **Nombre del Personaje:**
+    *   
+
+    **Arquetipo Principal:**
+    *   
+
+    **Características Clave del Arquetipo:**
+    *   
+
+    **Cómo se Manifiesta el Arquetipo en el Personaje:**
+    *   
+
+    **Desviaciones o Combinaciones de Arquetipos:**
+    *   
+
+    **Función del Arquetipo en la Trama:**
+    *   

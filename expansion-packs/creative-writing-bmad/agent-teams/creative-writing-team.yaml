@@ -1,0 +1,13 @@
+bundle:
+  name: Equipo de Escritura Creativa
+  icon: ✒️
+  description: Equipo especializado en narrativa episódica, mundos, personajes y revisión.
+  agents:
+    - nobel-literario
+    - writer
+    - editor
+    - story-director
+    - plot-architect
+    - character-psychologist
+    - world-builder
+    - beta-reader

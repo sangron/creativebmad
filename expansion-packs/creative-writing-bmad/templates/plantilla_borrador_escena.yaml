@@ -1,0 +1,33 @@
+template:
+  name: Borrador de Escena
+  description: Una plantilla para la redacción de una escena con indicaciones de personajes, diálogo y descripción.
+  content: |
+    # Borrador de Escena
+
+    ```idea
+    (Aquí el escritor puede dejar la idea semilla o el resumen de la escena para guiar la redacción)
+    ```
+
+    **Número de Escena:**
+    *   
+
+    **Título de la Escena:**
+    *   
+
+    **Personajes en la Escena:**
+    *   
+
+    **Lugar:**
+    *   
+
+    **Momento del Día:**
+    *   
+
+    **Objetivo de la Escena:**
+    *   
+
+    **Resumen de la Acción:**
+    *   
+
+    **Diálogo y Descripciones:**
+    *   

@@ -1,0 +1,133 @@
+workflow:
+  name: Flujo de Trabajo de Revisión "Beta-Reader First"
+  description: >
+    Un flujo de trabajo avanzado que prioriza la retroalimentación de un panel de lectores beta
+    antes de la edición detallada, seleccionando el borrador con mayor puntuación.
+
+  inputs:
+    - initial_draft_path:
+        description: "Ruta al archivo del borrador inicial (ej. 'docs/obra/draft.md')"
+        required: true
+
+  steps:
+    # ==================================================================
+    # Ciclo de Lectura Beta (Máximo 5 iteraciones con panel de lectores)
+    # ==================================================================
+    - name: "Ciclo de Evaluación Beta"
+      type: loop
+      max_iterations: 5
+      steps:
+        - name: "Generar Borrador para Beta"
+          agent: writer # El escritor prepara el borrador para los beta readers
+          task: preparar_borrador_beta # Tarea a crear: podría ser una copia o una versión específica
+          inputs:
+            - source_draft: "docs/obra/draft.md"
+            - iteration: "{{loop.iteration}}"
+          outputs:
+            - draft_for_beta: "docs/obra/draft.md"
+
+        - name: "Evaluación por Panel de Lectores Beta"
+          type: parallel
+          steps:
+            - name: "Beta Reader - Teen Fan"
+              agent: beta-reader
+              task: evaluar-transcript
+              inputs:
+                - transcript_file: "docs/obra/draft.md"
+              knowledge_files:
+                - data/reader-profiles/teen-fan.md # Perfil a crear
+              outputs:
+                - report_teen_fan: "docs/beta-reports/report_teen_fan_{{loop.iteration}}.md"
+
+            - name: "Beta Reader - Academic"
+              agent: beta-reader
+              task: evaluar-transcript
+              inputs:
+                - transcript_file: "docs/obra/draft.md"
+              knowledge_files:
+                - data/reader-profiles/academic.md # Perfil a crear
+              outputs:
+                - report_academic: "docs/beta-reports/report_academic_{{loop.iteration}}.md"
+
+            - name: "Beta Reader - Casual"
+              agent: beta-reader
+              task: evaluar-transcript
+              inputs:
+                - transcript_file: "docs/obra/draft.md"
+              knowledge_files:
+                - data/reader-profiles/casual.md # Perfil a crear
+              outputs:
+                - report_casual: "docs/beta-reports/report_casual_{{loop.iteration}}.md"
+
+            - name: "Beta Reader - Genre Expert"
+              agent: beta-reader
+              task: evaluar-transcript
+              inputs:
+                - transcript_file: "docs/obra/draft.md"
+              knowledge_files:
+                - data/reader-profiles/genre-expert.md # Perfil a crear
+              outputs:
+                - report_genre_expert: "docs/beta-reports/report_genre_expert_{{loop.iteration}}.md"
+
+            - name: "Beta Reader - Critic"
+              agent: beta-reader
+              task: evaluar-transcript
+              inputs:
+                - transcript_file: "docs/obra/draft.md"
+              knowledge_files:
+                - data/reader-profiles/critic.md # Perfil a crear
+              outputs:
+                - report_critic: "docs/beta-reports/report_critic_{{loop.iteration}}.md"
+
+        - name: "Consolidar Informes Beta"
+          agent: story-director # O un nuevo agente 'analyst'
+          task: consolidar-informes-beta # Tarea a crear
+          inputs:
+            - reports: "{{steps.Evaluación_por_Panel_de_Lectores_Beta.outputs}}"
+            - draft_version: "docs/obra/draft.md"
+          outputs:
+            - consolidated_report: "docs/beta-reports/consolidated_report_{{loop.iteration}}.md"
+            - average_score: "{{task.output.average_score}}" # Asumiendo que la tarea devuelve la puntuación
+
+        - name: "Decidir Continuar Ciclo Beta"
+          agent: story-director
+          task: decidir_continuar_beta_cycle # Tarea a crear: evalúa average_score y decide si continuar
+          inputs:
+            - current_score: "{{steps.Consolidar_Informes_Beta.outputs.average_score}}"
+            - iteration: "{{loop.iteration}}"
+          outputs:
+            - continue_loop: "{{task.output.continue_loop}}"
+          # La lógica de loop.continue_if se manejará aquí o en la tarea
+
+    # ==================================================================
+    # Selección del Mejor Borrador (después del ciclo beta)
+    # ==================================================================
+    - name: "Seleccionar Mejor Borrador Beta"
+      agent: story-director
+      task: seleccionar_mejor_borrador # Tarea a crear
+      inputs:
+        - all_consolidated_reports: "{{steps.Ciclo_de_Evaluación_Beta.outputs.consolidated_report}}"
+        - all_drafts: "docs/obra/draft.md"
+      outputs:
+        - best_beta_draft: "docs/obra/draft.md"
+
+    # ==================================================================
+    # Ciclo de Edición (Máximo 5 iteraciones con el editor)
+    # ==================================================================
+    - name: "Ciclo de Edición Final"
+      workflow: writing-cycle-workflow.yaml # Reutilizamos el workflow de edición
+      inputs:
+        - initial_draft_path: "docs/obra/draft.md"
+      outputs:
+        - final_edited_draft: "docs/obra/draft_final_edit.md"
+
+    # ==================================================================
+    # Salida Final
+    # ==================================================================
+    - name: "Finalizar Obra"
+      agent: bmad-master # O un agente de publicación
+      task: finalizar_obra # Tarea a crear: podría ser renombrar, mover, etc.
+      inputs:
+        - final_draft: "docs/obra/draft_final_edit.md"
+      outputs:
+        - final_product: "docs/obra/final.md"
